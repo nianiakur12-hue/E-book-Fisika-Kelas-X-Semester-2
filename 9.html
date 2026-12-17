@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 9 — Gejala Pemanasan Global dan Perubahan Iklim | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 9: Gejala Pemanasan Global dan Perubahan Iklim — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* BOXES */
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  /* VIDEO */
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  /* TABLES */
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  /* CONTOH SOAL */
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  /* FOOTER NAV */
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">🌡️ BAB 2 • Pertemuan 9</span>
+    <h1>Gejala Pemanasan Global dan Perubahan Iklim</h1>
+    <p class="sub">Memahami perbedaan cuaca, iklim, dan perubahan iklim; mengenali gejala-gejala pemanasan global yang teramati; serta menganalisis data ilmiah tentang kenaikan suhu, pencairan es, dan kenaikan permukaan laut.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="8.html">← UTS (Pertemuan 8)</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="10.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ PENDAHULUAN ============ -->
+<h2 id="sub1">Pendahuluan</h2>
+<p>Selamat datang di <strong>Bab 2: Pemanasan Global dan Perubahan Iklim</strong>! Setelah mempelajari energi dan sumbernya di Bab 1, kini kita memasuki bab yang paling relevan dengan masa depan bumi dan generasi kita. Bab ini akan menjawab pertanyaan besar: <em>"Mengapa bumi semakin panas, dan apa dampaknya bagi kehidupan?"</em></p>
+<p><strong>Pemanasan global</strong> (global warming) adalah peningkatan suhu rata-rata permukaan bumi yang terjadi secara bertahap dalam jangka panjang. <strong>Perubahan iklim</strong> (climate change) adalah perubahan pola cuaca dan iklim bumi dalam jangka panjang, yang mencakup tidak hanya kenaikan suhu, tetapi juga perubahan curah hujan, pola angin, frekuensi bencana alam, dan lain-lain.</p>
+<p>Pada pertemuan kesembilan ini — pertemuan pertama Bab 2 — Anda akan mempelajari:</p>
+<ol>
+  <li>Perbedaan mendasar antara <strong>cuaca</strong>, <strong>iklim</strong>, dan <strong>perubahan iklim</strong>.</li>
+  <li>Pengertian <strong>pemanasan global</strong> dan bagaimana ia diukur.</li>
+  <li><strong>Gejala-gejala</strong> pemanasan global yang sudah teramati: kenaikan suhu, pencairan es kutub, kenaikan permukaan laut, perubahan pola curah hujan.</li>
+  <li><strong>Data ilmiah</strong> dari IPCC, NASA, dan NOAA yang membuktikan pemanasan global sedang terjadi.</li>
+  <li><strong>Indikator perubahan iklim</strong> yang dapat diamati di lingkungan sekitar kita.</li>
+</ol>
+<p>Pemahaman pada pertemuan ini menjadi fondasi untuk mempelajari penyebab (Pertemuan 10–11), dampak (Pertemuan 12), solusi (Pertemuan 13), dan kesepakatan internasional (Pertemuan 14) tentang perubahan iklim.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Gejala Pemanasan Global yang Teramati</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk melihat bukti-bukti nyata pemanasan global: pencairan gletser, kenaikan permukaan laut, dan perubahan pola cuaca ekstrem di berbagai belahan dunia.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=gejala+pemanasan+global+perubahan+iklim+bukti+ilmiah" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<!-- ============ KONSEP KUNCI ============ -->
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Cuaca (Weather):</strong> kondisi atmosfer di suatu tempat pada waktu tertentu (jangka pendek: jam, hari).</li>
+    <li><strong>Iklim (Climate):</strong> rata-rata kondisi cuaca di suatu wilayah dalam jangka panjang (minimal 30 tahun).</li>
+    <li><strong>Perubahan Iklim (Climate Change):</strong> perubahan signifikan dalam pola iklim global atau regional dalam jangka panjang.</li>
+    <li><strong>Pemanasan Global (Global Warming):</strong> peningkatan suhu rata-rata permukaan bumi akibat peningkatan gas rumah kaca.</li>
+    <li><strong>Efek Rumah Kaca (Greenhouse Effect):</strong> proses alami di mana gas-gas tertentu di atmosfer memerangkap panas matahari, menghangatkan bumi.</li>
+    <li><strong>Gas Rumah Kaca (GRK):</strong> gas-gas seperti CO₂, CH₄, N₂O, CFC yang memerangkap panas di atmosfer.</li>
+    <li><strong>Anomali Suhu:</strong> selisih antara suhu rata-rata suatu periode dengan suhu rata-rata jangka panjang (baseline).</li>
+    <li><strong>IPCC (Intergovernmental Panel on Climate Change):</strong> panel ilmiah PBB yang menilai ilmu perubahan iklim.</li>
+  </ul>
+</div>
+
+<!-- ============ STUDI KASUS ============ -->
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: Gletser Puncak Jaya (Indonesia) yang Hilang</h5>
+  <p><strong>Puncak Jaya</strong> di Papua, Indonesia, pernah memiliki gletser (sungai es) tropis yang merupakan satu-satunya di Asia Tenggara. Namun, sejak pengamatan sistematis dimulai pada 1936, gletser ini terus menyusut.</p>
+  <p><strong>Data ilmiah:</strong></p>
+  <ul>
+    <li>Tahun 1936: luas gletser ~18 km²</li>
+    <li>Tahun 1972: luas gletser ~7 km²</li>
+    <li>Tahun 2000: luas gletser ~2 km²</li>
+    <li>Tahun 2020: <strong>gletser hampir hilang sepenuhnya</strong></li>
+  </ul>
+  <p><strong>Penyebab:</strong> kenaikan suhu rata-rata di wilayah Puncak Jaya sebesar ~0,3°C per dekade sejak 1970-an, jauh di atas rata-rata global.</p>
+  <p><strong>Pelajaran:</strong> pemanasan global bukan hanya terjadi di kutub — ia juga terjadi di khatulistiwa, di negara kita sendiri. Hilangnya gletser Puncak Jaya adalah bukti nyata bahwa perubahan iklim sedang terjadi di Indonesia.</p>
+</div>
+
+<!-- ============ DALIL ============ -->
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Bumi dalam Keseimbangan yang Harus Dijaga</h5>
+  <p>Al-Qur'an menegaskan bahwa Allah menciptakan alam semesta dengan keseimbangan (mīzān) yang sempurna. Perubahan iklim yang merusak keseimbangan ini adalah peringatan agar manusia kembali menjaga amanah sebagai khalifah:</p>
+  <p class="dalil-ar">وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ ﴿٧﴾ أَلَّا تَطْغَوْا فِي الْمِيزَانِ ﴿٨﴾ وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ</p>
+  <p class="dalil-id">"Dan langit telah ditinggikan-Nya dan Dia meletakkan neraca (keadilan). Supaya kamu jangan melampaui batas tentang neraca itu. Dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu." (QS. Ar-Raḥmān [55]: 7–9)</p>
+  <p class="dalil-ar">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</p>
+  <p class="dalil-id">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia, supaya Allah merasakan kepada mereka sebagian dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang benar)." (QS. Ar-Rūm [30]: 41)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Jauhilah tiga perkara yang mendatangkan kutukan: buang hajat di sumber air, di jalan, dan di tempat berteduh."</em> (HR. Abu Dawud no. 26 — hadits shahih). Hadits ini mengajarkan bahwa <strong>merusak lingkungan</strong> (termasuk mencemari air dan udara) adalah perbuatan tercela yang mendatangkan murka Allah.</p>
+  <p><strong>Refleksi:</strong> gejala pemanasan global yang kita saksikan hari ini — cuaca ekstrem, banjir, kekeringan, hilangnya gletser — adalah bentuk <em>fasād fil ardh</em> (kerusakan di bumi) yang diperingatkan Allah. Sebagai khalifah, kita diperintahkan menjaga keseimbangan alam, bukan merusaknya.</p>
+</div>
+
+<!-- ============ 9.1 ============ -->
+<h2>9.1 Cuaca, Iklim, dan Perubahan Iklim: Memahami Perbedaannya</h2>
+<p>Banyak orang bingung membedakan <strong>cuaca</strong>, <strong>iklim</strong>, dan <strong>perubahan iklim</strong>. Padahal, memahami perbedaan ini penting agar kita tidak terjebak dalam kesalahpahaman seperti: <em>"Hari ini dingin, berarti pemanasan global itu bohong!"</em></p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Aspek</th><th>Cuaca (Weather)</th><th>Iklim (Climate)</th><th>Perubahan Iklim (Climate Change)</th></tr>
+  <tr><td>Definisi</td><td>Kondisi atmosfer di suatu tempat pada waktu tertentu</td><td>Rata-rata cuaca di suatu wilayah dalam jangka panjang</td><td>Perubahan signifikan dalam pola iklim global/regional</td></tr>
+  <tr><td>Skala waktu</td><td>Jam, hari, minggu</td><td>Minimal 30 tahun (menurut WMO)</td><td>Dekade, abad, atau lebih lama</td></tr>
+  <tr><td>Skala ruang</td><td>Setempat (kota, wilayah kecil)</td><td>Regional (negara, benua)</td><td>Global atau regional besar</td></tr>
+  <tr><td>Variabilitas</td><td>Sangat berubah-ubah</td><td>Relatif stabil</td><td>Bergeser dari pola stabil sebelumnya</td></tr>
+  <tr><td>Contoh</td><td>"Hari ini Jakarta hujan deras"</td><td>"Indonesia beriklim tropis dengan curah hujan tinggi"</td><td>"Curah hujan di Indonesia meningkat 10% dalam 50 tahun terakhir"</td></tr>
+  <tr><td>Analogi</td><td>"Suasana hati hari ini"</td><td>"Kepribadian seseorang"</td><td>"Perubahan kepribadian seseorang seiring waktu"</td></tr>
+</table></div>
+
+<p><strong>Poin penting:</strong> pemanasan global tidak berarti setiap hari menjadi lebih panas. Ia berarti <strong>rata-rata suhu global</strong> meningkat. Bisa saja suatu hari sangat dingin di suatu tempat, tetapi secara global, suhu rata-rata tetap naik.</p>
+
+<!-- ============ 9.2 ============ -->
+<h2>9.2 Apa itu Pemanasan Global?</h2>
+<p><strong>Pemanasan global</strong> adalah peningkatan suhu rata-rata permukaan bumi yang terjadi secara bertahap dalam jangka panjang. Istilah ini pertama kali digunakan secara luas pada 1970-an, meskipun para ilmuwan sudah memperingatkan tentang efek rumah kaca sejak abad ke-19.</p>
+
+<h3>9.2.1 Bagaimana Pemanasan Global Diukur?</h3>
+<p>Suhu global diukur dengan menggabungkan data dari:</p>
+<ul>
+  <li><strong>Stasiun cuaca darat:</strong> ribuan stasiun di seluruh dunia yang mencatat suhu harian.</li>
+  <li><strong>Buoy laut:</strong> alat pengukur suhu permukaan laut.</li>
+  <li><strong>Satelit:</strong> mengukur suhu atmosfer dari luar angkasa.</li>
+  <li><strong>Inti es (ice core):</strong> sampel es dari kutub yang menyimpan catatan suhu ribuan tahun.</li>
+</ul>
+<p>Data-data ini dibandingkan dengan <strong>baseline</strong> (rata-rata suhu periode referensi, biasanya 1951–1980 atau 1850–1900) untuk menghitung <strong>anomali suhu</strong> — selisih antara suhu saat ini dengan baseline.</p>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — Menghitung Anomali Suhu</div>
+  <p>Suhu rata-rata global periode baseline (1951–1980) adalah 14,0°C. Suhu rata-rata global tahun 2023 adalah 14,9°C. Berapa anomali suhu tahun 2023?</p>
+  <div class="penyelesaian">
+    <strong>Anomali suhu</strong> = Suhu tahun 2023 − Suhu baseline<br>
+    = 14,9°C − 14,0°C = <strong>+0,9°C</strong><br>
+    <em>Artinya, suhu global tahun 2023 adalah 0,9°C lebih panas daripada rata-rata periode 1951–1980.</em>
+  </div>
+</div>
+
+<!-- ============ 9.3 ============ -->
+<h2>9.3 Gejala-Gejala Pemanasan Global yang Teramati</h2>
+<p>Pemanasan global bukan hanya teori — ia adalah <strong>fakta ilmiah</strong> yang didukung oleh bukti-bukti pengamatan dari seluruh dunia. Berikut adalah gejala-gejala utama yang sudah teramati:</p>
+
+<h3>9.3.1 Kenaikan Suhu Rata-Rata Global</h3>
+<p>Menurut <strong>IPCC AR6 (2023)</strong>, suhu rata-rata global telah meningkat sekitar <strong>1,1°C</strong> di atas level pra-industri (1850–1900). Dekade 2011–2020 adalah dekade terpanas dalam catatan sejarah. Tahun 2023 adalah <strong>tahun terpanas</strong> yang pernah tercatat.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Periode</th><th>Anomali Suhu (°C)</th><th>Keterangan</th></tr>
+  <tr><td>1850–1900</td><td>0,0 (baseline)</td><td>Periode pra-industri</td></tr>
+  <tr><td>1901–1950</td><td>+0,1 hingga +0,3</td><td>Pemanasan lambat</td></tr>
+  <tr><td>1951–1980</td><td>+0,3 hingga +0,5</td><td>Pemanasan mulai cepat</td></tr>
+  <tr><td>1981–2010</td><td>+0,5 hingga +0,8</td><td>Pemanasan sangat cepat</td></tr>
+  <tr><td>2011–2023</td><td>+0,9 hingga +1,1</td><td>Dekade terpanas dalam sejarah</td></tr>
+</table></div>
+
+<h3>9.3.2 Pencairan Es Kutub dan Gletser</h3>
+<p>Es di kutub utara, kutub selatan, dan gletser gunung di seluruh dunia mencair dengan laju yang semakin cepat:</p>
+<ul>
+  <li><strong>Arktik (Kutub Utara):</strong> luas es laut musim panas berkurang ~13% per dekade sejak 1979.</li>
+  <li><strong>Antartika (Kutub Selatan):</strong> kehilangan massa es ~150 miliar ton per tahun.</li>
+  <li><strong>Gletser gunung:</strong> gletser di Alpen, Himalaya, Andes, dan Puncak Jaya menyusut drastis.</li>
+</ul>
+
+<h3>9.3.3 Kenaikan Permukaan Laut</h3>
+<p>Permukaan laut global telah naik sekitar <strong>20 cm</strong> sejak 1900, dan laju kenaikan semakin cepat: dari ~1,4 mm/tahun (1901–1990) menjadi ~3,7 mm/tahun (2006–2018). Penyebabnya:</p>
+<ol>
+  <li><strong>Ekspansi termal:</strong> air laut memuai saat memanas (~50% kontribusi).</li>
+  <li><strong>Pencairan es daratan:</strong> gletser dan es kutub yang mencair menambah volume air laut (~50% kontribusi).</li>
+</ol>
+
+<h3>9.3.4 Perubahan Pola Curah Hujan</h3>
+<p>Pemanasan global mengubah siklus hidrologi: daerah basah menjadi lebih basah, daerah kering menjadi lebih kering. Frekuensi hujan ekstrem meningkat, sementara kekeringan panjang juga lebih sering terjadi.</p>
+
+<h3>9.3.5 Frekuensi dan Intensitas Bencana Alam</h3>
+<p>Bencana alam terkait cuaca dan iklim meningkat signifikan:</p>
+<ul>
+  <li><strong>Gelombang panas (heatwave):</strong> lebih sering dan lebih intens.</li>
+  <li><strong>Badai dan topan:</strong> lebih kuat karena suhu laut lebih hangat.</li>
+  <li><strong>Kebakaran hutan:</strong> lebih luas dan lebih lama (contoh: Australia 2019–2020, Amazon 2019).</li>
+  <li><strong>Banjir bandang:</strong> lebih sering karena hujan ekstrem.</li>
+</ul>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Laju Kenaikan Permukaan Laut</div>
+  <p>Jika permukaan laut naik dengan laju rata-rata 3,7 mm/tahun, berapa cm kenaikan permukaan laut dalam 50 tahun ke depan jika laju tetap?</p>
+  <div class="penyelesaian">
+    Kenaikan = 3,7 mm/tahun × 50 tahun = 185 mm = <strong>18,5 cm</strong><br>
+    <em>Ditambah kenaikan yang sudah terjadi (~20 cm), total kenaikan pada 2074 bisa mencapai ~38,5 cm — cukup untuk menenggelamkan banyak wilayah pesisir!</em>
+  </div>
+</div>
+
+<!-- ============ 9.4 ============ -->
+<h2>9.4 Data dan Fakta Ilmiah tentang Pemanasan Global</h2>
+<p>Pemanasan global didukung oleh konsensus ilmiah yang sangat kuat. Berikut adalah data dari lembaga-lembaga terpercaya:</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Sumber Data</th><th>Temuan Utama</th><th>Tahun Laporan</th></tr>
+  <tr><td>IPCC AR6 (PBB)</td><td>Suhu global naik 1,1°C di atas level pra-industri; 1,5°C akan tercapai pada 2030–2040</td><td>2023</td></tr>
+  <tr><td>NASA GISS</td><td>2023 adalah tahun terpanas dalam catatan; 10 tahun terpanas terjadi setelah 2010</td><td>2024</td></tr>
+  <tr><td>NOAA</td><td>Konsentrasi CO₂ atmosfer mencapai 425 ppm — tertinggi dalam 800.000 tahun</td><td>2024</td></tr>
+  <tr><td>World Meteorological Organization (WMO)</td><td>Es laut Arktik berkurang 13% per dekade; permukaan laut naik 3,7 mm/tahun</td><td>2023</td></tr>
+  <tr><td>National Snow and Ice Data Center (NSIDC)</td><td>Volume es Arktik berkurang 75% sejak 1979</td><td>2023</td></tr>
+</table></div>
+
+<h3>9.4.1 Konsensus Ilmiah</h3>
+<p>Lebih dari <strong>97% ilmuwan iklim</strong> setuju bahwa pemanasan global sedang terjadi dan disebabkan oleh aktivitas manusia (terutama pembakaran bahan bakar fosil). Tidak ada perdebatan ilmiah yang serius tentang <em>apakah</em> pemanasan global terjadi — perdebatan hanya tentang <em>seberapa cepat</em> dan <em>seberapa parah</em> dampaknya.</p>
+
+<!-- ============ 9.5 ============ -->
+<h2>9.5 Indikator Perubahan Iklim yang Dapat Diamati di Lingkungan Sekitar</h2>
+<p>Perubahan iklim bukan hanya terjadi di kutub atau di negara lain — ia juga terjadi di Indonesia, di lingkungan sekitar kita. Berikut adalah indikator yang dapat Anda amati:</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Indikator</th><th>Gejala yang Teramati</th><th>Contoh di Indonesia</th></tr>
+  <tr><td>Suhu</td><td>Hari-hari terasa lebih panas, malam lebih hangat</td><td>Suhu rata-rata Jakarta naik ~0,3°C per dekade</td></tr>
+  <tr><td>Curah hujan</td><td>Hujan lebih intens tetapi lebih singkat; musim kemarau lebih panjang</td><td>Banjir Jakarta semakin sering; kekeringan di NTT memanjang</td></tr>
+  <tr><td>Permukaan laut</td><td>Air laut naik, rob (banjir pasang) lebih sering</td><td>Pantai Utara Jawa tenggelam ~1–2 cm/tahun</td></tr>
+  <tr><td>Ekosistem</td><td>Terumbu karang memutih (bleaching), hutan bergeser ke dataran lebih tinggi</td><td>Bleaching karang di Raja Ampat dan Bunaken</td></tr>
+  <tr><td>Pertanian</td><td>Musim tanam bergeser, gagal panen karena cuaca ekstrem</td><td>Petani Jawa kesulitan memprediksi musim hujan</td></tr>
+  <tr><td>Kesehatan</td><td>Penyakit tropis (DBD, malaria) menyebar ke daerah baru</td><td>DBD muncul di daerah yang sebelumnya bebas nyamuk</td></tr>
+</table></div>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"Hari ini dingin, berarti pemanasan global bohong."</strong> Salah — cuaca harian ≠ iklim jangka panjang. Pemanasan global adalah tentang <em>rata-rata</em> suhu global, bukan cuaca satu hari di satu tempat.</li>
+    <li><strong>"Iklim selalu berubah, jadi ini alami."</strong> Benar bahwa iklim pernah berubah secara alami, tetapi laju perubahan saat ini <strong>10–100× lebih cepat</strong> daripada perubahan alami — dan penyebabnya jelas: aktivitas manusia.</li>
+    <li><strong>"Pemanasan global hanya akan membuat kita lebih nyaman karena lebih hangat."</strong> Salah — kenaikan suhu rata-rata 1–2°C terdengar kecil, tetapi dampaknya sangat besar: cuaca ekstrem, kenaikan laut, gagal panen, kepunahan spesies.</li>
+    <li><strong>"Indonesia tidak terdampak karena negara kepulauan."</strong> Salah — Indonesia justru sangat rentan: kenaikan laut menenggelamkan pesisir, cuaca ekstrem merusak pertanian, terumbu karang memutih.</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Cara Mengamati Perubahan Iklim di Lingkungan Sekitar</h5>
+  <ul>
+    <li>Catat suhu harian di rumah Anda selama 1 bulan — bandingkan dengan data 10 tahun lalu (jika ada).</li>
+    <li>Amati pola hujan: apakah hujan lebih intens tetapi lebih singkat?</li>
+    <li>Tanyakan kepada orang tua/kakek-nenek: apakah musim kemarau sekarang lebih panjang daripada dulu?</li>
+    <li>Amati tanaman di sekitar: apakah berbunga/berbuah di waktu yang berbeda dari biasanya?</li>
+    <li>Perhatikan berita: apakah banjir/kekeringan di daerah Anda semakin sering?</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Pengamatan Gejala Perubahan Iklim di Lingkungan Sekitar</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Kelompok / Individu</h5>
+  <p><strong>Alat:</strong> buku catatan, termometer (opsional), akses internet untuk data BMKG, kuesioner sederhana.</p>
+  <p><strong>Langkah:</strong> (1) Wawancarai 3 orang dewasa (orang tua, guru, tetangga) tentang perubahan cuaca/iklim yang mereka amati dalam 10–20 tahun terakhir; (2) catat jawaban mereka tentang: suhu, curah hujan, musim, bencana alam; (3) cari data BMKG tentang suhu dan curah hujan di daerah Anda 10 tahun terakhir; (4) bandingkan hasil wawancara dengan data BMKG; (5) buat laporan singkat: gejala perubahan iklim apa yang teramati di daerah Anda?</p>
+  <p><strong>Tabel data:</strong> isilah — Responden | Perubahan Suhu | Perubahan Hujan | Perubahan Musim | Bencana yang Lebih Sering | Kesimpulan.</p>
+  <p><strong>Analisis:</strong> Apakah hasil wawancara Anda sesuai dengan data ilmiah tentang pemanasan global? Gejala apa yang paling jelas teramati di daerah Anda?</p>
+</div>
+
+<!-- ============ KESIMPULAN ============ -->
+<h2>Kesimpulan</h2>
+<ol>
+  <li><strong>Cuaca</strong> adalah kondisi atmosfer jangka pendek (jam/hari); <strong>iklim</strong> adalah rata-rata cuaca jangka panjang (minimal 30 tahun); <strong>perubahan iklim</strong> adalah pergeseran pola iklim dalam dekade/abad.</li>
+  <li><strong>Pemanasan global</strong> adalah peningkatan suhu rata-rata permukaan bumi; diukur melalui anomali suhu terhadap baseline.</li>
+  <li>Gejala pemanasan global yang teramati: <strong>kenaikan suhu</strong> (~1,1°C sejak pra-industri), <strong>pencairan es</strong> kutub dan gletser, <strong>kenaikan permukaan laut</strong> (~20 cm sejak 1900), <strong>perubahan pola curah hujan</strong>, dan <strong>peningkatan frekuensi bencana alam</strong>.</li>
+  <li>Data ilmiah dari IPCC, NASA, NOAA, dan WMO secara konsisten membuktikan bahwa pemanasan global sedang terjadi dan dipercepat oleh aktivitas manusia.</li>
+  <li>Perubahan iklim juga teramati di Indonesia: suhu naik, hujan ekstrem, rob di pesisir, terumbu karang memutih, musim tanam bergeser.</li>
+  <li>Secara spiritual, gejala pemanasan global adalah peringatan Allah tentang <em>fasād fil ardh</em> (kerusakan di bumi) — kita diperintahkan menjaga keseimbangan (<em>mīzān</em>) alam, bukan merusaknya (QS. Ar-Raḥmān: 7–9, QS. Ar-Rūm: 41).</li>
+</ol>
+
+<!-- ============ PUSTAKA ============ -->
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Intergovernmental Panel on Climate Change (IPCC). (2023). <em>Climate Change 2023: Synthesis Report</em>. Geneva: IPCC.</li>
+  <li>NASA Goddard Institute for Space Studies (GISS). (2024). <em>Global Temperature Anomalies</em>. New York: NASA.</li>
+  <li>National Oceanic and Atmospheric Administration (NOAA). (2024). <em>Annual Climate Report</em>. Washington DC: NOAA.</li>
+  <li>World Meteorological Organization (WMO). (2023). <em>State of the Global Climate 2023</em>. Geneva: WMO.</li>
+  <li>Badan Meteorologi, Klimatologi, dan Geofisika (BMKG). (2024). <em>Prospek Iklim Indonesia 2024</em>. Jakarta: BMKG.</li>
+  <li>Kementerian Lingkungan Hidup dan Kehutanan. (2023). <em>Laporan Status Lingkungan Hidup Indonesia 2023</em>. Jakarta: KLHK.</li>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: Ilmu Pengetahuan Alam (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="8.html">← UTS (Pertemuan 8)</a> | <a href="#top">↑ Ke Atas</a> | <a href="10.html">Pertemuan 10: Penyebab Pemanasan Global (Bagian 1) →</a>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 9</h2>
+  <p class="info">
+    🌡️ Gejala Pemanasan Global dan Perubahan Iklim<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. Perbedaan utama antara cuaca dan iklim adalah…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Cuaca diukur dalam derajat, iklim dalam persen</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Cuaca adalah kondisi jangka pendek, iklim adalah rata-rata jangka panjang (minimal 30 tahun)</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Cuaca hanya terjadi di darat, iklim hanya di laut</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Cuaca dapat diprediksi 100%, iklim tidak bisa diprediksi</span></label></div>
+    <div class="soal"><div class="q">2. Pemanasan global didefinisikan sebagai…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. Peningkatan suhu di satu kota tertentu</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. Peningkatan suhu rata-rata permukaan bumi dalam jangka panjang</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. Musim panas yang lebih panjang dari biasanya</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. Suhu tubuh manusia yang meningkat</span></label></div>
+    <div class="soal"><div class="q">3. Menurut IPCC, suhu rata-rata global telah meningkat sekitar… di atas level pra-industri.</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. 0,5°C</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. 1,1°C</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. 2,5°C</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. 5,0°C</span></label></div>
+    <div class="soal"><div class="q">4. Salah satu gejala pemanasan global yang teramati adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. Es kutub bertambah tebal</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>b. Permukaan laut turun</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. Gletser di seluruh dunia mencair dan menyusut</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. Suhu global menurun setiap tahun</span></label></div>
+    <div class="soal"><div class="q">5. Permukaan laut global telah naik sekitar… sejak tahun 1900.</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. 5 cm</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. 20 cm</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. 1 meter</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. 5 meter</span></label></div>
+    <div class="soal"><div class="q">6. Jika suhu baseline (1951–1980) adalah 14,0°C dan suhu tahun 2023 adalah 14,9°C, maka anomali suhu tahun 2023 adalah…</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. +0,5°C</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. +0,9°C</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. +1,5°C</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. +2,0°C</span></label></div>
+    <div class="soal"><div class="q">7. Lembaga ilmiah PBB yang menilai ilmu perubahan iklim dan menerbitkan laporan berkala adalah…</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. WHO (World Health Organization)</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. UNESCO</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. IPCC (Intergovernmental Panel on Climate Change)</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. UNICEF</span></label></div>
+    <div class="soal"><div class="q">8. Gletser Puncak Jaya di Papua, Indonesia, telah…</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. Bertambah luas sejak 1936</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. Tetap stabil ukurannya</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. Menyusut drastis dan hampir hilang sepenuhnya</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. Berpindah ke lokasi lain</span></label></div>
+    <div class="soal"><div class="q">9. Dua penyebab utama kenaikan permukaan laut adalah…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Ekspansi termal air laut dan pencairan es daratan</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Hujan deras dan angin kencang</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Gempa bumi dan tsunami</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Aktivitas vulkanik dan pasang surut</span></label></div>
+    <div class="soal"><div class="q">10. Ayat Al-Qur'an yang memperingatkan tentang kerusakan di darat dan laut akibat perbuatan manusia adalah…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. QS. Al-Fatihah: 1</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. QS. Al-Ikhlas: 1</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. QS. Ar-Rūm: 41</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. QS. Al-Baqarah: 255</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan perbedaan mendasar antara cuaca, iklim, dan perubahan iklim! Berikan masing-masing satu contoh konkret, dan jelaskan mengapa pemahaman perbedaan ini penting dalam diskusi tentang pemanasan global!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Sebutkan dan jelaskan minimal 4 gejala pemanasan global yang sudah teramati secara ilmiah! Sertakan data atau fakta pendukung untuk setiap gejala!</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Suhu baseline (1951–1980) adalah 14,0°C. Suhu rata-rata global tahun 2020 adalah 14,8°C, dan tahun 2023 adalah 14,9°C. (a) Hitung anomali suhu tahun 2020 dan 2023! (b) Berapa kenaikan suhu dari 2020 ke 2023? (c) Apa yang dapat Anda simpulkan dari tren ini?</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Jelaskan bagaimana perubahan iklim dapat diamati di lingkungan sekitar Anda (kota/kabupaten tempat Anda tinggal)! Sebutkan minimal 3 indikator yang dapat Anda amati langsung, dan jelaskan bagaimana Anda mengamatinya!</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan gejala pemanasan global dengan QS. Ar-Raḥmān: 7–9 (tentang neraca/mīzān) dan QS. Ar-Rūm: 41 (tentang kerusakan di darat dan laut)! Jelaskan, sebagai pelajar Muslim, 4 tindakan nyata yang dapat Anda lakukan untuk menjaga keseimbangan alam dan mengurangi dampak perubahan iklim!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 9">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+/* =========================================================
+   UJI FORMATIF PERTEMUAN 9 — LOGIKA LENGKAP
+   KUNCI JAWABAN PG (nomor 1–10): huruf a=1, b=2, c=3, d=4
+   ========================================================= */
+const KUNCI = [2,2,2,3,2,2,3,3,1,3];
+const TEKS_PG = [
+  "Cuaca adalah kondisi jangka pendek, iklim adalah rata-rata jangka panjang (minimal 30 tahun)",
+  "Peningkatan suhu rata-rata permukaan bumi dalam jangka panjang",
+  "1,1°C",
+  "Gletser di seluruh dunia mencair dan menyusut",
+  "20 cm",
+  "+0,9°C",
+  "IPCC (Intergovernmental Panel on Climate Change)",
+  "Menyusut drastis dan hampir hilang sepenuhnya",
+  "Ekspansi termal air laut dan pencairan es daratan",
+  "QS. Ar-Rūm: 41"
+];
+const TEKS_OPS = {
+  q1:["Cuaca diukur dalam derajat, iklim dalam persen","Cuaca adalah kondisi jangka pendek, iklim adalah rata-rata jangka panjang (minimal 30 tahun)","Cuaca hanya terjadi di darat, iklim hanya di laut","Cuaca dapat diprediksi 100%, iklim tidak bisa diprediksi"],
+  q2:["Peningkatan suhu di satu kota tertentu","Peningkatan suhu rata-rata permukaan bumi dalam jangka panjang","Musim panas yang lebih panjang dari biasanya","Suhu tubuh manusia yang meningkat"],
+  q3:["0,5°C","1,1°C","2,5°C","5,0°C"],
+  q4:["Es kutub bertambah tebal","Permukaan laut turun","Gletser di seluruh dunia mencair dan menyusut","Suhu global menurun setiap tahun"],
+  q5:["5 cm","20 cm","1 meter","5 meter"],
+  q6:["+0,5°C","+0,9°C","+1,5°C","+2,0°C"],
+  q7:["WHO (World Health Organization)","UNESCO","IPCC (Intergovernmental Panel on Climate Change)","UNICEF"],
+  q8:["Bertambah luas sejak 1936","Tetap stabil ukurannya","Menyusut drastis dan hampir hilang sepenuhnya","Berpindah ke lokasi lain"],
+  q9:["Ekspansi termal air laut dan pencairan es daratan","Hujan deras dan angin kencang","Gempa bumi dan tsunami","Aktivitas vulkanik dan pasang surut"],
+  q10:["QS. Al-Fatihah: 1","QS. Al-Ikhlas: 1","QS. Ar-Rūm: 41","QS. Al-Baqarah: 255"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT (AJAX, tanpa pindah halaman) ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 9 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF LENGKAP (jendela cetak → Save as PDF) ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P9 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 9<br><small style='font-size:.9rem'>Gejala Pemanasan Global dan Perubahan Iklim</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Landing Page Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA (.txt) ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 9\nGejala Pemanasan Global dan Perubahan Iklim\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P9_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

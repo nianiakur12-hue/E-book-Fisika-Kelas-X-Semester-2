@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2 — Perubahan (Transformasi) Energi dalam Kehidupan Sehari-hari | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 2: Perubahan (Transformasi) Energi dalam Kehidupan Sehari-hari — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* BOXES */
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  /* VIDEO */
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  /* TABLES */
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  /* CONTOH SOAL */
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  /* FOOTER NAV */
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">📘 BAB 1 • Pertemuan 2</span>
+    <h1>Perubahan (Transformasi) Energi dalam Kehidupan Sehari-hari</h1>
+    <p class="sub">Memahami hukum kekekalan energi, berbagai bentuk transformasi energi, efisiensi, serta penerapannya pada peralatan rumah tangga, kendaraan, pembangkit listrik, dan proses biologis.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="1.html">← Pertemuan Sebelumnya</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="3.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ PENDAHULUAN ============ -->
+<h2 id="sub1">Pendahuluan</h2>
+<p>Pada Pertemuan 1, Anda telah mempelajari bahwa energi tidak dapat diciptakan dan tidak dapat dimusnahkan — ia hanya berpindah atau berubah bentuk. Pernyataan ini bukan sekadar teori abstrak; ia adalah <strong>prinsip yang menggerakkan seluruh alam semesta dan seluruh teknologi manusia</strong>. Setiap kali Anda menyalakan lampu, mengendarai sepeda motor, memasak nasi, bahkan ketika tubuh Anda mencerna makanan, di sana terjadi proses <em>transformasi energi</em>.</p>
+<p><strong>Transformasi energi</strong> adalah perubahan energi dari satu bentuk ke bentuk lain. Contohnya: energi kimia dalam bensin berubah menjadi energi panas dan energi gerak pada mesin kendaraan; energi cahaya matahari berubah menjadi energi listrik pada panel surya; energi listrik di rumah Anda berubah menjadi energi cahaya, panas, bunyi, dan gerak pada berbagai peralatan.</p>
+<p>Pada pertemuan kedua ini, Anda akan mempelajari:</p>
+<ol>
+  <li>Hukum Kekekalan Energi (Hukum Termodinamika I) sebagai fondasi teoretis transformasi energi.</li>
+  <li>Berbagai bentuk transformasi energi yang terjadi di sekitar kita — mulai dari peralatan rumah tangga, kendaraan, pembangkit listrik, hingga proses biologis seperti fotosintesis dan respirasi.</li>
+  <li>Konsep <strong>efisiensi energi</strong> — mengapa tidak semua energi dapat diubah sepenuhnya menjadi bentuk yang kita inginkan, dan ke mana "sisa" energi itu pergi.</li>
+  <li>Dampak transformasi energi terhadap lingkungan — yang menjadi jembatan menuju pembahasan energi terbarukan (Pertemuan 3–6) dan pemanasan global (Bab 2).</li>
+</ol>
+<p>Pemahaman pada pertemuan ini adalah kunci untuk menjawab pertanyaan besar: <em>"Mengapa kita harus beralih ke energi terbarukan?"</em> — karena setiap transformasi energi dari bahan bakar fosil selalu meninggalkan "jejak" berupa panas terbuang dan emisi karbon.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Transformasi Energi dalam Kehidupan Sehari-hari</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk melihat bagaimana energi berubah bentuk dari matahari → tumbuhan → makanan → gerak tubuh, dan dari batubara → panas → listrik → cahaya lampu.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=transformasi+energi+dalam+kehidupan+sehari-hari+fisika+kelas+X" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<!-- ============ KONSEP KUNCI ============ -->
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Transformasi Energi:</strong> perubahan energi dari satu bentuk ke bentuk lain (contoh: energi kimia → energi gerak).</li>
+    <li><strong>Hukum Kekekalan Energi (Termodinamika I):</strong> energi total dalam sistem tertutup adalah tetap; energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk atau berpindah.</li>
+    <li><strong>Efisiensi Energi (η):</strong> perbandingan energi yang berguna terhadap energi total yang dimasukkan; η = (E<sub>berguna</sub> / E<sub>total</sub>) × 100%.</li>
+    <li><strong>Energi Terbuang:</strong> energi yang tidak dimanfaatkan untuk tujuan yang diinginkan, biasanya berubah menjadi panas (kalor) dan bunyi.</li>
+    <li><strong>Rantai Transformasi Energi:</strong> serangkaian perubahan energi berturut-turut sebelum energi sampai ke bentuk akhir yang digunakan.</li>
+  </ul>
+</div>
+
+<!-- ============ STUDI KASUS ============ -->
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: Lampu Pijar vs Lampu LED — Siapa Lebih "Boros"?</h5>
+  <p>Dua keluarga di kompleks perumahan yang sama memasang lampu untuk menerangi ruang tamu. Keluarga A menggunakan <strong>lampu pijar 60 W</strong>, sementara Keluarga B menggunakan <strong>lampu LED 10 W</strong> dengan tingkat kecerahan yang setara.</p>
+  <p><strong>Fakta fisika:</strong></p>
+  <ul>
+    <li>Lampu pijar: hanya ~5% energi listrik yang diubah menjadi cahaya; ~95% terbuang sebagai panas.</li>
+    <li>Lampu LED: ~40–50% energi listrik diubah menjadi cahaya; sisanya panas (jauh lebih sedikit).</li>
+  </ul>
+  <p><strong>Analisis:</strong> jika kedua lampu menyala 8 jam/hari selama 1 bulan (30 hari):</p>
+  <ul>
+    <li>Lampu pijar: 60 W × 8 × 30 = 14.400 Wh = 14,4 kWh</li>
+    <li>Lampu LED: 10 W × 8 × 30 = 2.400 Wh = 2,4 kWh</li>
+  </ul>
+  <p><strong>Kesimpulan:</strong> lampu LED menghemat <strong>12 kWh per bulan</strong> — setara dengan pengurangan emisi CO₂ sekitar 8,4 kg/bulan dari pembangkit listrik berbahan bakar batubara. Inilah mengapa transformasi energi yang <em>efisien</em> bukan hanya soal tagihan listrik, tetapi juga soal menjaga keseimbangan alam.</p>
+</div>
+
+<!-- ============ DALIL ============ -->
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Energi yang Allah "Ubah" untuk Kehidupan</h5>
+  <p>Al-Qur'an berulang kali menggambarkan bagaimana Allah SWT <em>mengubah</em> satu bentuk ciptaan menjadi bentuk lain untuk menopang kehidupan — sebuah gambaran nyata dari transformasi energi:</p>
+  <p class="dalil-ar">أَلَمْ تَرَ أَنَّ اللَّهَ أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجْنَا بِهِ ثَمَرَاتٍ مُخْتَلِفًا أَلْوَانُهَا</p>
+  <p class="dalil-id">"Tidakkah kamu melihat bahwasanya Allah menurunkan hujan dari langit lalu Kami hasilkan dengan hujan itu buah-buahan yang beraneka macam jenisnya?" (QS. Fāṭir [35]: 27)</p>
+  <p class="dalil-ar">اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ ۖ الْمِصْبَاحُ فِي زُجَاجَةٍ ۖ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ لَا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ ۚ نُورٌ عَلَىٰ نُورٍ</p>
+  <p class="dalil-id">"Allah (Pemberi) cahaya (kepada) langit dan bumi. Perumpamaan cahaya-Nya, seperti sebuah lubang yang tak tembus, yang di dalamnya ada pelita besar. Pelita itu di dalam kaca (dan) kaca itu seakan-akan bintang (yang bercahaya) seperti mutiara, yang dinyalakan dengan minyak dari pohon yang banyak berkahnya (zaitun), (pohon) yang tumbuh tidak di sebelah timur (sesuatu) dan tidak pula di sebelah barat(nya), yang minyaknya (saja) hampir-hampir menerangi, walaupun tidak disentuh api. Cahaya di atas cahaya..." (QS. An-Nūr [24]: 35)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam suatu tanaman, lalu burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320). Hadits ini menggambarkan <strong>rantai transformasi energi</strong>: energi matahari → fotosintesis tumbuhan → makanan → energi gerak makhluk hidup → pahala (energi spiritual).</p>
+  <p><strong>Refleksi:</strong> setiap kali kita menggunakan listrik, bensin, atau makanan, kita sedang "meminjam" energi yang Allah ciptakan dan ubah bentuknya. Boros energi berarti menyia-nyiakan amanah; hemat energi berarti bersyukur atas karunia-Nya.</p>
+</div>
+
+<!-- ============ 2.1 ============ -->
+<h2>2.1 Hukum Kekekalan Energi (Hukum Termodinamika I)</h2>
+<p>Hukum Kekekalan Energi, yang juga dikenal sebagai <strong>Hukum Termodinamika Pertama</strong>, menyatakan:</p>
+<div class="rumus">Energi tidak dapat diciptakan dan tidak dapat dimusnahkan; energi hanya dapat berubah bentuk atau berpindah dari satu sistem ke sistem lain.</div>
+<p>Secara matematis, untuk sistem tertutup:</p>
+<div class="rumus">ΔE<sub>sistem</sub> = Q − W<small>ΔE = perubahan energi dalam sistem, Q = kalor yang ditambahkan ke sistem, W = usaha yang dilakukan sistem</small></div>
+<p>Dalam konteks mekanika sederhana (tanpa kalor), hukum ini terwujud sebagai <strong>Hukum Kekekalan Energi Mekanik</strong> yang telah Anda pelajari di Pertemuan 1: Eₘ₁ = Eₘ₂.</p>
+<p><strong>Implikasi penting:</strong> ketika kita "menggunakan" energi — misalnya menyalakan lampu — energi tidak hilang. Ia hanya berubah dari energi listrik menjadi energi cahaya + energi panas. Energi panas yang terbuang ke lingkungan tidak dapat dikumpulkan kembali untuk menyalakan lampu itu lagi (ini akan dibahas lebih lanjut pada Hukum Termodinamika II di kelas XI).</p>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — Energi pada Benda Jatuh</div>
+  <p>Sebuah bola bermassa 0,5 kg dijatuhkan dari ketinggian 20 m (g = 10 m/s², gesekan udara diabaikan). Hitung energi kinetik bola saat berada pada ketinggian 5 m dari tanah!</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> m = 0,5 kg; h₁ = 20 m; h₂ = 5 m; v₁ = 0<br>
+    <strong>Eₘ di puncak:</strong> Eₘ₁ = mgh₁ = 0,5 × 10 × 20 = 100 J<br>
+    <strong>Kekekalan Eₘ:</strong> Eₘ₁ = Eₘ₂ → 100 = ½mv₂² + mgh₂<br>
+    100 = ½(0,5)v₂² + 0,5 × 10 × 5 = 0,25v₂² + 25<br>
+    0,25v₂² = 75 → v₂² = 300 → v₂ ≈ 17,3 m/s<br>
+    <strong>Eₖ di h = 5 m:</strong> Eₖ = ½mv₂² = ½ × 0,5 × 300 = <strong>75 J</strong><br>
+    <em>Verifikasi:</em> Eₚ di h=5 m = 25 J; Eₖ + Eₚ = 75 + 25 = 100 J ✓
+  </div>
+</div>
+
+<!-- ============ 2.2 ============ -->
+<h2>2.2 Bentuk-Bentuk Transformasi Energi dalam Kehidupan Sehari-hari</h2>
+<p>Transformasi energi terjadi di mana-mana. Berikut adalah bentuk-bentuk transformasi yang paling umum dijumpai:</p>
+
+<h3>2.2.1 Transformasi pada Peralatan Rumah Tangga</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Peralatan</th><th>Energi Masuk</th><th>Energi Keluar (Berguna)</th><th>Energi Terbuang</th></tr>
+  <tr><td>Lampu pijar</td><td>Listrik</td><td>Cahaya (~5%)</td><td>Panas (~95%)</td></tr>
+  <tr><td>Lampu LED</td><td>Listrik</td><td>Cahaya (~40–50%)</td><td>Panas (~50–60%)</td></tr>
+  <tr><td>Setrika listrik</td><td>Listrik</td><td>Panas</td><td>Sedikit cahaya &amp; bunyi</td></tr>
+  <tr><td>Kipas angin</td><td>Listrik</td><td>Gerak (kinetik) udara</td><td>Panas &amp; bunyi</td></tr>
+  <tr><td>Televisi</td><td>Listrik</td><td>Cahaya &amp; bunyi</td><td>Panas</td></tr>
+  <tr><td>Rice cooker</td><td>Listrik</td><td>Panas (memasak)</td><td>Panas ke lingkungan</td></tr>
+  <tr><td>Charger HP</td><td>Listrik</td><td>Kimia (baterai)</td><td>Panas</td></tr>
+</table></div>
+
+<h3>2.2.2 Transformasi pada Kendaraan</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Kendaraan</th><th>Rantai Transformasi Energi</th></tr>
+  <tr><td>Mobil bensin</td><td>Kimia (bensin) → Panas (pembakaran) → Gerak (piston) → Gerak (roda)</td></tr>
+  <tr><td>Mobil diesel</td><td>Kimia (solar) → Panas → Gerak → Gerak</td></tr>
+  <tr><td>Mobil listrik</td><td>Kimia (baterai) → Listrik → Gerak (motor listrik) → Gerak (roda)</td></tr>
+  <tr><td>Sepeda motor</td><td>Kimia (bensin) → Panas → Gerak → Gerak</td></tr>
+  <tr><td>Sepeda (manusia)</td><td>Kimia (makanan) → Gerak (otot) → Gerak (roda)</td></tr>
+</table></div>
+
+<h3>2.2.3 Transformasi pada Pembangkit Listrik</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Pembangkit</th><th>Rantai Transformasi Energi</th><th>Sumber Energi Awal</th></tr>
+  <tr><td>PLTA</td><td>Potensial (air) → Kinetik (air jatuh) → Kinetik (turbin) → Listrik (generator)</td><td>Air (terbarukan)</td></tr>
+  <tr><td>PLTB</td><td>Kinetik (angin) → Kinetik (turbin) → Listrik</td><td>Angin (terbarukan)</td></tr>
+  <tr><td>PLTS (panel surya)</td><td>Cahaya (foton) → Listrik (efek fotovoltaik)</td><td>Matahari (terbarukan)</td></tr>
+  <tr><td>PLTU (batubara)</td><td>Kimia (batubara) → Panas (pembakaran) → Kinetik (uap) → Kinetik (turbin) → Listrik</td><td>Batubara (tak terbarukan)</td></tr>
+  <tr><td>PLTG (gas)</td><td>Kimia (gas) → Panas → Kinetik (turbin gas) → Listrik</td><td>Gas alam (tak terbarukan)</td></tr>
+  <tr><td>PLTN</td><td>Nuklir (fisi uranium) → Panas → Kinetik (uap) → Kinetik (turbin) → Listrik</td><td>Uranium (tak terbarukan)</td></tr>
+  <tr><td>PLTP</td><td>Panas (uap bumi) → Kinetik (turbin) → Listrik</td><td>Geotermal (terbarukan)</td></tr>
+</table></div>
+
+<h3>2.2.4 Transformasi dalam Proses Biologis</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Proses</th><th>Transformasi Energi</th><th>Tempat Terjadi</th></tr>
+  <tr><td>Fotosintesis</td><td>Cahaya (matahari) → Kimia (glukosa)</td><td>Kloroplas tumbuhan</td></tr>
+  <tr><td>Respirasi sel</td><td>Kimia (glukosa) → Kimia (ATP) + Panas</td><td>Mitokondria sel</td></tr>
+  <tr><td>Kontraksi otot</td><td>Kimia (ATP) → Gerak (kinetik) + Panas</td><td>Serabut otot</td></tr>
+  <tr><td>Impuls saraf</td><td>Kimia (ion) → Listrik (potensial aksi)</td><td>Neuron</td></tr>
+  <tr><td>Pendengaran</td><td>Bunyi (gelombang) → Listrik (impuls saraf)</td><td>Koklea telinga</td></tr>
+  <tr><td>Penglihatan</td><td>Cahaya (foton) → Listrik (impuls saraf)</td><td>Retina mata</td></tr>
+</table></div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Rantai Transformasi pada PLTA</div>
+  <p>Air dengan massa 1.000 kg jatuh dari ketinggian 50 m di sebuah PLTA (g = 10 m/s²). Jika efisiensi turbin-generator 80%, berapa energi listrik yang dihasilkan?</p>
+  <div class="penyelesaian">
+    <strong>Energi potensial air:</strong> Eₚ = mgh = 1000 × 10 × 50 = 500.000 J = 500 kJ<br>
+    <strong>Energi kinetik saat tiba di turbin</strong> (tanpa gesekan): Eₖ = Eₚ = 500 kJ<br>
+    <strong>Energi listrik</strong> = η × Eₖ = 0,80 × 500 = <strong>400 kJ</strong><br>
+    <em>Energi terbuang = 100 kJ (menjadi panas &amp; bunyi pada turbin)</em>
+  </div>
+</div>
+
+<!-- ============ 2.3 ============ -->
+<h2>2.3 Efisiensi Transformasi Energi</h2>
+<p>Tidak ada transformasi energi yang 100% efisien — selalu ada sebagian energi yang "terbuang" menjadi bentuk yang tidak kita inginkan (biasanya panas). <strong>Efisiensi energi</strong> didefinisikan sebagai:</p>
+<div class="rumus">η = (E<sub>berguna</sub> / E<sub>total masuk</sub>) × 100%<small>η = efisiensi (dalam %), E<sub>berguna</sub> = energi yang dimanfaatkan, E<sub>total</sub> = energi yang dimasukkan</small></div>
+<p>Atau dalam bentuk daya (P = E/t):</p>
+<div class="rumus">η = (P<sub>keluar</sub> / P<sub>masuk</sub>) × 100%</div>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Alat/Proses</th><th>Efisiensi Khas</th><th>Keterangan</th></tr>
+  <tr><td>Lampu pijar</td><td>~5%</td><td>Sangat tidak efisien — 95% jadi panas</td></tr>
+  <tr><td>Lampu LED</td><td>40–50%</td><td>Jauh lebih efisien</td></tr>
+  <tr><td>Mesin bensin</td><td>20–30%</td><td>Sebagian besar energi jadi panas knalpot &amp; radiator</td></tr>
+  <tr><td>Mesin diesel</td><td>30–45%</td><td>Lebih efisien dari bensin</td></tr>
+  <tr><td>Motor listrik</td><td>85–95%</td><td>Sangat efisien</td></tr>
+  <tr><td>Panel surya</td><td>15–22%</td><td>Terus meningkat dengan teknologi baru</td></tr>
+  <tr><td>PLTA</td><td>85–90%</td><td>Salah satu pembangkit paling efisien</td></tr>
+  <tr><td>PLTU batubara</td><td>33–40%</td><td>Banyak energi terbuang sebagai panas</td></tr>
+  <tr><td>Tubuh manusia (otot)</td><td>20–25%</td><td>75–80% energi makanan jadi panas tubuh</td></tr>
+</table></div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 3 — Efisiensi Mesin</div>
+  <p>Sebuah mesin mobil menerima 80.000 J energi dari pembakaran bensin dan menghasilkan 20.000 J energi gerak. Hitung efisiensi mesin dan energi yang terbuang!</p>
+  <div class="penyelesaian">
+    η = (E<sub>berguna</sub> / E<sub>masuk</sub>) × 100% = (20.000 / 80.000) × 100% = <strong>25%</strong><br>
+    Energi terbuang = 80.000 − 20.000 = <strong>60.000 J</strong> (menjadi panas mesin, panas knalpot, bunyi, gesekan)
+  </div>
+</div>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"Energi bisa habis."</strong> Salah — energi total alam semesta tetap. Yang "habis" adalah <em>sumber energi yang mudah dimanfaatkan</em> (misalnya minyak bumi), bukan energinya sendiri.</li>
+    <li><strong>"Mesin 100% efisien itu mungkin."</strong> Tidak mungkin — Hukum Termodinamika II melarangnya. Selalu ada energi yang terbuang sebagai panas.</li>
+    <li><strong>"Lampu hemat energi tidak menghasilkan panas."</strong> Salah — semua peralatan listrik menghasilkan panas, hanya jumlahnya lebih sedikit pada lampu hemat energi.</li>
+    <li><strong>"Fotosintesis mengubah energi panas menjadi kimia."</strong> Salah — fotosintesis mengubah energi <em>cahaya</em> (bukan panas) menjadi energi kimia.</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Tips Menghemat Energi di Rumah</h5>
+  <ul>
+    <li>Ganti lampu pijar dengan <strong>LED</strong> — hemat hingga 80% listrik untuk pencahayaan yang sama.</li>
+    <li>Matikan peralatan yang tidak digunakan — <em>standby mode</em> tetap mengonsumsi listrik.</li>
+    <li>Gunakan <strong>AC suhu 24–26°C</strong>, bukan 18°C — setiap penurunan 1°C menambah konsumsi ~6%.</li>
+    <li>Jemur pakaian di bawah matahari, bukan dengan mesin pengering.</li>
+    <li>Pilih peralatan dengan <strong>label hemat energi</strong> (bintang energi).</li>
+    <li>Manfaatkan cahaya matahari siang hari — buka tirai, matikan lampu.</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Percobaan Sederhana "Efisiensi Lampu"</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Kelompok</h5>
+  <p><strong>Alat:</strong> 1 lampu pijar 25 W, 1 lampu LED 5 W (kecerahan setara), termometer inframerah (atau termometer biasa), stopwatch, meteran listrik (kWh meter rumah).</p>
+  <p><strong>Langkah:</strong> (1) Nyalakan lampu pijar selama 10 menit, ukur suhu permukaan dengan termometer; (2) matikan, tunggu dingin; (3) nyalakan lampu LED 10 menit, ukur suhu permukaan; (4) catat selisih kenaikan suhu.</p>
+  <p><strong>Analisis:</strong> Lampu mana yang lebih panas? Mengapa? Hubungkan dengan konsep efisiensi — energi yang "tidak menjadi cahaya" pasti menjadi panas. Lampu yang lebih panas = lebih tidak efisien.</p>
+  <p><strong>Tabel data:</strong> isilah — Jenis Lampu | Daya (W) | Suhu awal (°C) | Suhu akhir (°C) | Kenaikan suhu (°C) | Kesimpulan efisiensi.</p>
+</div>
+
+<!-- ============ KESIMPULAN ============ -->
+<h2>Kesimpulan</h2>
+<ol>
+  <li>Hukum Kekekalan Energi (Termodinamika I): energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk atau berpindah.</li>
+  <li>Transformasi energi terjadi di mana-mana: pada peralatan rumah tangga, kendaraan, pembangkit listrik, dan proses biologis (fotosintesis, respirasi, kontraksi otot).</li>
+  <li>Setiap transformasi energi melibatkan <strong>energi berguna</strong> dan <strong>energi terbuang</strong> (biasanya panas).</li>
+  <li>Efisiensi energi (η) = (E<sub>berguna</sub> / E<sub>total</sub>) × 100% — tidak ada transformasi yang 100% efisien.</li>
+  <li>Rantai transformasi energi pada pembangkit listrik: sumber energi → panas/kinetik → turbin → generator → listrik → peralatan → bentuk akhir (cahaya/gerak/panas).</li>
+  <li>Menghemat energi = mengurangi transformasi yang tidak perlu = mengurangi emisi karbon = menjaga keseimbangan alam (mīzān) yang telah Allah tetapkan.</li>
+</ol>
+
+<!-- ============ PUSTAKA ============ -->
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>Halliday, D., Resnick, R., &amp; Walker, J. (2014). <em>Fundamentals of Physics</em> (10th ed.). Wiley.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian ESDM. (2024). <em>Statistik Energi Terbarukan Indonesia</em>. Jakarta: Kementerian ESDM RI.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: Ilmu Pengetahuan Alam (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Cengage Learning.</li>
+  <li>Serway, R. A., &amp; Vuille, C. (2021). <em>College Physics</em> (11th ed.). Cengage Learning.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="1.html">← Pertemuan 1: Energi Potensial, Kinetik, Mekanik</a> | <a href="#top">↑ Ke Atas</a> | <a href="3.html">Pertemuan 3: Sumber Energi →</a>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 2</h2>
+  <p class="info">
+    ⚛️ Perubahan (Transformasi) Energi dalam Kehidupan Sehari-hari<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. Hukum Kekekalan Energi (Hukum Termodinamika I) menyatakan bahwa…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Energi dapat diciptakan dari ketiadaan</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Energi dapat dimusnahkan menjadi nol</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Energi selalu bertambah seiring waktu</span></label></div>
+    <div class="soal"><div class="q">2. Transformasi energi yang terjadi pada lampu LED adalah…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. Energi kimia → energi cahaya</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. Energi listrik → energi cahaya + panas</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. Energi cahaya → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. Energi panas → energi cahaya</span></label></div>
+    <div class="soal"><div class="q">3. Pada pembangkit listrik tenaga air (PLTA), urutan transformasi energi yang benar adalah…</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. Listrik → kinetik → potensial</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. Potensial → kinetik → kinetik turbin → listrik</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. Kimia → panas → listrik</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. Cahaya → listrik → kinetik</span></label></div>
+    <div class="soal"><div class="q">4. Sebuah mesin menerima 100.000 J energi dari bahan bakar dan menghasilkan 25.000 J energi gerak. Efisiensi mesin tersebut adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. 10%</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>b. 25%</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. 50%</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. 75%</span></label></div>
+    <div class="soal"><div class="q">5. Pada proses fotosintesis, transformasi energi yang terjadi adalah…</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. Energi kimia → energi cahaya</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. Energi panas → energi kimia</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. Energi cahaya → energi kimia</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. Energi kinetik → energi potensial</span></label></div>
+    <div class="soal"><div class="q">6. Energi yang "terbuang" dalam setiap transformasi energi umumnya berubah menjadi…</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. Energi cahaya</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. Energi bunyi</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. Energi panas (kalor)</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. Energi nuklir</span></label></div>
+    <div class="soal"><div class="q">7. Lampu pijar 60 W dan lampu LED 10 W menghasilkan kecerahan yang setara. Jika keduanya menyala 10 jam, energi listrik yang dihemat oleh LED adalah…</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. 100 Wh</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. 500 Wh</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. 600 Wh</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. 700 Wh</span></label></div>
+    <div class="soal"><div class="q">8. Transformasi energi pada tubuh manusia saat berlari adalah…</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. Cahaya → kimia → gerak</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. Kimia (makanan) → kimia (ATP) → gerak + panas</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. Listrik → kimia → gerak</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. Panas → gerak → kimia</span></label></div>
+    <div class="soal"><div class="q">9. Pernyataan yang BENAR tentang efisiensi energi adalah…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Mesin 100% efisien dapat dibuat dengan teknologi canggih</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Efisiensi = (energi terbuang / energi total) × 100%</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Tidak ada transformasi energi yang 100% efisien</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Motor listrik lebih tidak efisien daripada mesin bensin</span></label></div>
+    <div class="soal"><div class="q">10. Pada panel surya (PLTS), transformasi energi yang terjadi adalah…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. Energi panas → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. Energi cahaya (foton) → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. Energi kinetik → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. Energi kimia → energi listrik</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan Hukum Kekekalan Energi (Hukum Termodinamika I) dengan bahasa Anda sendiri! Berikan dua contoh transformasi energi dalam kehidupan sehari-hari yang membuktikan hukum tersebut!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Bandingkan transformasi energi pada PLTA, PLTU (batubara), dan PLTS (panel surya)! Tuliskan rantai transformasi energinya dan jelaskan mana yang paling ramah lingkungan beserta alasannya!</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Sebuah mesin mobil menerima 200.000 J energi dari bensin dan menghasilkan 50.000 J energi gerak. Hitung: (a) efisiensi mesin, (b) energi yang terbuang, (c) ke mana energi terbuang itu pergi?</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Jelaskan rantai transformasi energi yang terjadi mulai dari matahari → tumbuhan → nasi yang Anda makan → Anda berlari! Sebutkan minimal 4 tahap transformasi dan di mana setiap tahap terjadi!</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan konsep efisiensi energi dengan QS. Al-A'rāf: 31 ("…makan dan minumlah, dan jangan berlebih-lebihan…") serta QS. Al-Isrā': 26–27 tentang larangan tabdzīr (pemborosan)! Sebutkan 3 tindakan nyata hemat energi yang dapat Anda lakukan di rumah dan sekolah!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 2">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+/* =========================================================
+   UJI FORMATIF PERTEMUAN 2 — LOGIKA LENGKAP
+   KUNCI JAWABAN PG (nomor 1–10): huruf a=1, b=2, c=3, d=4
+   ========================================================= */
+const KUNCI = [3,2,2,2,3,3,2,2,3,2];
+const TEKS_PG = [
+  "Energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk",
+  "Energi listrik → energi cahaya + panas",
+  "Potensial → kinetik → kinetik turbin → listrik",
+  "25%",
+  "Energi cahaya → energi kimia",
+  "Energi panas (kalor)",
+  "500 Wh",
+  "Kimia (makanan) → kimia (ATP) → gerak + panas",
+  "Tidak ada transformasi energi yang 100% efisien",
+  "Energi cahaya (foton) → energi listrik"
+];
+const TEKS_OPS = {
+  q1:["Energi dapat diciptakan dari ketiadaan","Energi dapat dimusnahkan menjadi nol","Energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk","Energi selalu bertambah seiring waktu"],
+  q2:["Energi kimia → energi cahaya","Energi listrik → energi cahaya + panas","Energi cahaya → energi listrik","Energi panas → energi cahaya"],
+  q3:["Listrik → kinetik → potensial","Potensial → kinetik → kinetik turbin → listrik","Kimia → panas → listrik","Cahaya → listrik → kinetik"],
+  q4:["10%","25%","50%","75%"],
+  q5:["Energi kimia → energi cahaya","Energi panas → energi kimia","Energi cahaya → energi kimia","Energi kinetik → energi potensial"],
+  q6:["Energi cahaya","Energi bunyi","Energi panas (kalor)","Energi nuklir"],
+  q7:["100 Wh","500 Wh","600 Wh","700 Wh"],
+  q8:["Cahaya → kimia → gerak","Kimia (makanan) → kimia (ATP) → gerak + panas","Listrik → kimia → gerak","Panas → gerak → kimia"],
+  q9:["Mesin 100% efisien dapat dibuat","Efisiensi = (energi terbuang/total)×100%","Tidak ada transformasi energi yang 100% efisien","Motor listrik lebih tidak efisien dari mesin bensin"],
+  q10:["Energi panas → listrik","Energi cahaya (foton) → listrik","Energi kinetik → listrik","Energi kimia → listrik"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT (AJAX, tanpa pindah halaman) ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 2 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF LENGKAP (jendela cetak → Save as PDF) ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P2 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 2<br><small style='font-size:.9rem'>Perubahan (Transformasi) Energi dalam Kehidupan Sehari-hari</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Landing Page Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA (.txt) ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 2\nPerubahan (Transformasi) Energi dalam Kehidupan Sehari-hari\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P2_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

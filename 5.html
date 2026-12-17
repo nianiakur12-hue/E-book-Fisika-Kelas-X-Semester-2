@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5 — Sumber Energi Terbarukan: Energi Air dan Energi Geotermal | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 5: Sumber Energi Terbarukan (Alternatif): Energi Air dan Energi Geotermal — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* BOXES */
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  /* VIDEO */
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  /* TABLES */
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  /* RUMUS */
+  .rumus{background:#0f2447;color:#eaf6ff;border-radius:10px;padding:16px 22px;margin:14px 0;font-size:1.15rem;text-align:center;font-family:'Cambria Math','Times New Roman',serif}
+  .rumus small{display:block;color:#9fb3d1;font-family:'Segoe UI',sans-serif;font-size:.8rem;margin-top:6px}
+
+  /* CONTOH SOAL */
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  /* FOOTER NAV */
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">📘 BAB 1 • Pertemuan 5</span>
+    <h1>Sumber Energi Terbarukan (Alternatif): Energi Air dan Energi Geotermal</h1>
+    <p class="sub">Memahami prinsip kerja Pembangkit Listrik Tenaga Air (PLTA) dan Pembangkit Listrik Tenaga Panas Bumi (PLTP), potensi kedua energi terbarukan ini di Indonesia, serta aplikasi dan tantangannya dalam transisi energi global.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="4.html">← Pertemuan Sebelumnya</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="6.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ PENDAHULUAN ============ -->
+<h2 id="sub1">Pendahuluan</h2>
+<p>Pada Pertemuan 4, Anda telah mempelajari energi surya dan energi angin sebagai dua sumber energi terbarukan yang paling cepat berkembang di dunia. Pada pertemuan kelima ini, kita akan membahas dua sumber energi terbarukan lain yang sama pentingnya — dan khususnya sangat relevan untuk Indonesia — yaitu <strong>energi air (hidro)</strong> dan <strong>energi panas bumi (geotermal)</strong>.</p>
+<p><strong>Energi air</strong> adalah energi yang berasal dari gerakan atau ketinggian air. Air yang jatuh dari tempat tinggi memiliki energi potensial gravitasi yang besar; ketika air itu jatuh, energi potensialnya berubah menjadi energi kinetik yang dapat menggerakkan turbin dan menghasilkan listrik. Pembangkit yang memanfaatkan energi ini disebut <strong>Pembangkit Listrik Tenaga Air (PLTA)</strong>.</p>
+<p><strong>Energi geotermal</strong> (panas bumi) adalah energi panas yang tersimpan di dalam kerak bumi. Panas ini berasal dari peluruhan radioaktif batuan di dalam bumi dan dari panas sisa pembentukan bumi miliaran tahun lalu. Di wilayah dengan aktivitas vulkanik seperti Indonesia, panas bumi dapat diakses relatif dekat dengan permukaan dan digunakan untuk menghasilkan listrik melalui <strong>Pembangkit Listrik Tenaga Panas Bumi (PLTP)</strong>.</p>
+<p>Pada pertemuan kelima ini, Anda akan mempelajari:</p>
+<ol>
+  <li>Prinsip kerja PLTA, jenis-jenis PLTA berdasarkan kapasitas, dan rumus daya hidroelektrik.</li>
+  <li>Prinsip kerja PLTP, sumber panas bumi, dan teknologi yang digunakan.</li>
+  <li>Potensi energi air dan geotermal di Indonesia — mengapa Indonesia adalah salah satu negara dengan potensi terbesar di dunia.</li>
+  <li>Aplikasi nyata energi air dan geotermal dalam kehidupan sehari-hari dan industri.</li>
+  <li>Tantangan dan solusi dalam pemanfaatan energi air dan geotermal.</li>
+</ol>
+<p>Pemahaman pada pertemuan ini akan membantu Anda menjawab pertanyaan: <em>"Mengapa Indonesia disebut sebagai 'ring of fire' yang justru menjadi berkah energi?"</em> — jawabannya terletak pada posisi geografis Indonesia di Cincin Api Pasifik yang memberikan kekayaan panas bumi, serta banyaknya sungai dan curah hujan tinggi yang memberikan potensi hidroelektrik luar biasa.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Cara Kerja PLTA dan PLTP</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk memahami bagaimana air yang jatuh dari bendungan dan uap panas dari dalam bumi dapat diubah menjadi listrik yang menerangi rumah kita.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=cara+kerja+PLTA+PLTP+panas+bumi+indonesia" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<!-- ============ KONSEP KUNCI ============ -->
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Energi Air (Hidro):</strong> energi yang berasal dari gerakan atau ketinggian air; dapat diubah menjadi listrik menggunakan turbin air.</li>
+    <li><strong>PLTA (Pembangkit Listrik Tenaga Air):</strong> pembangkit listrik yang mengubah energi potensial gravitasi air menjadi energi listrik.</li>
+    <li><strong>Head (Tinggi Jatuh):</strong> perbedaan ketinggian antara permukaan air di waduk dengan turbin; semakin besar head, semakin besar energi yang dihasilkan.</li>
+    <li><strong>Debit Air (Q):</strong> volume air yang mengalir per satuan waktu (m³/s); semakin besar debit, semakin besar daya.</li>
+    <li><strong>Energi Geotermal (Panas Bumi):</strong> energi panas yang tersimpan di dalam kerak bumi, berasal dari peluruhan radioaktif dan panas primordial.</li>
+    <li><strong>PLTP (Pembangkit Listrik Tenaga Panas Bumi):</strong> pembangkit listrik yang menggunakan uap panas dari dalam bumi untuk memutar turbin.</li>
+    <li><strong>Gradien Geotermal:</strong> kenaikan suhu rata-rata per kedalaman tertentu di dalam bumi (~25–30°C per km di kerak bumi).</li>
+    <li><strong>Cincin Api Pasifik (Ring of Fire):</strong> jalur aktivitas vulkanik dan seismik yang mengelilingi Samudra Pasifik; Indonesia terletak di jalur ini.</li>
+  </ul>
+</div>
+
+<!-- ============ STUDI KASUS ============ -->
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: PLTA Asahan — Raksasa Energi dari Danau Toba</h5>
+  <p><strong>PLTA Asahan</strong> di Sumatera Utara adalah salah satu pembangkit listrik tenaga air terbesar di Indonesia. Pembangkit ini memanfaatkan aliran air dari <strong>Danau Toba</strong> — danau vulkanik terbesar di dunia — yang mengalir melalui Sungai Asahan menuju Selat Malaka.</p>
+  <p><strong>Data teknis:</strong></p>
+  <ul>
+    <li>Total kapasitas terpasang: ~603 MW (PLTA Sigura-gura, Tangga, dan Sipansihaporas)</li>
+    <li>Head (tinggi jatuh): hingga 178 meter di PLTA Sigura-gura</li>
+    <li>Debit air: ratusan m³/s dari Danau Toba</li>
+    <li>Memasuki operasi sejak 1980-an</li>
+  </ul>
+  <p><strong>Dampak:</strong> PLTA Asahan memasok listrik untuk industri aluminium (PT Inalum/INA) di Kuala Tanjung dan jaringan listrik Sumatera Utara. Pembangkit ini juga menjadi contoh bagaimana energi terbarukan dapat mendukung industrialisasi nasional secara berkelanjutan.</p>
+  <p><strong>Pelajaran:</strong> Indonesia memiliki ribuan sungai dan danau yang berpotensi untuk PLTA. Namun, pemanfaatan energi air harus memperhatikan keseimbangan ekologi — tidak boleh merusak ekosistem sungai dan mengorbankan masyarakat lokal.</p>
+</div>
+
+<!-- ============ DALIL ============ -->
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Air sebagai Sumber Kehidupan dan Kekuatan</h5>
+  <p>Al-Qur'an menempatkan air sebagai salah satu nikmat Allah yang paling fundamental — sumber kehidupan sekaligus sumber kekuatan yang dapat dimanfaatkan manusia:</p>
+  <p class="dalil-ar">وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ ۖ أَفَلَا يُؤْمِنُونَ</p>
+  <p class="dalil-id">"Dan dari air Kami jadikan segala sesuatu yang hidup. Maka mengapakah mereka tiada juga beriman?" (QS. Al-Anbiyā' [21]: 30)</p>
+  <p class="dalil-ar">أَفَرَأَيْتُمُ الْمَاءَ الَّذِي تَشْرَبُونَ ﴿٦٨﴾ أَأَنْتُمْ أَنْزَلْتُمُوهُ مِنَ الْمُزْنِ أَمْ نَحْنُ الْمُنْزِلُونَ</p>
+  <p class="dalil-id">"Maka terangkanlah kepadaku tentang air yang kamu minum. Kamukah yang menurunkannya atau Kami yang menurunkannya?" (QS. Al-Wāqi'ah [56]: 68–69)</p>
+  <p class="dalil-ar">وَمَا أَنْزَلَ اللَّهُ مِنَ السَّمَاءِ مِنْ مَاءٍ فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِنْ كُلِّ دَابَّةٍ</p>
+  <p class="dalil-id">"Dan Allah menurunkan dari langit air (hujan) dan dengan air itu Dia hidupkan bumi sesudah matinya. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Tuhan) bagi orang-orang yang mendengarkan (pelajaran)." (QS. An-Naḥl [16]: 65)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Sedekah yang paling utama adalah memberikan air (untuk diminum)."</em> (HR. Abu Dawud no. 1683 — hadits shahih). Hadits ini menunjukkan betapa mulianya air dalam Islam — bukan hanya sebagai sumber kehidupan, tetapi juga sebagai bentuk ibadah ketika dibagikan.</p>
+  <p><strong>Refleksi:</strong> air adalah amanah Allah yang harus dijaga kebersihannya dan dimanfaatkan dengan bijak. Membangun PLTA yang ramah lingkungan dan tidak merusak ekosistem sungai adalah bentuk syukur atas nikmat air. Demikian pula, panas bumi adalah "api" yang Allah letakkan di dalam bumi — menggunakannya untuk kemaslahatan manusia adalah wujud <em>istikhlāf</em> (kekhalifahan) yang bertanggung jawab.</p>
+</div>
+
+<!-- ============ 5.1 ============ -->
+<h2>5.1 Energi Air (Hidro): Prinsip Kerja dan Aplikasi</h2>
+<p><strong>Energi air</strong> (hidroelektrik) adalah energi yang berasal dari gerakan atau ketinggian air. Prinsip dasarnya sederhana: air yang berada di tempat tinggi memiliki <strong>energi potensial gravitasi</strong> (Eₚ = mgh). Ketika air jatuh, energi potensial ini berubah menjadi <strong>energi kinetik</strong> yang dapat menggerakkan turbin, lalu turbin memutar generator untuk menghasilkan listrik.</p>
+
+<h3>5.1.1 Prinsip Kerja PLTA</h3>
+<p>PLTA bekerja dengan cara:</p>
+<ol>
+  <li>Air dibendung di waduk (dam) untuk menciptakan <strong>head</strong> (tinggi jatuh).</li>
+  <li>Air dialirkan melalui <strong>penstock</strong> (pipa pesat) menuju turbin di bagian bawah.</li>
+  <li>Air menggerakkan <strong>turbin</strong> (biasanya turbin Francis, Kaplan, atau Pelton tergantung head dan debit).</li>
+  <li>Turbin memutar <strong>generator</strong> yang menghasilkan listrik.</li>
+  <li>Listrik dinaikkan tegangannya oleh <strong>transformator</strong> dan disalurkan ke jaringan.</li>
+  <li>Air keluar dari turbin dan kembali ke sungai (tidak dikonsumsi, hanya "melewati").</li>
+</ol>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Komponen PLTA</th><th>Fungsi</th></tr>
+  <tr><td>Bendungan (Dam)</td><td>Menahan air untuk menciptakan waduk dan head (tinggi jatuh)</td></tr>
+  <tr><td>Waduk (Reservoir)</td><td>Menyimpan air dan mengatur debit aliran</td></tr>
+  <tr><td>Intake</td><td>Pintu masuk air dari waduk ke penstock</td></tr>
+  <tr><td>Penstock (Pipa Pesat)</td><td>Saluran tertutup yang mengalirkan air dari waduk ke turbin</td></tr>
+  <tr><td>Turbin</td><td>Mengubah energi kinetik air menjadi energi mekanik (putaran)</td></tr>
+  <tr><td>Generator</td><td>Mengubah energi mekanik menjadi energi listrik</td></tr>
+  <tr><td>Transformator</td><td>Menaikkan tegangan listrik untuk transmisi jarak jauh</td></tr>
+  <tr><td>Tailrace</td><td>Saluran keluar air setelah melewati turbin, kembali ke sungai</td></tr>
+</table></div>
+
+<h3>5.1.2 Rumus Daya PLTA</h3>
+<p>Daya listrik yang dapat dihasilkan PLTA dihitung dengan rumus:</p>
+<div class="rumus">P = η × ρ × g × Q × H<small>P = daya listrik (W), η = efisiensi total sistem (0,7–0,9), ρ = densitas air (1000 kg/m³), g = percepatan gravitasi (9,81 m/s²), Q = debit air (m³/s), H = head / tinggi jatuh (m)</small></div>
+<p><strong>Catatan penting:</strong> daya PLTA sebanding lurus dengan <strong>debit air (Q)</strong> dan <strong>head (H)</strong>. Artinya, untuk menghasilkan daya besar, kita butuh salah satu (atau keduanya): air yang banyak mengalir, atau air yang jatuh dari tempat yang sangat tinggi.</p>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — Daya PLTA Sederhana</div>
+  <p>Sebuah PLTA mini memiliki head 50 m dan debit air 2 m³/s. Jika efisiensi total sistem 80%, berapa daya listrik yang dihasilkan? (ρ = 1000 kg/m³, g = 9,81 m/s²)</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> H = 50 m; Q = 2 m³/s; η = 0,80; ρ = 1000 kg/m³; g = 9,81 m/s²<br>
+    <strong>Jawab:</strong> P = η × ρ × g × Q × H<br>
+    P = 0,80 × 1000 × 9,81 × 2 × 50<br>
+    P = 0,80 × 981.000<br>
+    P ≈ <strong>784.800 W ≈ 785 kW</strong><br>
+    <em>PLTA mini ini dapat memasok listrik untuk ~200-250 rumah tangga.</em>
+  </div>
+</div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Perbandingan Head dan Debit</div>
+  <p>Dua lokasi calon PLTA: Lokasi A memiliki head 200 m dengan debit 0,5 m³/s; Lokasi B memiliki head 50 m dengan debit 2 m³/s. Lokasi mana yang menghasilkan daya lebih besar? (asumsikan η, ρ, g sama)</p>
+  <div class="penyelesaian">
+    Karena P ∝ Q × H, kita bandingkan Q × H saja:<br>
+    Lokasi A: Q × H = 0,5 × 200 = <strong>100</strong><br>
+    Lokasi B: Q × H = 2 × 50 = <strong>100</strong><br>
+    <em>Kedua lokasi menghasilkan daya yang sama! Ini menunjukkan bahwa head tinggi dengan debit kecil dapat setara dengan head rendah dengan debit besar.</em>
+  </div>
+</div>
+
+<h3>5.1.3 Jenis-Jenis PLTA Berdasarkan Kapasitas</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis PLTA</th><th>Kapasitas</th><th>Penggunaan</th><th>Contoh di Indonesia</th></tr>
+  <tr><td>PLTA Besar (Large Hydro)</td><td>&gt; 100 MW</td><td>Pasokan listrik nasional/regional</td><td>PLTA Cirata (1008 MW), PLTA Singkarak (175 MW)</td></tr>
+  <tr><td>PLTA Kecil (Small Hydro)</td><td>10–100 MW</td><td>Pasokan listrik regional/kabupaten</td><td>PLTA Renun (2 × 45 MW)</td></tr>
+  <tr><td>Mini Hydro</td><td>100 kW – 10 MW</td><td>Pasokan listrik pedesaan/industri kecil</td><td>Berbagai PLTA mini di Sumatera &amp; Kalimantan</td></tr>
+  <tr><td>Mikro Hydro</td><td>5–100 kW</td><td>Pasokan listrik desa terpencil</td><td>Banyak di Jawa Barat, Sulawesi, Papua</td></tr>
+  <tr><td>Piko Hydro</td><td>&lt; 5 kW</td><td>Pasokan listrik 1-5 rumah</td><td>Program desa mandiri energi</td></tr>
+</table></div>
+
+<h3>5.1.4 Jenis Turbin Air</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Turbin</th><th>Cocok untuk</th><th>Ciri Khas</th></tr>
+  <tr><td>Turbin Pelton</td><td>Head tinggi (&gt; 300 m), debit kecil</td><td>Menyerupai roda dengan sudu-sudu berbentuk sendok; air disemprotkan melalui nozzle</td></tr>
+  <tr><td>Turbin Francis</td><td>Head sedang (30–300 m), debit sedang</td><td>Paling umum digunakan di PLTA; aliran air radial-aksial</td></tr>
+  <tr><td>Turbin Kaplan</td><td>Head rendah (&lt; 30 m), debit besar</td><td>Sudu dapat diatur (adjustable); mirip baling-baling kapal</td></tr>
+</table></div>
+
+<!-- ============ 5.2 ============ -->
+<h2>5.2 Energi Geotermal (Panas Bumi): Prinsip Kerja dan Aplikasi</h2>
+<p><strong>Energi geotermal</strong> adalah energi panas yang tersimpan di dalam kerak bumi. Panas ini berasal dari dua sumber utama:</p>
+<ol>
+  <li><strong>Panas primordial:</strong> sisa panas dari pembentukan bumi ~4,5 miliar tahun lalu.</li>
+  <li><strong>Peluruhan radioaktif:</strong> unsur radioaktif (uranium, thorium, kalium) di dalam batuan terus meluruh dan melepaskan panas.</li>
+</ol>
+<p>Di permukaan bumi, suhu rata-rata ~15–25°C. Namun, semakin dalam kita masuk ke bumi, suhu meningkat rata-rata <strong>25–30°C per kilometer kedalaman</strong> — ini disebut <strong>gradien geotermal</strong>. Di wilayah vulkanik seperti Indonesia, gradien ini bisa jauh lebih tinggi (hingga 100°C/km di beberapa lokasi), sehingga sumber panas dapat diakses pada kedalaman yang relatif dangkal (1–3 km).</p>
+
+<h3>5.2.1 Prinsip Kerja PLTP</h3>
+<p>PLTP bekerja dengan cara:</p>
+<ol>
+  <li>Air hujan meresap ke dalam tanah melalui retakan batuan dan dipanaskan oleh magma/batuan panas di kedalaman.</li>
+  <li>Air yang dipanaskan berubah menjadi <strong>uap panas bertekanan tinggi</strong> (bisa mencapai 200–350°C).</li>
+  <li>Uap ini naik ke permukaan melalui sumur produksi (production well).</li>
+  <li>Uap menggerakkan <strong>turbin uap</strong> yang terhubung dengan generator.</li>
+  <li>Generator menghasilkan <strong>listrik</strong>.</li>
+  <li>Uap yang telah digunakan didinginkan di <strong>cooling tower</strong>, kondensasi menjadi air, dan disuntikkan kembali ke dalam bumi melalui <strong>sumur injeksi</strong> (injection well) — siklus berkelanjutan.</li>
+</ol>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Komponen PLTP</th><th>Fungsi</th></tr>
+  <tr><td>Sumur Produksi (Production Well)</td><td>Menyedot uap/air panas dari reservoir panas bumi</td></tr>
+  <tr><td>Separator</td><td>Memisahkan uap dari air (brine) yang ikut terangkat</td></tr>
+  <tr><td>Turbin Uap</td><td>Mengubah energi uap menjadi energi mekanik (putaran)</td></tr>
+  <tr><td>Generator</td><td>Mengubah energi mekanik menjadi listrik</td></tr>
+  <tr><td>Cooling Tower</td><td>Mendinginkan uap bekas menjadi air (kondensasi)</td></tr>
+  <tr><td>Sumur Injeksi (Injection Well)</td><td>Menyuntikkan air kembali ke reservoir untuk menjaga tekanan</td></tr>
+  <tr><td>Transformator</td><td>Menaikkan tegangan untuk transmisi</td></tr>
+</table></div>
+
+<h3>5.2.2 Jenis Teknologi PLTP</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Teknologi</th><th>Suhu Reservoir</th><th>Cara Kerja</th></tr>
+  <tr><td>Dry Steam (Uap Kering)</td><td>&gt; 235°C</td><td>Uap langsung dari bumi menggerakkan turbin (paling sederhana, jarang)</td></tr>
+  <tr><td>Flash Steam (Uap Hasil Penguapan)</td><td>180–235°C</td><td>Air panas bertekanan tinggi "difleks" menjadi uap saat tekanan diturunkan</td></tr>
+  <tr><td>Binary Cycle (Siklus Biner)</td><td>100–180°C</td><td>Air panas bumi memanaskan fluida kerja lain (isobutana/pentana) yang mendidih lebih rendah, uap fluida kerja menggerakkan turbin</td></tr>
+</table></div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 3 — Efisiensi PLTP</div>
+  <p>Sebuah PLTP menerima uap panas dengan daya termal 500 MW dari reservoir. Jika efisiensi konversi termal-listrik adalah 12%, berapa daya listrik yang dihasilkan dan berapa daya yang terbuang sebagai panas?</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> P<sub>termal</sub> = 500 MW; η = 12% = 0,12<br>
+    <strong>Daya listrik:</strong> P<sub>listrik</sub> = η × P<sub>termal</sub> = 0,12 × 500 = <strong>60 MW</strong><br>
+    <strong>Daya terbuang:</strong> P<sub>buang</sub> = 500 − 60 = <strong>440 MW</strong> (dilepaskan ke cooling tower)<br>
+    <em>Efisiensi PLTP memang relatif rendah (~10-20%), tetapi "bahan bakar" (panas bumi) gratis dan tidak habis, sehingga tetap ekonomis.</em>
+  </div>
+</div>
+
+<!-- ============ 5.3 ============ -->
+<h2>5.3 Potensi Energi Air dan Geotermal di Indonesia</h2>
+<p>Indonesia adalah negara dengan potensi energi terbarukan yang luar biasa, khususnya untuk energi air dan geotermal.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Energi</th><th>Potensi Indonesia</th><th>Pemanfaatan Saat Ini</th><th>Peringkat Dunia</th></tr>
+  <tr><td>Energi Air (Hidro)</td><td>~75 GW (termasuk 450 GW potensi teoritis sungai besar)</td><td>~6,6 GW (&lt; 10% dari potensi ekonomis)</td><td>Top 10 dunia</td></tr>
+  <tr><td>Panas Bumi (Geotermal)</td><td>~29 GW (40% cadangan dunia!)</td><td>~2,3 GW (&lt; 10% dari potensi)</td><td><strong>#1 di dunia</strong></td></tr>
+</table></div>
+
+<h3>5.3.1 Mengapa Indonesia Kaya Panas Bumi?</h3>
+<p>Indonesia terletak di <strong>Cincin Api Pasifik (Ring of Fire)</strong> — jalur pertemuan lempeng tektonik yang menyebabkan banyaknya gunung berapi dan aktivitas seismik. Indonesia memiliki <strong>127 gunung berapi aktif</strong> (terbanyak di dunia) dan ratusan manifestasi panas bumi (sumber air panas, fumarol, geyser). Inilah yang membuat Indonesia memiliki <strong>40% cadangan panas bumi dunia</strong>.</p>
+
+<h3>5.3.2 Contoh PLTA dan PLTP di Indonesia</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Nama Pembangkit</th><th>Jenis</th><th>Lokasi</th><th>Kapasitas</th><th>Tahun Beroperasi</th></tr>
+  <tr><td>PLTA Cirata</td><td>PLTA</td><td>Jawa Barat</td><td>1008 MW</td><td>1988</td></tr>
+  <tr><td>PLTA Singkarak</td><td>PLTA</td><td>Sumatera Barat</td><td>175 MW</td><td>1996</td></tr>
+  <tr><td>PLTA Asahan (Sigura-gura)</td><td>PLTA</td><td>Sumatera Utara</td><td>603 MW (total)</td><td>1983</td></tr>
+  <tr><td>PLTA Bakun</td><td>PLTA</td><td>Kalimantan Barat (eksplorasi)</td><td>Potensi 2400 MW</td><td>Dalam perencanaan</td></tr>
+  <tr><td>PLTP Wayang Windu</td><td>PLTP</td><td>Jawa Barat</td><td>227 MW</td><td>2000/2009</td></tr>
+  <tr><td>PLTP Kamojang</td><td>PLTP</td><td>Jawa Barat</td><td>200 MW</td><td>1983 (pertama di Indonesia)</td></tr>
+  <tr><td>PLTP Ulubelu</td><td>PLTP</td><td>Lampung</td><td>165 MW</td><td>2012</td></tr>
+  <tr><td>PLTP Sorik Marapi</td><td>PLTP</td><td>Sumatera Utara</td><td>240 MW (tahap 1: 55 MW)</td><td>2023</td></tr>
+</table></div>
+
+<!-- ============ 5.4 ============ -->
+<h2>5.4 Tantangan dan Solusi Energi Air & Geotermal</h2>
+
+<h3>5.4.1 Tantangan</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Tantangan</th><th>Energi Air (PLTA)</th><th>Panas Bumi (PLTP)</th></tr>
+  <tr><td>Dampak lingkungan</td><td>Bendungan dapat mengubah ekosistem sungai, memindahkan masyarakat, menggenangi lahan</td><td>Pengeboran dapat mengganggu permukaan tanah; emisi H₂S (gas berbau) dalam jumlah kecil</td></tr>
+  <tr><td>Biaya investasi awal</td><td>Sangat tinggi (pembangunan bendungan besar)</td><td>Sangat tinggi (eksplorasi &amp; pengeboran berisiko)</td></tr>
+  <tr><td>Risiko eksplorasi</td><td>Rendah (sudah terlihat sungainya)</td><td>Tinggi (sumur bor bisa "kering" setelah investasi besar)</td></tr>
+  <tr><td>Ketergantungan pada alam</td><td>Debit air berkurang saat kemarau panjang</td><td>Reservoir bisa "dingin" jika tidak dikelola dengan injeksi yang baik</td></tr>
+  <tr><td>Lokasi</td><td>Harus di daerah aliran sungai dengan head memadai</td><td>Hanya di wilayah vulkanik/geotermal aktif</td></tr>
+  <tr><td>Waktu pembangunan</td><td>5–10 tahun</td><td>5–7 tahun (termasuk eksplorasi 2-3 tahun)</td></tr>
+</table></div>
+
+<h3>5.4.2 Solusi</h3>
+<ul>
+  <li><strong>PLTA ramah lingkungan:</strong> pilih lokasi yang minim dampak sosial-ekologis; libatkan masyarakat lokal; lakukan AMDAL yang ketat.</li>
+  <li><strong>Run-of-river PLTA:</strong> PLTA tanpa bendungan besar — hanya memanfaatkan aliran sungai alami, dampak lingkungan minimal.</li>
+  <li><strong>Teknologi Enhanced Geothermal System (EGS):</strong> membuat reservoir panas bumi buatan di daerah yang tidak memiliki reservoir alami — memperluas area pemanfaatan.</li>
+  <li><strong>Reinjeksi 100%:</strong> semua air bekas PLTP disuntikkan kembali ke reservoir untuk menjaga tekanan dan keberlanjutan.</li>
+  <li><strong>Kebijakan pemerintah:</strong> feed-in tariff, tax allowance, dan kemudahan perizinan untuk menarik investasi.</li>
+  <li><strong>Co-development dengan masyarakat:</strong> bagi hasil dengan masyarakat lokal, pembangunan infrastruktur pendukung (jalan, sekolah, klinik).</li>
+</ul>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"PLTA tidak menghasilkan emisi sama sekali."</strong> Tidak sepenuhnya benar — pembangunan bendungan besar dapat melepaskan metana (CH₄) dari dekomposisi vegetasi yang tergenang, terutama di daerah tropis.</li>
+    <li><strong>"Panas bumi akan habis jika digunakan terus-menerus."</strong> Salah — selama dilakukan reinjeksi air yang baik, reservoir panas bumi dapat bertahan puluhan hingga ratusan tahun.</li>
+    <li><strong>"PLTA selalu merusak lingkungan."</strong> Tidak selalu — PLTA run-of-river dan mikrohidro memiliki dampak lingkungan sangat minimal.</li>
+    <li><strong>"Indonesia sudah maksimal memanfaatkan panas bumi."</strong> Salah — baru ~8% dari potensi 29 GW yang dimanfaatkan. Masih sangat besar peluang pengembangannya.</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Peran Pelajar dalam Pelestarian Sumber Daya Air</h5>
+  <ul>
+    <li>Hemat air di rumah — setiap liter air yang dihemat mengurangi beban waduk PLTA.</li>
+    <li>Jangan membuang sampah ke sungai — sampah menyumbat aliran dan merusak ekosistem.</li>
+    <li>Dukung program penghijauan di daerah aliran sungai (DAS) — hutan menjaga ketersediaan air.</li>
+    <li>Pelajari teknologi mikrohidro — banyak desa terpencil di Indonesia yang cocok untuk PLTMH.</li>
+    <li>Edukasi masyarakat tentang pentingnya menjaga mata air dan sungai.</li>
+    <li>Kunjungi PLTA atau PLTP terdekat untuk belajar langsung (study tour).</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Percobaan Sederhana "Turbin Air Mini"</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Kelompok</h5>
+  <p><strong>Alat:</strong> 1 botol plastik bekas (1,5 L), 1 sumbu kayu/bambu kecil, 8-10 sendok plastik, benang, beban kecil (baut/stone), ember, air, stopwatch.</p>
+  <p><strong>Langkah:</strong> (1) Potong botol plastik menjadi 8-10 "sudu" untuk turbin; (2) pasangkan sudu pada sumbu kayu; (3) gantungkan beban pada ujung benang yang dililitkan di sumbu; (4) alirkan air dari ketinggian tertentu (misalnya 50 cm) ke sudu turbin; (5) ukur waktu yang dibutuhkan beban untuk naik sejauh tertentu; (6) ulangi dengan ketinggian air berbeda (30 cm, 50 cm, 80 cm).</p>
+  <p><strong>Analisis:</strong> Bagaimana ketinggian air (head) mempengaruhi kecepatan turbin memutar beban? Hubungkan dengan rumus P = η × ρ × g × Q × H — semakin besar H, semakin besar daya!</p>
+  <p><strong>Tabel data:</strong> isilah — Ketinggian air (cm) | Waktu beban naik (detik) | Kecepatan turbin (cepat/sedang/lambat) | Kesimpulan.</p>
+</div>
+
+<!-- ============ KESIMPULAN ============ -->
+<h2>Kesimpulan</h2>
+<ol>
+  <li><strong>Energi air (hidro)</strong> adalah energi yang berasal dari gerakan/ketinggian air; dimanfaatkan melalui PLTA yang mengubah energi potensial gravitasi air menjadi listrik.</li>
+  <li>Rumus daya PLTA: <strong>P = η × ρ × g × Q × H</strong> — daya sebanding lurus dengan debit air (Q) dan head (H).</li>
+  <li>PLTA diklasifikasikan berdasarkan kapasitas: besar (&gt;100 MW), kecil, mini, mikro, dan piko (&lt;5 kW).</li>
+  <li>Tiga jenis turbin air utama: <strong>Pelton</strong> (head tinggi), <strong>Francis</strong> (head sedang), <strong>Kaplan</strong> (head rendah).</li>
+  <li><strong>Energi geotermal (panas bumi)</strong> adalah energi panas dari dalam bumi yang berasal dari peluruhan radioaktif dan panas primordial.</li>
+  <li>PLTP bekerja dengan memanfaatkan uap panas dari reservoir bawah tanah untuk memutar turbin uap.</li>
+  <li>Tiga teknologi PLTP: <strong>dry steam</strong>, <strong>flash steam</strong>, dan <strong>binary cycle</strong> — dipilih berdasarkan suhu reservoir.</li>
+  <li>Indonesia memiliki <strong>40% cadangan panas bumi dunia</strong> (~29 GW) — peringkat #1 di dunia — berkat posisi di Cincin Api Pasifik.</li>
+  <li>Tantangan utama: biaya investasi awal tinggi, risiko eksplorasi (khususnya geotermal), dan dampak lingkungan (khususnya PLTA bendungan besar).</li>
+  <li>Solusi: PLTA run-of-river, teknologi EGS, reinjeksi 100%, kebijakan pemerintah yang mendukung, dan co-development dengan masyarakat.</li>
+  <li>Secara spiritual, air adalah sumber kehidupan (QS. Al-Anbiyā': 30) dan amanah Allah — memanfaatkannya dengan bijak dan menjaga kelestariannya adalah bentuk syukur dan kekhalifahan yang bertanggung jawab.</li>
+</ol>
+
+<!-- ============ PUSTAKA ============ -->
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Badan Pusat Statistik. (2024). <em>Statistik Energi Indonesia 2024</em>. Jakarta: BPS.</li>
+  <li>Diposaptono, S. (2020). <em>Panas Bumi Indonesia: Potensi, Tantangan, dan Peluang</em>. Bandung: ITB Press.</li>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>International Hydropower Association. (2024). <em>Hydropower Status Report 2024</em>. London: IHA.</li>
+  <li>International Renewable Energy Agency (IRENA). (2024). <em>Geothermal Power: Technology Brief</em>. Abu Dhabi: IRENA.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian ESDM. (2024). <em>Rencana Umum Energi Nasional (RUEN) dan Statistik Energi Terbarukan</em>. Jakarta: Kementerian ESDM RI.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: Ilmu Pengetahuan Alam (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Cengage Learning.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="4.html">← Pertemuan 4: Energi Surya & Angin</a> | <a href="#top">↑ Ke Atas</a> | <a href="6.html">Pertemuan 6: Energi Tak Terbarukan →</a>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 5</h2>
+  <p class="info">
+    ⚛️ Sumber Energi Terbarukan (Alternatif): Energi Air dan Energi Geotermal<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. PLTA mengubah energi air menjadi listrik melalui urutan transformasi…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Energi kinetik → energi kimia → listrik</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Energi potensial gravitasi → energi kinetik → energi mekanik → listrik</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Energi panas → energi kinetik → listrik</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Energi cahaya → energi mekanik → listrik</span></label></div>
+    <div class="soal"><div class="q">2. Rumus daya PLTA yang benar adalah…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. P = η × ρ × g × Q × H</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. P = ½ × m × v²</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. P = E × A × η</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. P = F × v</span></label></div>
+    <div class="soal"><div class="q">3. Sebuah PLTA mini memiliki head 100 m dan debit 1 m³/s. Jika efisiensi 85%, daya yang dihasilkan kira-kira… (ρ = 1000 kg/m³, g = 10 m/s²)</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. 85 kW</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. 850 kW</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. 8,5 MW</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. 85 MW</span></label></div>
+    <div class="soal"><div class="q">4. Turbin air yang paling cocok untuk head tinggi (&gt; 300 m) dan debit kecil adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. Turbin Kaplan</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>b. Turbin Francis</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. Turbin Pelton</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. Turbin Angin</span></label></div>
+    <div class="soal"><div class="q">5. Energi panas bumi (geotermal) terutama berasal dari…</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. Pembakaran batubara di dalam bumi</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. Peluruhan radioaktif batuan dan panas primordial pembentukan bumi</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. Reaksi fusi seperti di matahari</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. Gesekan lempeng tektonik semata</span></label></div>
+    <div class="soal"><div class="q">6. Indonesia memiliki cadangan panas bumi sekitar… dari total cadangan dunia.</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. 10%</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. 20%</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. 40%</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. 60%</span></label></div>
+    <div class="soal"><div class="q">7. PLTP pertama di Indonesia yang mulai beroperasi tahun 1983 adalah…</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. PLTP Wayang Windu</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. PLTP Kamojang</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. PLTP Ulubelu</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. PLTP Sorik Marapi</span></label></div>
+    <div class="soal"><div class="q">8. Teknologi PLTP yang cocok untuk reservoir bersuhu 100–180°C adalah…</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. Dry Steam</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. Flash Steam</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. Binary Cycle</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. Nuclear Fission</span></label></div>
+    <div class="soal"><div class="q">9. Salah satu keunggulan PLTA run-of-river dibanding PLTA bendungan besar adalah…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Kapasitas jauh lebih besar</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Dampak lingkungan dan sosial lebih minimal</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Tidak memerlukan aliran sungai</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Bisa bekerja tanpa air</span></label></div>
+    <div class="soal"><div class="q">10. Ayat Al-Qur'an yang menyatakan "dari air Kami jadikan segala sesuatu yang hidup" adalah…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. QS. Al-Baqarah: 255</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. QS. Al-Anbiyā': 30</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. QS. Al-Fatihah: 1</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. QS. Al-Ikhlas: 1</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan prinsip kerja PLTA dari air di waduk hingga menjadi listrik di rumah! Sebutkan komponen-komponen utama PLTA dan fungsinya masing-masing!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Sebuah PLTA memiliki head 80 m dan debit air 3 m³/s. Jika efisiensi total sistem 75%, hitung daya listrik yang dihasilkan! (ρ = 1000 kg/m³, g = 9,81 m/s²). Berapa rumah tangga yang dapat dilayani jika rata-rata kebutuhan per rumah 900 W?</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Jelaskan prinsip kerja PLTP dan tiga jenis teknologi PLTP (dry steam, flash steam, binary cycle)! Kapan masing-masing teknologi digunakan?</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Mengapa Indonesia disebut memiliki potensi panas bumi terbesar di dunia? Jelaskan kaitannya dengan Cincin Api Pasifik! Bandingkan potensi dan pemanfaatan energi air serta geotermal di Indonesia!</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan pemanfaatan energi air dengan QS. Al-Anbiyā': 30 ("dari air Kami jadikan segala sesuatu yang hidup") dan QS. Al-Wāqi'ah: 68-69! Jelaskan, sebagai pelajar Muslim, 4 tindakan nyata yang dapat Anda lakukan untuk menjaga kelestarian sumber daya air dan mendukung pengembangan energi terbarukan berbasis air!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 5">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+/* =========================================================
+   UJI FORMATIF PERTEMUAN 5 — LOGIKA LENGKAP
+   KUNCI JAWABAN PG (nomor 1–10): huruf a=1, b=2, c=3, d=4
+   ========================================================= */
+const KUNCI = [2,1,2,3,2,3,2,3,2,2];
+const TEKS_PG = [
+  "Energi potensial gravitasi → energi kinetik → energi mekanik → listrik",
+  "P = η × ρ × g × Q × H",
+  "850 kW",
+  "Turbin Pelton",
+  "Peluruhan radioaktif batuan dan panas primordial pembentukan bumi",
+  "40%",
+  "PLTP Kamojang",
+  "Binary Cycle",
+  "Dampak lingkungan dan sosial lebih minimal",
+  "QS. Al-Anbiyā': 30"
+];
+const TEKS_OPS = {
+  q1:["Energi kinetik → energi kimia → listrik","Energi potensial gravitasi → energi kinetik → energi mekanik → listrik","Energi panas → energi kinetik → listrik","Energi cahaya → energi mekanik → listrik"],
+  q2:["P = η × ρ × g × Q × H","P = ½ × m × v²","P = E × A × η","P = F × v"],
+  q3:["85 kW","850 kW","8,5 MW","85 MW"],
+  q4:["Turbin Kaplan","Turbin Francis","Turbin Pelton","Turbin Angin"],
+  q5:["Pembakaran batubara di dalam bumi","Peluruhan radioaktif batuan dan panas primordial pembentukan bumi","Reaksi fusi seperti di matahari","Gesekan lempeng tektonik semata"],
+  q6:["10%","20%","40%","60%"],
+  q7:["PLTP Wayang Windu","PLTP Kamojang","PLTP Ulubelu","PLTP Sorik Marapi"],
+  q8:["Dry Steam","Flash Steam","Binary Cycle","Nuclear Fission"],
+  q9:["Kapasitas jauh lebih besar","Dampak lingkungan dan sosial lebih minimal","Tidak memerlukan aliran sungai","Bisa bekerja tanpa air"],
+  q10:["QS. Al-Baqarah: 255","QS. Al-Anbiyā': 30","QS. Al-Fatihah: 1","QS. Al-Ikhlas: 1"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT (AJAX, tanpa pindah halaman) ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 5 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF LENGKAP (jendela cetak → Save as PDF) ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P5 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 5<br><small style='font-size:.9rem'>Sumber Energi Terbarukan: Energi Air dan Energi Geotermal</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Landing Page Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA (.txt) ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 5\nSumber Energi Terbarukan: Energi Air dan Energi Geotermal\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P5_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

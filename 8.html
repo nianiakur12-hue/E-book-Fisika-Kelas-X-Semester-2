@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester (UTS) — Energi dan Sumber Energi | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Ujian Tengah Semester Bab 1: Energi dan Sumber Energi (Pertemuan 1-6) — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* INFO UJIAN */
+  .info-box{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;margin:30px 0;border-left:6px solid var(--gold)}
+  .info-box h3{color:var(--navy);margin-bottom:14px}
+  .info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+  .info-item{background:#f7fafd;padding:14px;border-radius:10px}
+  .info-item .label{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .info-item .value{font-size:1.05rem;font-weight:700;color:var(--navy);margin-top:4px}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  /* MENJODOHKAN */
+  .jodoh-row{display:grid;grid-template-columns:1fr 30px 1fr;gap:10px;align-items:center;padding:10px 14px;background:#f7fafd;border-radius:8px;margin:8px 0}
+  .jodoh-row .kiri{font-weight:600;color:var(--navy)}
+  .jodoh-row .panah{text-align:center;color:var(--cyan);font-size:1.2rem}
+
+  /* BENAR SALAH */
+  .bs-row{display:flex;gap:14px;padding:10px 14px;background:#f7fafd;border-radius:8px;margin:8px 0;align-items:center}
+  .bs-row .q-text{flex:1;font-weight:500}
+  .bs-row .bs-opt{display:flex;gap:10px}
+  .bs-row .bs-opt label{display:flex;align-items:center;gap:6px;padding:6px 14px;border:1.5px solid #cfdbe8;border-radius:8px;cursor:pointer;margin:0;font-size:.9rem;background:#fff;transition:.15s}
+  .bs-row .bs-opt label:hover{background:#e6f7f7}
+  .bs-row .bs-opt input{width:auto;margin:0}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2,.info-grid{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+    .jodoh-row{grid-template-columns:1fr;gap:6px}
+    .jodoh-row .panah{transform:rotate(90deg);text-align:center}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">📘 BAB 1 • UJIAN TENGAH SEMESTER</span>
+    <h1>Ujian Tengah Semester (UTS) — Energi dan Sumber Energi</h1>
+    <p class="sub">Mencakup materi Pertemuan 1 s.d. 6: Energi Potensial, Kinetik, Mekanik · Transformasi Energi · Sumber Energi & Perkembangannya · Energi Surya & Angin · Energi Air & Geotermal · Energi Tidak Terbarukan (Minyak, Gas, Batubara, Nuklir)</p>
+    <div class="actions">
+      <a class="btn btn-o" href="7.html">← Ulangan Harian</a>
+      <a class="btn btn-p" href="#ujian">📝 Mulai Mengerjakan</a>
+      <a class="btn btn-o" href="9.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ INFO UJIAN ============ -->
+<div class="info-box">
+  <h3>📋 Informasi Ujian Tengah Semester</h3>
+  <p>Ujian ini mengukur pemahaman komprehensif Anda terhadap seluruh materi <strong>Bab 1: Energi dan Sumber Energi</strong> (Pertemuan 1–6). Kerjakan dengan jujur dan teliti. Waktu pengerjaan: 120 menit.</p>
+  <div class="info-grid">
+    <div class="info-item"><div class="label">Materi</div><div class="value">Pertemuan 1 s.d. 6</div></div>
+    <div class="info-item"><div class="label">Jumlah Soal</div><div class="value">40 soal (4 jenis)</div></div>
+    <div class="info-item"><div class="label">Pilihan Ganda</div><div class="value">20 soal × 2 poin = 40</div></div>
+    <div class="info-item"><div class="label">PG Kompleks</div><div class="value">10 soal × 3 poin = 30</div></div>
+    <div class="info-item"><div class="label">Benar / Salah</div><div class="value">5 soal × 2 poin = 10</div></div>
+    <div class="info-item"><div class="label">Menjodohkan</div><div class="value">5 soal × 2 poin = 10</div></div>
+    <div class="info-item"><div class="label">Total Skor Objektif</div><div class="value" style="color:var(--gold)">90 poin</div></div>
+    <div class="info-item"><div class="label">Waktu Pengerjaan</div><div class="value">120 menit</div></div>
+  </div>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian" id="ujian">
+  <h2>📝 Ujian Tengah Semester — Bab 1: Energi dan Sumber Energi</h2>
+  <p class="info">
+    ⚛️ Cakupan: Pertemuan 1 s.d. 6<br>
+    📝 4 Jenis Soal: PG (20) · PG Kompleks (10) · Benar/Salah (5) · Menjodohkan (5)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <!-- ==================== BAGIAN A: PG ==================== -->
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda <span class="pill wait">20 soal × 2 poin</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Pilih <b>satu</b> jawaban yang paling tepat.</p>
+
+    <div class="soal"><div class="q">1. Energi yang dimiliki benda karena geraknya disebut…</div>
+      <label class="opt"><input type="radio" name="pg1" value="1"><span>a. Energi potensial</span></label>
+      <label class="opt"><input type="radio" name="pg1" value="2"><span>b. Energi kinetik</span></label>
+      <label class="opt"><input type="radio" name="pg1" value="3"><span>c. Energi mekanik</span></label>
+      <label class="opt"><input type="radio" name="pg1" value="4"><span>d. Energi kimia</span></label></div>
+
+    <div class="soal"><div class="q">2. Rumus energi kinetik adalah…</div>
+      <label class="opt"><input type="radio" name="pg2" value="1"><span>a. Eₖ = m·g·h</span></label>
+      <label class="opt"><input type="radio" name="pg2" value="2"><span>b. Eₖ = ½·m·v²</span></label>
+      <label class="opt"><input type="radio" name="pg2" value="3"><span>c. Eₖ = F·s</span></label>
+      <label class="opt"><input type="radio" name="pg2" value="4"><span>d. Eₖ = ½·k·x²</span></label></div>
+
+    <div class="soal"><div class="q">3. Sebuah bola bermassa 2 kg bergerak dengan kelajuan 5 m/s. Energi kinetiknya adalah…</div>
+      <label class="opt"><input type="radio" name="pg3" value="1"><span>a. 10 J</span></label>
+      <label class="opt"><input type="radio" name="pg3" value="2"><span>b. 25 J</span></label>
+      <label class="opt"><input type="radio" name="pg3" value="3"><span>c. 50 J</span></label>
+      <label class="opt"><input type="radio" name="pg3" value="4"><span>d. 100 J</span></label></div>
+
+    <div class="soal"><div class="q">4. Energi potensial gravitasi suatu benda bergantung pada…</div>
+      <label class="opt"><input type="radio" name="pg4" value="1"><span>a. Massa, gravitasi, dan ketinggian</span></label>
+      <label class="opt"><input type="radio" name="pg4" value="2"><span>b. Massa dan kecepatan</span></label>
+      <label class="opt"><input type="radio" name="pg4" value="3"><span>c. Volume dan suhu</span></label>
+      <label class="opt"><input type="radio" name="pg4" value="4"><span>d. Gaya dan waktu</span></label></div>
+
+    <div class="soal"><div class="q">5. Hukum Kekekalan Energi Mekanik berlaku jika…</div>
+      <label class="opt"><input type="radio" name="pg5" value="1"><span>a. Ada gaya gesek</span></label>
+      <label class="opt"><input type="radio" name="pg5" value="2"><span>b. Tidak ada gaya non-konservatif (gesek/drag)</span></label>
+      <label class="opt"><input type="radio" name="pg5" value="3"><span>c. Benda bergerak melingkar</span></label>
+      <label class="opt"><input type="radio" name="pg5" value="4"><span>d. Benda diam</span></label></div>
+
+    <div class="soal"><div class="q">6. Transformasi energi pada panel surya adalah…</div>
+      <label class="opt"><input type="radio" name="pg6" value="1"><span>a. Energi panas → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="pg6" value="2"><span>b. Energi cahaya → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="pg6" value="3"><span>c. Energi kimia → energi listrik</span></label>
+      <label class="opt"><input type="radio" name="pg6" value="4"><span>d. Energi kinetik → energi listrik</span></label></div>
+
+    <div class="soal"><div class="q">7. Sumber energi yang dapat diperbarui secara alami dalam waktu singkat disebut…</div>
+      <label class="opt"><input type="radio" name="pg7" value="1"><span>a. Energi fosil</span></label>
+      <label class="opt"><input type="radio" name="pg7" value="2"><span>b. Energi terbarukan</span></label>
+      <label class="opt"><input type="radio" name="pg7" value="3"><span>c. Energi nuklir</span></label>
+      <label class="opt"><input type="radio" name="pg7" value="4"><span>d. Energi tak terbarukan</span></label></div>
+
+    <div class="soal"><div class="q">8. Revolusi Industri I (1760–1840) didorong oleh penggunaan…</div>
+      <label class="opt"><input type="radio" name="pg8" value="1"><span>a. Minyak bumi</span></label>
+      <label class="opt"><input type="radio" name="pg8" value="2"><span>b. Batubara dan mesin uap</span></label>
+      <label class="opt"><input type="radio" name="pg8" value="3"><span>c. Gas alam</span></label>
+      <label class="opt"><input type="radio" name="pg8" value="4"><span>d. Energi nuklir</span></label></div>
+
+    <div class="soal"><div class="q">9. Prinsip kerja panel surya berdasarkan…</div>
+      <label class="opt"><input type="radio" name="pg9" value="1"><span>a. Efek termoelektrik</span></label>
+      <label class="opt"><input type="radio" name="pg9" value="2"><span>b. Efek fotovoltaik</span></label>
+      <label class="opt"><input type="radio" name="pg9" value="3"><span>c. Efek elektromagnetik</span></label>
+      <label class="opt"><input type="radio" name="pg9" value="4"><span>d. Efek piezoelektrik</span></label></div>
+
+    <div class="soal"><div class="q">10. Menurut Hukum Betz, efisiensi maksimum turbin angin adalah…</div>
+      <label class="opt"><input type="radio" name="pg10" value="1"><span>a. 25,9%</span></label>
+      <label class="opt"><input type="radio" name="pg10" value="2"><span>b. 59,3%</span></label>
+      <label class="opt"><input type="radio" name="pg10" value="3"><span>c. 75,0%</span></label>
+      <label class="opt"><input type="radio" name="pg10" value="4"><span>d. 100%</span></label></div>
+
+    <div class="soal"><div class="q">11. Rumus daya PLTA adalah…</div>
+      <label class="opt"><input type="radio" name="pg11" value="1"><span>a. P = η × ρ × g × Q × H</span></label>
+      <label class="opt"><input type="radio" name="pg11" value="2"><span>b. P = ½ × m × v²</span></label>
+      <label class="opt"><input type="radio" name="pg11" value="3"><span>c. P = E × A × η</span></label>
+      <label class="opt"><input type="radio" name="pg11" value="4"><span>d. P = F × v</span></label></div>
+
+    <div class="soal"><div class="q">12. Indonesia memiliki cadangan panas bumi sekitar… dari total cadangan dunia.</div>
+      <label class="opt"><input type="radio" name="pg12" value="1"><span>a. 10%</span></label>
+      <label class="opt"><input type="radio" name="pg12" value="2"><span>b. 20%</span></label>
+      <label class="opt"><input type="radio" name="pg12" value="3"><span>c. 40%</span></label>
+      <label class="opt"><input type="radio" name="pg12" value="4"><span>d. 60%</span></label></div>
+
+    <div class="soal"><div class="q">13. PLTP pertama di Indonesia yang beroperasi tahun 1983 adalah…</div>
+      <label class="opt"><input type="radio" name="pg13" value="1"><span>a. PLTP Wayang Windu</span></label>
+      <label class="opt"><input type="radio" name="pg13" value="2"><span>b. PLTP Kamojang</span></label>
+      <label class="opt"><input type="radio" name="pg13" value="3"><span>c. PLTP Ulubelu</span></label>
+      <label class="opt"><input type="radio" name="pg13" value="4"><span>d. PLTP Sorik Marapi</span></label></div>
+
+    <div class="soal"><div class="q">14. Minyak bumi terbentuk dari…</div>
+      <label class="opt"><input type="radio" name="pg14" value="1"><span>a. Letusan gunung berapi</span></label>
+      <label class="opt"><input type="radio" name="pg14" value="2"><span>b. Sisa organisme laut purba (plankton, alga)</span></label>
+      <label class="opt"><input type="radio" name="pg14" value="3"><span>c. Reaksi kimia air laut dan batuan</span></label>
+      <label class="opt"><input type="radio" name="pg14" value="4"><span>d. Fotosintesis tumbuhan modern</span></label></div>
+
+    <div class="soal"><div class="q">15. Jenis batubara dengan kadar karbon tertinggi adalah…</div>
+      <label class="opt"><input type="radio" name="pg15" value="1"><span>a. Antrasit</span></label>
+      <label class="opt"><input type="radio" name="pg15" value="2"><span>b. Lignit</span></label>
+      <label class="opt"><input type="radio" name="pg15" value="3"><span>c. Bituminous</span></label>
+      <label class="opt"><input type="radio" name="pg15" value="4"><span>d. Gambut</span></label></div>
+
+    <div class="soal"><div class="q">16. Bahan bakar utama reaksi fisi nuklir di PLTN adalah…</div>
+      <label class="opt"><input type="radio" name="pg16" value="1"><span>a. Plutonium-239</span></label>
+      <label class="opt"><input type="radio" name="pg16" value="2"><span>b. Thorium-232</span></label>
+      <label class="opt"><input type="radio" name="pg16" value="3"><span>c. Uranium-235</span></label>
+      <label class="opt"><input type="radio" name="pg16" value="4"><span>d. Deuterium</span></label></div>
+
+    <div class="soal"><div class="q">17. Dampak utama pembakaran energi fosil adalah…</div>
+      <label class="opt"><input type="radio" name="pg17" value="1"><span>a. Meningkatkan oksigen atmosfer</span></label>
+      <label class="opt"><input type="radio" name="pg17" value="2"><span>b. Emisi CO₂ → efek rumah kaca → pemanasan global</span></label>
+      <label class="opt"><input type="radio" name="pg17" value="3"><span>c. Mendinginkan suhu bumi</span></label>
+      <label class="opt"><input type="radio" name="pg17" value="4"><span>d. Menebalkan lapisan ozon</span></label></div>
+
+    <div class="soal"><div class="q">18. Hujan asam terutama disebabkan oleh emisi…</div>
+      <label class="opt"><input type="radio" name="pg18" value="1"><span>a. CO₂ dan CH₄</span></label>
+      <label class="opt"><input type="radio" name="pg18" value="2"><span>b. O₂ dan N₂</span></label>
+      <label class="opt"><input type="radio" name="pg18" value="3"><span>c. CFC dan HFC</span></label>
+      <label class="opt"><input type="radio" name="pg18" value="4"><span>d. SO₂ dan NOₓ</span></label></div>
+
+    <div class="soal"><div class="q">19. Organisasi negara pengekspor minyak yang mempengaruhi harga minyak dunia adalah…</div>
+      <label class="opt"><input type="radio" name="pg19" value="1"><span>a. PBB</span></label>
+      <label class="opt"><input type="radio" name="pg19" value="2"><span>b. OPEC</span></label>
+      <label class="opt"><input type="radio" name="pg19" value="3"><span>c. WHO</span></label>
+      <label class="opt"><input type="radio" name="pg19" value="4"><span>d. ASEAN</span></label></div>
+
+    <div class="soal"><div class="q">20. Konsep "Peak Oil" merujuk pada…</div>
+      <label class="opt"><input type="radio" name="pg20" value="1"><span>a. Titik tertinggi harga minyak</span></label>
+      <label class="opt"><input type="radio" name="pg20" value="2"><span>b. Titik cadangan minyak ditemukan semua</span></label>
+      <label class="opt"><input type="radio" name="pg20" value="3"><span>c. Titik produksi minyak mencapai puncak lalu menurun permanen</span></label>
+      <label class="opt"><input type="radio" name="pg20" value="4"><span>d. Titik minyak mulai terbentuk kembali</span></label></div>
+  </div>
+
+  <!-- ==================== BAGIAN B: PG KOMPLEKS ==================== -->
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Pilihan Ganda Kompleks <span class="pill wait">10 soal × 3 poin</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Pilih <b>SEMUA</b> jawaban yang benar (bisa lebih dari satu). Skor penuh jika semua jawaban benar dipilih DAN tidak ada jawaban salah yang dipilih.</p>
+
+    <div class="soal"><div class="q">1. Manakah yang termasuk sumber energi TERBARUKAN? (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk1" value="1"><span>a. Energi surya</span></label>
+      <label class="opt"><input type="checkbox" name="pgk1" value="2"><span>b. Energi angin</span></label>
+      <label class="opt"><input type="checkbox" name="pgk1" value="3"><span>c. Energi air</span></label>
+      <label class="opt"><input type="checkbox" name="pgk1" value="4"><span>d. Energi panas bumi</span></label>
+      <label class="opt"><input type="checkbox" name="pgk1" value="5"><span>e. Minyak bumi</span></label></div>
+
+    <div class="soal"><div class="q">2. Komponen utama PLTA adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk2" value="1"><span>a. Bendungan dan waduk</span></label>
+      <label class="opt"><input type="checkbox" name="pgk2" value="2"><span>b. Turbin air</span></label>
+      <label class="opt"><input type="checkbox" name="pgk2" value="3"><span>c. Generator</span></label>
+      <label class="opt"><input type="checkbox" name="pgk2" value="4"><span>d. Panel surya</span></label>
+      <label class="opt"><input type="checkbox" name="pgk2" value="5"><span>e. Transformator</span></label></div>
+
+    <div class="soal"><div class="q">3. Dampak negatif energi fosil terhadap lingkungan adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk3" value="1"><span>a. Emisi CO₂ → pemanasan global</span></label>
+      <label class="opt"><input type="checkbox" name="pgk3" value="2"><span>b. Hujan asam (SO₂, NOₓ)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk3" value="3"><span>c. Polusi udara (PM2.5)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk3" value="4"><span>d. Tumpahan minyak merusak ekosistem laut</span></label>
+      <label class="opt"><input type="checkbox" name="pgk3" value="5"><span>e. Meningkatnya kadar oksigen</span></label></div>
+
+    <div class="soal"><div class="q">4. Produk hasil distilasi fraksional minyak bumi adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk4" value="1"><span>a. Bensin</span></label>
+      <label class="opt"><input type="checkbox" name="pgk4" value="2"><span>b. Solar</span></label>
+      <label class="opt"><input type="checkbox" name="pgk4" value="3"><span>c. LPG</span></label>
+      <label class="opt"><input type="checkbox" name="pgk4" value="4"><span>d. Aspal</span></label>
+      <label class="opt"><input type="checkbox" name="pgk4" value="5"><span>e. Uranium-235</span></label></div>
+
+    <div class="soal"><div class="q">5. Keunggulan energi nuklir dibanding energi fosil adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk5" value="1"><span>a. Emisi CO₂ sangat rendah</span></label>
+      <label class="opt"><input type="checkbox" name="pgk5" value="2"><span>b. Kepadatan energi sangat tinggi</span></label>
+      <label class="opt"><input type="checkbox" name="pgk5" value="3"><span>c. Biaya bahan bakar relatif murah</span></label>
+      <label class="opt"><input type="checkbox" name="pgk5" value="4"><span>d. Tidak menghasilkan limbah berbahaya</span></label>
+      <label class="opt"><input type="checkbox" name="pgk5" value="5"><span>e. Tidak berisiko kecelakaan</span></label></div>
+
+    <div class="soal"><div class="q">6. Transformasi energi yang terjadi dalam kehidupan sehari-hari adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk6" value="1"><span>a. Fotosintesis: cahaya → kimia</span></label>
+      <label class="opt"><input type="checkbox" name="pgk6" value="2"><span>b. Lampu LED: listrik → cahaya + panas</span></label>
+      <label class="opt"><input type="checkbox" name="pgk6" value="3"><span>c. Motor bensin: kimia → panas → gerak</span></label>
+      <label class="opt"><input type="checkbox" name="pgk6" value="4"><span>d. Panel surya: cahaya → listrik</span></label>
+      <label class="opt"><input type="checkbox" name="pgk6" value="5"><span>e. Baterai: kimia → listrik</span></label></div>
+
+    <div class="soal"><div class="q">7. Faktor yang mempengaruhi efisiensi panel surya adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk7" value="1"><span>a. Intensitas cahaya matahari</span></label>
+      <label class="opt"><input type="checkbox" name="pgk7" value="2"><span>b. Sudut datang cahaya</span></label>
+      <label class="opt"><input type="checkbox" name="pgk7" value="3"><span>c. Suhu panel</span></label>
+      <label class="opt"><input type="checkbox" name="pgk7" value="4"><span>d. Naungan (shading)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk7" value="5"><span>e. Debu dan kotoran</span></label></div>
+
+    <div class="soal"><div class="q">8. Jenis turbin air berdasarkan head dan debit adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk8" value="1"><span>a. Turbin Pelton (head tinggi, debit kecil)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk8" value="2"><span>b. Turbin Francis (head sedang, debit sedang)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk8" value="3"><span>c. Turbin Kaplan (head rendah, debit besar)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk8" value="4"><span>d. Turbin Angin (untuk PLTA)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk8" value="5"><span>e. Turbin Gas (untuk PLTA)</span></label></div>
+
+    <div class="soal"><div class="q">9. Tantangan utama energi terbarukan (surya & angin) adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk9" value="1"><span>a. Intermittency (tidak terus-menerus)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk9" value="2"><span>b. Biaya investasi awal tinggi</span></label>
+      <label class="opt"><input type="checkbox" name="pgk9" value="3"><span>c. Membutuhkan lahan luas</span></label>
+      <label class="opt"><input type="checkbox" name="pgk9" value="4"><span>d. Menghasilkan emisi CO₂ tinggi</span></label>
+      <label class="opt"><input type="checkbox" name="pgk9" value="5"><span>e. Sumber daya akan habis dalam 50 tahun</span></label></div>
+
+    <div class="soal"><div class="q">10. Kecelakaan nuklir besar yang pernah terjadi adalah… (Pilih semua yang benar)</div>
+      <label class="opt"><input type="checkbox" name="pgk10" value="1"><span>a. Three Mile Island (1979, AS)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk10" value="2"><span>b. Chernobyl (1986, Ukraina)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk10" value="3"><span>c. Fukushima (2011, Jepang)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk10" value="4"><span>d. Deepwater Horizon (2010, Teluk Meksiko)</span></label>
+      <label class="opt"><input type="checkbox" name="pgk10" value="5"><span>e. Exxon Valdez (1989, Alaska)</span></label></div>
+  </div>
+
+  <!-- ==================== BAGIAN C: BENAR/SALAH ==================== -->
+  <div class="card-form">
+    <h4>🅲 Bagian C — Benar / Salah <span class="pill wait">5 soal × 2 poin</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Tentukan apakah pernyataan berikut <b>BENAR</b> atau <b>SALAH</b>.</p>
+
+    <div class="soal"><div class="q">Pernyataan 1:</div>
+      <div class="bs-row">
+        <div class="q-text">Energi kinetik berbanding lurus dengan kuadrat kecepatan (Eₖ ∝ v²). Jika kecepatan menjadi 2×, energi kinetik menjadi 4×.</div>
+        <div class="bs-opt">
+          <label><input type="radio" name="bs1" value="B"> Benar</label>
+          <label><input type="radio" name="bs1" value="S"> Salah</label>
+        </div>
+      </div></div>
+
+    <div class="soal"><div class="q">Pernyataan 2:</div>
+      <div class="bs-row">
+        <div class="q-text">Panel surya TIDAK menghasilkan listrik saat cuaca mendung karena membutuhkan panas matahari, bukan cahaya.</div>
+        <div class="bs-opt">
+          <label><input type="radio" name="bs2" value="B"> Benar</label>
+          <label><input type="radio" name="bs2" value="S"> Salah</label>
+        </div>
+      </div></div>
+
+    <div class="soal"><div class="q">Pernyataan 3:</div>
+      <div class="bs-row">
+        <div class="q-text">Batubara terbentuk dari sisa-sisa organisme laut (plankton dan alga) yang tertimbun di dasar laut selama jutaan tahun.</div>
+        <div class="bs-opt">
+          <label><input type="radio" name="bs3" value="B"> Benar</label>
+          <label><input type="radio" name="bs3" value="S"> Salah</label>
+        </div>
+      </div></div>
+
+    <div class="soal"><div class="q">Pernyataan 4:</div>
+      <div class="bs-row">
+        <div class="q-text">Indonesia memiliki sekitar 40% cadangan panas bumi dunia dan merupakan negara dengan potensi geotermal terbesar di dunia.</div>
+        <div class="bs-opt">
+          <label><input type="radio" name="bs4" value="B"> Benar</label>
+          <label><input type="radio" name="bs4" value="S"> Salah</label>
+        </div>
+      </div></div>
+
+    <div class="soal"><div class="q">Pernyataan 5:</div>
+      <div class="bs-row">
+        <div class="q-text">Turbin angin modern dapat mencapai efisiensi 100% dalam mengubah energi kinetik angin menjadi energi listrik.</div>
+        <div class="bs-opt">
+          <label><input type="radio" name="bs5" value="B"> Benar</label>
+          <label><input type="radio" name="bs5" value="S"> Salah</label>
+        </div>
+      </div></div>
+  </div>
+
+  <!-- ==================== BAGIAN D: MENJODOHKAN ==================== -->
+  <div class="card-form">
+    <h4>🅳 Bagian D — Menjodohkan <span class="pill wait">5 soal × 2 poin</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Pasangkan pernyataan di kolom kiri dengan jawaban yang tepat di kolom kanan.</p>
+
+    <div class="soal">
+      <div class="jodoh-row">
+        <div class="kiri">1. Rumus energi potensial gravitasi</div>
+        <div class="panah">→</div>
+        <select id="jodoh1">
+          <option value="">— Pilih jawaban —</option>
+          <option value="A">A. 59,3%</option>
+          <option value="B">B. Eₚ = m·g·h</option>
+          <option value="C">C. PLTP pertama di Indonesia (1983)</option>
+          <option value="D">D. Batubara dengan kadar karbon tertinggi (86–98%)</option>
+          <option value="E">E. P = η × ρ × g × Q × H</option>
+        </select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">2. Batas efisiensi maksimum turbin angin (Hukum Betz)</div>
+        <div class="panah">→</div>
+        <select id="jodoh2">
+          <option value="">— Pilih jawaban —</option>
+          <option value="A">A. 59,3%</option>
+          <option value="B">B. Eₚ = m·g·h</option>
+          <option value="C">C. PLTP pertama di Indonesia (1983)</option>
+          <option value="D">D. Batubara dengan kadar karbon tertinggi (86–98%)</option>
+          <option value="E">E. P = η × ρ × g × Q × H</option>
+        </select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">3. Rumus daya PLTA</div>
+        <div class="panah">→</div>
+        <select id="jodoh3">
+          <option value="">— Pilih jawaban —</option>
+          <option value="A">A. 59,3%</option>
+          <option value="B">B. Eₚ = m·g·h</option>
+          <option value="C">C. PLTP pertama di Indonesia (1983)</option>
+          <option value="D">D. Batubara dengan kadar karbon tertinggi (86–98%)</option>
+          <option value="E">E. P = η × ρ × g × Q × H</option>
+        </select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">4. Antrasit</div>
+        <div class="panah">→</div>
+        <select id="jodoh4">
+          <option value="">— Pilih jawaban —</option>
+          <option value="A">A. 59,3%</option>
+          <option value="B">B. Eₚ = m·g·h</option>
+          <option value="C">C. PLTP pertama di Indonesia (1983)</option>
+          <option value="D">D. Batubara dengan kadar karbon tertinggi (86–98%)</option>
+          <option value="E">E. P = η × ρ × g × Q × H</option>
+        </select>
+      </div>
+      <div class="jodoh-row">
+        <div class="kiri">5. PLTP Kamojang</div>
+        <div class="panah">→</div>
+        <select id="jodoh5">
+          <option value="">— Pilih jawaban —</option>
+          <option value="A">A. 59,3%</option>
+          <option value="B">B. Eₚ = m·g·h</option>
+          <option value="C">C. PLTP pertama di Indonesia (1983)</option>
+          <option value="D">D. Batubara dengan kadar karbon tertinggi (86–98%)</option>
+          <option value="E">E. P = η × ρ × g × Q × H</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HASIL ==================== -->
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Ujian Tengah Semester</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Total Objektif: 0/90</div>
+    <div class="review" id="reviewDetail"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - UTS Bab 1">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_PG_Jawaban" id="fsPG">
+  <input type="hidden" name="21_PG_Skor" id="fsPGSkor">
+  <input type="hidden" name="22_PGK_Jawaban" id="fsPGK">
+  <input type="hidden" name="23_PGK_Skor" id="fsPGKSkor">
+  <input type="hidden" name="24_BS_Jawaban" id="fsBS">
+  <input type="hidden" name="25_BS_Skor" id="fsBSSkor">
+  <input type="hidden" name="26_Jodoh_Jawaban" id="fsJodoh">
+  <input type="hidden" name="27_Jodoh_Skor" id="fsJodohSkor">
+  <input type="hidden" name="30_TOTAL_SKOR_OJEKTIF" id="fsTotal">
+</form>
+
+<script>
+/* =========================================================
+   UJIAN TENGAH SEMESTER BAB 1 — LOGIKA LENGKAP
+   Materi: Pertemuan 1 s.d. 6
+   Total: 40 soal objektif = 90 poin
+   ========================================================= */
+
+/* KUNCI PG (a=1, b=2, c=3, d=4) — 20 soal × 2 poin = 40 */
+const KUNCI_PG = [2,2,3,1,2,2,2,2,2,2,1,3,2,2,1,3,2,4,2,3];
+const TEKS_PG = [
+  "Energi kinetik",
+  "Eₖ = ½·m·v²",
+  "25 J (Eₖ = ½·2·5² = 25)",
+  "Massa, gravitasi, dan ketinggian",
+  "Tidak ada gaya non-konservatif (gesek/drag)",
+  "Energi cahaya → energi listrik",
+  "Energi terbarukan",
+  "Batubara dan mesin uap",
+  "Efek fotovoltaik",
+  "59,3%",
+  "P = η × ρ × g × Q × H",
+  "40%",
+  "PLTP Kamojang",
+  "Sisa organisme laut purba (plankton, alga)",
+  "Antrasit",
+  "Uranium-235",
+  "Emisi CO₂ → efek rumah kaca → pemanasan global",
+  "SO₂ dan NOₓ",
+  "OPEC",
+  "Titik produksi minyak mencapai puncak lalu menurun permanen"
+];
+const TEKS_OPS_PG = {
+  pg1:["Energi potensial","Energi kinetik","Energi mekanik","Energi kimia"],
+  pg2:["Eₖ = m·g·h","Eₖ = ½·m·v²","Eₖ = F·s","Eₖ = ½·k·x²"],
+  pg3:["10 J","25 J","50 J","100 J"],
+  pg4:["Massa, gravitasi, dan ketinggian","Massa dan kecepatan","Volume dan suhu","Gaya dan waktu"],
+  pg5:["Ada gaya gesek","Tidak ada gaya non-konservatif (gesek/drag)","Benda bergerak melingkar","Benda diam"],
+  pg6:["Energi panas → energi listrik","Energi cahaya → energi listrik","Energi kimia → energi listrik","Energi kinetik → energi listrik"],
+  pg7:["Energi fosil","Energi terbarukan","Energi nuklir","Energi tak terbarukan"],
+  pg8:["Minyak bumi","Batubara dan mesin uap","Gas alam","Energi nuklir"],
+  pg9:["Efek termoelektrik","Efek fotovoltaik","Efek elektromagnetik","Efek piezoelektrik"],
+  pg10:["25,9%","59,3%","75,0%","100%"],
+  pg11:["P = η × ρ × g × Q × H","P = ½ × m × v²","P = E × A × η","P = F × v"],
+  pg12:["10%","20%","40%","60%"],
+  pg13:["PLTP Wayang Windu","PLTP Kamojang","PLTP Ulubelu","PLTP Sorik Marapi"],
+  pg14:["Letusan gunung berapi","Sisa organisme laut purba (plankton, alga)","Reaksi kimia air laut dan batuan","Fotosintesis tumbuhan modern"],
+  pg15:["Antrasit","Lignit","Bituminous","Gambut"],
+  pg16:["Plutonium-239","Thorium-232","Uranium-235","Deuterium"],
+  pg17:["Meningkatkan oksigen atmosfer","Emisi CO₂ → efek rumah kaca → pemanasan global","Mendinginkan suhu bumi","Menebalkan lapisan ozon"],
+  pg18:["CO₂ dan CH₄","O₂ dan N₂","CFC dan HFC","SO₂ dan NOₓ"],
+  pg19:["PBB","OPEC","WHO","ASEAN"],
+  pg20:["Titik tertinggi harga minyak","Titik cadangan minyak ditemukan semua","Titik produksi minyak mencapai puncak lalu menurun permanen","Titik minyak mulai terbentuk kembali"]
+};
+
+/* KUNCI PG KOMPLEKS — 10 soal × 3 poin = 30 */
+const KUNCI_PGK = [
+  [1,2,3,4],       // 1: a,b,c,d (surya, angin, air, geotermal)
+  [1,2,3,5],       // 2: a,b,c,e (bendungan, turbin, generator, transformator)
+  [1,2,3,4],       // 3: a,b,c,d (4 dampak negatif)
+  [1,2,3,4],       // 4: a,b,c,d (bensin, solar, LPG, aspal)
+  [1,2,3],         // 5: a,b,c (3 keunggulan nuklir)
+  [1,2,3,4,5],     // 6: a,b,c,d,e (5 transformasi energi)
+  [1,2,3,4,5],     // 7: a,b,c,d,e (5 faktor efisiensi panel surya)
+  [1,2,3],         // 8: a,b,c (3 jenis turbin air)
+  [1,2,3],         // 9: a,b,c (3 tantangan energi terbarukan)
+  [1,2,3]          // 10: a,b,c (3 kecelakaan nuklir)
+];
+const TEKS_PGK = [
+  "a, b, c, d (surya, angin, air, panas bumi)",
+  "a, b, c, e (bendungan, turbin, generator, transformator)",
+  "a, b, c, d (4 dampak negatif)",
+  "a, b, c, d (bensin, solar, LPG, aspal)",
+  "a, b, c (rendah emisi, padat energi, bahan bakar murah)",
+  "a, b, c, d, e (5 transformasi energi)",
+  "a, b, c, d, e (5 faktor efisiensi panel surya)",
+  "a, b, c (Pelton, Francis, Kaplan)",
+  "a, b, c (intermittency, biaya awal, lahan)",
+  "a, b, c (Three Mile Island, Chernobyl, Fukushima)"
+];
+
+/* KUNCI BENAR/SALAH — 5 soal × 2 poin = 10 */
+const KUNCI_BS = ["B","S","S","B","S"];
+const TEKS_BS = [
+  "BENAR — Eₖ = ½mv², jika v→2v maka Eₖ→4×",
+  "SALAH — Panel surya tetap menghasilkan listrik dari CAHAYA (bukan panas), hanya berkurang saat mendung",
+  "SALAH — Batubara terbentuk dari tumbuhan DARAT (rawa), BUKAN organisme laut",
+  "BENAR — Indonesia memiliki ~40% cadangan panas bumi dunia (~29 GW)",
+  "SALAH — Batas maksimum Hukum Betz adalah 59,3%, tidak mungkin 100%"
+];
+
+/* KUNCI MENJODOHKAN — 5 soal × 2 poin = 10 */
+const KUNCI_JODOH = ["B","A","E","D","C"];
+const TEKS_JODOH = [
+  "B (Eₚ = m·g·h)",
+  "A (59,3%)",
+  "E (P = η × ρ × g × Q × H)",
+  "D (Batubara kadar karbon 86–98%)",
+  "C (PLTP pertama di Indonesia, 1983)"
+];
+
+const HURUF = ["a","b","c","d","e"];
+let dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+function getRadioBS(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?el.value:""; }
+function getCheckbox(n){
+  const els=document.querySelectorAll('input[name="'+n+'"]:checked');
+  return [...els].map(e=>parseInt(e.value)).sort((a,b)=>a-b);
+}
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=20;i++){ if(!getRadio('pg'+i)) errs.push("PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=10;i++){ if(getCheckbox('pgk'+i).length===0) errs.push("PG Kompleks No. "+i+" belum dijawab (pilih minimal 1)."); }
+  for(let i=1;i<=5;i++){ if(!getRadioBS('bs'+i)) errs.push("Benar/Salah No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(!getVal('jodoh'+i)) errs.push("Menjodohkan No. "+i+" belum dipilih."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let review="";
+  let skorPG=0, skorPGK=0, skorBS=0, skorJodoh=0;
+
+  /* PG */
+  let pgDetail="";
+  for(let i=1;i<=20;i++){
+    const j=getRadio('pg'+i);
+    const benar = (j===KUNCI_PG[i-1]);
+    if(benar) skorPG+=2;
+    pgDetail += "<div>PG "+i+": "+(benar?'<span class="r-ok">✔ Benar (+2)</span>':'<span class="r-no">✘ Salah (0)</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI_PG[i-1]-1]+"</b> ("+TEKS_PG[i-1]+")</div>";
+  }
+
+  /* PG Kompleks */
+  let pgkDetail="";
+  for(let i=1;i<=10;i++){
+    const jawaban = getCheckbox('pgk'+i);
+    const kunci = KUNCI_PGK[i-1];
+    const semuaBenarDipilih = kunci.every(k=>jawaban.includes(k));
+    const tidakAdaSalah = jawaban.every(j=>kunci.includes(j));
+    const benarPenuh = semuaBenarDipilih && tidakAdaSalah;
+    if(benarPenuh) skorPGK+=3;
+    else if(semuaBenarDipilih || (jawaban.length>0 && jawaban.every(j=>kunci.includes(j)))) skorPGK+=1;
+    pgkDetail += "<div>PGK "+i+": "+(benarPenuh?'<span class="r-ok">✔ Benar penuh (+3)</span>':(skorPGK>0 && jawaban.length>0?'<span style="color:#ffd27f">◐ Sebagian benar (+1)</span>':'<span class="r-no">✘ Salah (0)</span>'))+
+      " — Jawabanmu: ["+jawaban.map(j=>HURUF[j-1]).join(", ")+"] | Kunci: ["+kunci.map(k=>HURUF[k-1]).join(", ")+"] ("+TEKS_PGK[i-1]+")</div>";
+  }
+
+  /* Benar/Salah */
+  let bsDetail="";
+  for(let i=1;i<=5;i++){
+    const j=getRadioBS('bs'+i);
+    const benar = (j===KUNCI_BS[i-1]);
+    if(benar) skorBS+=2;
+    bsDetail += "<div>B/S "+i+": "+(benar?'<span class="r-ok">✔ Benar (+2)</span>':'<span class="r-no">✘ Salah (0)</span>')+
+      " — Jawabanmu: <b>"+j+"</b> | Kunci: <b>"+KUNCI_BS[i-1]+"</b> ("+TEKS_BS[i-1]+")</div>";
+  }
+
+  /* Menjodohkan */
+  let jodohDetail="";
+  for(let i=1;i<=5;i++){
+    const j=getVal('jodoh'+i);
+    const benar = (j===KUNCI_JODOH[i-1]);
+    if(benar) skorJodoh+=2;
+    jodohDetail += "<div>Jodoh "+i+": "+(benar?'<span class="r-ok">✔ Benar (+2)</span>':'<span class="r-no">✘ Salah (0)</span>')+
+      " — Jawabanmu: <b>"+j+"</b> | Kunci: <b>"+KUNCI_JODOH[i-1]+"</b> ("+TEKS_JODOH[i-1]+")</div>";
+  }
+
+  const totalObjektif = skorPG + skorPGK + skorBS + skorJodoh;
+
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(20)].map((_,i)=>getRadio('pg'+(i+1))),
+    pgk:[...Array(10)].map((_,i)=>getCheckbox('pgk'+(i+1))),
+    bs:[...Array(5)].map((_,i)=>getRadioBS('bs'+(i+1))),
+    jodoh:[...Array(5)].map((_,i)=>getVal('jodoh'+(i+1))),
+    skorPG, skorPGK, skorBS, skorJodoh, totalObjektif,
+    review: pgDetail + pgkDetail + bsDetail + jodohDetail
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.totalObjektif;
+  document.getElementById('skorRincian').innerHTML =
+    "PG: <b>"+d.skorPG+"/40</b> | PG Kompleks: <b>"+d.skorPGK+"/30</b> | B/S: <b>"+d.skorBS+"/10</b> | Menjodohkan: <b>"+d.skorJodoh+"/10</b><br>"+
+    "Total Objektif: <b>"+d.totalObjektif+"/90</b>";
+  document.getElementById('reviewDetail').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "UTS Bab 1 — "+d.nama+" (Kelas "+d.kelas+") — Skor Objektif: "+d.totalObjektif+"/90";
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsPGSkor').value = d.skorPG + " / 40";
+  document.getElementById('fsPGK').value = d.pgk.map((v,i)=>(i+1)+". ["+v.map(j=>HURUF[j-1]).join(",")+"]").join(" | ");
+  document.getElementById('fsPGKSkor').value = d.skorPGK + " / 30";
+  document.getElementById('fsBS').value = d.bs.map((v,i)=>(i+1)+". "+v).join(" | ");
+  document.getElementById('fsBSSkor').value = d.skorBS + " / 10";
+  document.getElementById('fsJodoh').value = d.jodoh.map((v,i)=>(i+1)+". "+v).join(" | ");
+  document.getElementById('fsJodohSkor').value = d.skorJodoh + " / 10";
+  document.getElementById('fsTotal').value = d.totalObjektif + " / 90";
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS_PG['pg'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI_PG[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI_PG[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI_PG[i]-1])+"]</span></p>").join("");
+  const pgkList = d.pgk.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: ["+v.map(j=>HURUF[j-1]).join(", ")+"] <span style='color:#0e8f8f'>Kunci: ["+KUNCI_PGK[i].map(k=>HURUF[k-1]).join(", ")+"]</span></p>").join("");
+  const bsList = d.bs.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+v+"</b> <span style='color:"+(v===KUNCI_BS[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI_BS[i]?"✔ BENAR":"✘ SALAH — kunci: "+KUNCI_BS[i])+"]</span></p>").join("");
+  const jodohList = d.jodoh.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+v+"</b> <span style='color:"+(v===KUNCI_JODOH[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI_JODOH[i]?"✔ BENAR":"✘ SALAH — kunci: "+KUNCI_JODOH[i])+"]</span></p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil UTS Bab 1 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJIAN TENGAH SEMESTER — BAB 1: ENERGI DAN SUMBER ENERGI</h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Objektif</h2>"
+  +"<p class='skor'>"+d.totalObjektif+" / 90</p>"
+  +"<p>PG: "+d.skorPG+"/40 | PG Kompleks: "+d.skorPGK+"/30 | Benar/Salah: "+d.skorBS+"/10 | Menjodohkan: "+d.skorJodoh+"/10</p>"
+  +"<h2>Bagian A — Pilihan Ganda (20 soal)</h2>"+pgList
+  +"<h2>Bagian B — PG Kompleks (10 soal)</h2>"+pgkList
+  +"<h2>Bagian C — Benar/Salah (5 soal)</h2>"+bsList
+  +"<h2>Bagian D — Menjodohkan (5 soal)</h2>"+jodohList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJIAN TENGAH SEMESTER — BAB 1: ENERGI DAN SUMBER ENERGI\n(Cakupan: Pertemuan 1 s.d. 6)\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\n\n=== SKOR ===\nPG           : "+d.skorPG+" / 40\nPG Kompleks  : "+d.skorPGK+" / 30\nBenar/Salah  : "+d.skorBS+" / 10\nMenjodohkan  : "+d.skorJodoh+" / 10\n---------------------------\nTOTAL        : "+d.totalObjektif+" / 90\n\n=== RINCIAN PG ===\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI_PG[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI_PG[i]-1]+")")).join("\n")
+  +"\n\n=== RINCIAN PG KOMPLEKS ===\n"+d.pgk.map((v,i)=>"No "+(i+1)+": ["+v.map(j=>HURUF[j-1]).join(",")+"] (kunci: ["+KUNCI_PGK[i].map(k=>HURUF[k-1]).join(",")+"])").join("\n")
+  +"\n\n=== RINCIAN BENAR/SALAH ===\n"+d.bs.map((v,i)=>"No "+(i+1)+": "+v+(v===KUNCI_BS[i]?" (BENAR)":" (SALAH, kunci "+KUNCI_BS[i]+")")).join("\n")
+  +"\n\n=== RINCIAN MENJODOHKAN ===\n"+d.jodoh.map((v,i)=>"No "+(i+1)+": "+v+(v===KUNCI_JODOH[i]?" (BENAR)":" (SALAH, kunci "+KUNCI_JODOH[i]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UTS_Bab1_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio], input[type=checkbox]').forEach(r=>r.checked=false);
+  document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

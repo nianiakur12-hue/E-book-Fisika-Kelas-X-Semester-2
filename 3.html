@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3 — Sumber Energi dan Perkembangan Penggunaannya | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 3: Sumber Energi dan Perkembangan Penggunaannya — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* BOXES */
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  /* VIDEO */
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  /* TABLES */
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  /* RUMUS */
+  .rumus{background:#0f2447;color:#eaf6ff;border-radius:10px;padding:16px 22px;margin:14px 0;font-size:1.15rem;text-align:center;font-family:'Cambria Math','Times New Roman',serif}
+  .rumus small{display:block;color:#9fb3d1;font-family:'Segoe UI',sans-serif;font-size:.8rem;margin-top:6px}
+
+  /* CONTOH SOAL */
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  /* FOOTER NAV */
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">📘 BAB 1 • Pertemuan 3</span>
+    <h1>Sumber Energi dan Perkembangan Penggunaannya</h1>
+    <p class="sub">Memahami klasifikasi sumber energi (terbarukan & tak terbarukan), sejarah perkembangan penggunaannya dari era kayu bakar hingga energi nuklir, serta tantangan transisi energi di Indonesia dan dunia.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="2.html">← Pertemuan Sebelumnya</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="4.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ PENDAHULUAN ============ -->
+<h2 id="sub1">Pendahuluan</h2>
+<p>Pada Pertemuan 1 dan 2, Anda telah mempelajari bahwa energi tidak dapat diciptakan maupun dimusnahkan — ia hanya berubah bentuk. Namun, agar energi dapat <em>bermanfaat</em> bagi manusia, ia harus <strong>diambil dari suatu sumber</strong>. Sumber energi inilah yang menjadi "bahan baku" bagi seluruh peradaban manusia: dari kayu bakar yang menghangatkan nenek moyang kita, batubara yang menggerakkan Revolusi Industri, minyak bumi yang menggerakkan kendaraan modern, hingga matahari dan angin yang kini menjadi harapan masa depan.</p>
+<p><strong>Sumber energi</strong> adalah segala sesuatu di alam yang dapat menghasilkan energi dalam bentuk yang dapat dimanfaatkan oleh manusia. Berdasarkan kemampuan alam untuk memperbaruinya, sumber energi dibagi menjadi dua kelompok besar: <strong>sumber energi terbarukan</strong> (renewable) dan <strong>sumber energi tak terbarukan</strong> (non-renewable). Pemahaman atas klasifikasi ini menjadi fondasi untuk mempelajari bab-bab selanjutnya tentang energi alternatif (Pertemuan 4–6) dan pemanasan global (Bab 2).</p>
+<p>Pada pertemuan ketiga ini, Anda akan mempelajari:</p>
+<ol>
+  <li>Pengertian dan klasifikasi sumber energi (terbarukan vs tak terbarukan).</li>
+  <li>Sejarah perkembangan penggunaan energi manusia — dari era kayu bakar, batubara, minyak bumi, gas alam, hingga energi nuklir dan terbarukan.</li>
+  <li>Revolusi Industri dan dampaknya terhadap pola konsumsi energi dunia.</li>
+  <li>Kondisi sumber energi di Indonesia — potensi, tantangan, dan kebijakan energi nasional.</li>
+  <li>Konsep <strong>transisi energi</strong> — peralihan dari energi fosil ke energi bersih sebagai solusi krisis iklim.</li>
+</ol>
+<p>Pemahaman pada pertemuan ini akan membantu Anda menjawab pertanyaan besar: <em>"Mengapa dunia harus beralih dari minyak bumi dan batubara ke energi matahari dan angin?"</em> — jawabannya terletak pada keterbatasan sumber daya fosil dan dampaknya terhadap keseimbangan alam.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Sejarah Penggunaan Energi oleh Manusia</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk melihat bagaimana manusia berpindah dari kayu bakar → batubara → minyak → gas → nuklir → energi terbarukan, dan mengapa transisi energi menjadi keharusan.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=sejarah+sumber+energi+dan+perkembangannya+fisika" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<!-- ============ KONSEP KUNCI ============ -->
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Sumber Energi:</strong> segala sesuatu di alam yang dapat menghasilkan energi yang dapat dimanfaatkan manusia.</li>
+    <li><strong>Sumber Energi Terbarukan (Renewable):</strong> sumber energi yang tersedia di alam dan dapat diperbarui secara alami dalam waktu singkat (matahari, angin, air, panas bumi, biomassa).</li>
+    <li><strong>Sumber Energi Tak Terbarukan (Non-renewable):</strong> sumber energi yang terbentuk selama jutaan tahun dan tidak dapat diperbarui dalam waktu manusia (minyak bumi, batubara, gas alam, uranium).</li>
+    <li><strong>Energi Fosil:</strong> energi yang berasal dari sisa-sisa organisme purba yang tertimbun dan mengalami tekanan serta panas selama jutaan tahun.</li>
+    <li><strong>Transisi Energi:</strong> proses peralihan sistem energi dari bahan bakar fosil ke sumber energi bersih dan terbarukan untuk mengurangi emisi gas rumah kaca.</li>
+    <li><strong>Mix Energi (Energy Mix):</strong> komposisi berbagai sumber energi yang digunakan suatu negara untuk memenuhi kebutuhan energinya.</li>
+  </ul>
+</div>
+
+<!-- ============ STUDI KASUS ============ -->
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: Krisis BBM 1973 — Ketika Dunia "Ketagihan" Minyak</h5>
+  <p>Pada tahun 1973, negara-negara anggota OPEC (Organization of the Petroleum Exporting Countries) melakukan <strong>embargo minyak</strong> terhadap negara-negara yang mendukung Israel dalam Perang Yom Kippur. Harga minyak dunia melonjak dari sekitar <strong>$3 per barel menjadi hampir $12 per barel</strong> dalam waktu singkat — terjadi kelangkaan BBM di seluruh dunia.</p>
+  <p><strong>Dampak fisika-ekonomi:</strong></p>
+  <ul>
+    <li>Banyak negara menyadari betapa <strong>rentannya</strong> ketergantungan pada satu jenis sumber energi.</li>
+    <li>Dimulai penelitian serius terhadap <strong>energi alternatif</strong>: panel surya, turbin angin, dan energi nuklir.</li>
+    <li>Mobil-mobil kecil hemat BBM mulai diproduksi; standar efisiensi bahan bakar diberlakukan.</li>
+  </ul>
+  <p><strong>Pelajaran:</strong> ketergantungan pada satu sumber energi tak terbarukan (minyak bumi) membuat peradaban manusia rentan terhadap guncangan geopolitik. Inilah salah satu alasan kuat mengapa diversifikasi energi dan transisi ke energi terbarukan menjadi keharusan.</p>
+</div>
+
+<!-- ============ DALIL ============ -->
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Alam Ditundukkan untuk Manusia — Gunakan dengan Bijak</h5>
+  <p>Allah SWT menegaskan bahwa alam semesta beserta isinya — termasuk sumber-sumber energi — telah ditundukkan untuk kepentingan manusia. Namun, penundukan ini disertai amanah untuk menggunakannya secara <em>adil</em> dan <em>tidak berlebihan</em>:</p>
+  <p class="dalil-ar">أَلَمْ تَرَوْا أَنَّ اللَّهَ سَخَّرَ لَكُمْ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَأَسْبَغَ عَلَيْكُمْ نِعَمَهُ ظَاهِرَةً وَبَاطِنَةً</p>
+  <p class="dalil-id">"Tidakkah kamu perhatikan bahwasanya Allah telah menundukkan untuk (kepentingan)mu apa yang di langit dan apa yang di bumi dan menyempurnakan untukmu nikmat-Nya lahir dan batin?" (QS. Luqmān [31]: 20)</p>
+  <p class="dalil-ar">وَسَخَّرَ لَكُمُ الشَّمْسَ وَالْقَمَرَ دَائِبَيْنِ ۖ وَسَخَّرَ لَكُمُ اللَّيْلَ وَالنَّهَارَ</p>
+  <p class="dalil-id">"Dan Dia telah menundukkan (pula) bagimu matahari dan bulan yang terus-menerus beredar (dalam orbitnya); dan telah menundukkan bagimu malam dan siang." (QS. Ibrāhīm [14]: 33)</p>
+  <p class="dalil-ar">وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ</p>
+  <p class="dalil-id">"…dan makan minumlah, dan janganlah berlebih-lebihan. Sesungguhnya Allah tidak menyukai orang-orang yang berlebih-lebihan." (QS. Al-A'rāf [7]: 31)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Janganlah kamu berlebih-lebihan (dalam menggunakan air), meskipun kamu berada di sungai yang mengalir."</em> (HR. Ibnu Majah no. 425 — hadits shahih). Hadits ini secara eksplisit melarang pemborosan <strong>sumber daya alam</strong>, bahkan ketika sumbernya tampak melimpah.</p>
+  <p><strong>Refleksi:</strong> sumber energi adalah nikmat Allah yang ditundukkan untuk kita. Menggunakannya secara boros, merusak lingkungan, atau menghamburkannya tanpa perhitungan adalah bentuk <em>isrāf</em> (berlebih-lebihan) yang dibenci Allah. Inilah akar spiritual dari gerakan hemat energi dan transisi ke energi bersih.</p>
+</div>
+
+<!-- ============ 3.1 ============ -->
+<h2>3.1 Pengertian dan Klasifikasi Sumber Energi</h2>
+<p><strong>Sumber energi</strong> adalah segala sesuatu di alam yang dapat menghasilkan energi dalam bentuk yang dapat dimanfaatkan manusia untuk berbagai keperluan: penerangan, transportasi, industri, memasak, dan lain-lain. Berdasarkan kemampuan alam untuk memperbaruinya, sumber energi diklasifikasikan menjadi dua kelompok besar:</p>
+
+<h3>3.1.1 Sumber Energi Tak Terbarukan (Non-renewable)</h3>
+<p>Sumber energi yang <strong>tidak dapat diperbarui</strong> dalam waktu manusia karena proses pembentukannya membutuhkan waktu <strong>jutaan hingga ratusan juta tahun</strong>. Begitu habis, sumber ini tidak dapat diganti. Kelompok ini mencakup:</p>
+<ul>
+  <li><strong>Minyak bumi</strong> — bahan bakar kendaraan, plastik, bahan kimia</li>
+  <li><strong>Batubara</strong> — pembangkit listrik (PLTU), industri baja</li>
+  <li><strong>Gas alam</strong> — bahan bakar rumah tangga, industri, pembangkit listrik (PLTG)</li>
+  <li><strong>Uranium (energi nuklir)</strong> — pembangkit listrik tenaga nuklir (PLTN)</li>
+</ul>
+
+<h3>3.1.2 Sumber Energi Terbarukan (Renewable)</h3>
+<p>Sumber energi yang <strong>tersedia terus-menerus</strong> di alam dan dapat diperbarui secara alami dalam waktu singkat. Kelompok ini mencakup:</p>
+<ul>
+  <li><strong>Energi matahari (surya)</strong> — panel surya, pemanas air tenaga surya</li>
+  <li><strong>Energi angin</strong> — turbin angin (PLTB)</li>
+  <li><strong>Energi air (hidro)</strong> — PLTA, mikrohidro</li>
+  <li><strong>Energi panas bumi (geotermal)</strong> — PLTP</li>
+  <li><strong>Biomassa</strong> — kayu bakar, biogas, bioetanol, biodiesel</li>
+  <li><strong>Energi gelombang &amp; pasang surut</strong> — pembangkit listrik dari laut</li>
+</ul>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Aspek Perbandingan</th><th>Sumber Energi Tak Terbarukan</th><th>Sumber Energi Terbarukan</th></tr>
+  <tr><td>Waktu pembentukan</td><td>Jutaan hingga ratusan juta tahun</td><td>Terus-menerus / waktu singkat</td></tr>
+  <tr><td>Ketersediaan</td><td>Terbatas, akan habis</td><td>Tidak terbatas (selama matahari bersinar, angin bertiup, air mengalir)</td></tr>
+  <tr><td>Dampak lingkungan</td><td>Tinggi (emisi CO₂, polusi, kerusakan lahan)</td><td>Rendah hingga sangat rendah</td></tr>
+  <tr><td>Biaya operasional</td><td>Relatif murah (saat ini), tetapi fluktuatif</td><td>Awal tinggi, operasional murah</td></tr>
+  <tr><td>Contoh</td><td>Minyak bumi, batubara, gas alam, uranium</td><td>Matahari, angin, air, panas bumi, biomassa</td></tr>
+  <tr><td>Emisi CO₂</td><td>Tinggi (penyebab utama pemanasan global)</td><td>Nol hingga sangat rendah</td></tr>
+  <tr><td>Kemandirian energi</td><td>Seringkali harus impor</td><td>Dapat diproduksi lokal</td></tr>
+</table></div>
+
+<!-- ============ 3.2 ============ -->
+<h2>3.2 Sejarah Perkembangan Penggunaan Energi</h2>
+<p>Peradaban manusia dapat dibagi menjadi beberapa era berdasarkan <strong>sumber energi dominan</strong> yang digunakan. Setiap transisi energi menandai lompatan besar dalam kemajuan teknologi dan perubahan sosial.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Era</th><th>Tahun</th><th>Sumber Energi Dominan</th><th>Dampak Peradaban</th></tr>
+  <tr><td>Era Kayu Bakar</td><td>Sejak manusia purba – abad 18</td><td>Kayu, arang, tenaga hewan, tenaga air sederhana</td><td>Pemanasan, memasak, pertanian sederhana</td></tr>
+  <tr><td>Revolusi Industri I</td><td>1760–1840</td><td><strong>Batubara</strong> (mesin uap)</td><td>Mekanisasi pabrik, kereta api, kapal uap</td></tr>
+  <tr><td>Revolusi Industri II</td><td>1870–1914</td><td><strong>Minyak bumi</strong> + listrik + baja</td><td>Mobil, pesawat, pabrik massal, lampu listrik</td></tr>
+  <tr><td>Revolusi Industri III</td><td>1970–2000</td><td><strong>Gas alam</strong> + nuklir + elektronik</td><td>Komputer, internet, PLTN, globalisasi</td></tr>
+  <tr><td>Revolusi Industri IV</td><td>2000–sekarang</td><td><strong>Energi terbarukan</strong> + digital + AI</td><td>Panel surya, mobil listrik, IoT, transisi energi</td></tr>
+</table></div>
+
+<h3>3.2.1 Era Kayu Bakar dan Tenaga Hewan</h3>
+<p>Sejak manusia purba menemukan api, <strong>kayu bakar</strong> menjadi sumber energi utama untuk memasak, menghangatkan diri, dan mengusir hewan buas. Tenaga hewan (sapi, kuda, kerbau) digunakan untuk membajak sawah dan menarik beban. Kincir air sederhana dan kincir angin mulai digunakan di abad pertengahan untuk menggiling gandum.</p>
+
+<h3>3.2.2 Revolusi Industri I — Era Batubara (1760–1840)</h3>
+<p>Penemuan <strong>mesin uap</strong> oleh James Watt (1769) mengubah dunia. Batubara dibakar untuk mendidihkan air, menghasilkan uap bertekanan tinggi yang menggerakkan mesin. Dampaknya:</p>
+<ul>
+  <li>Pabrik-pabrik tekstil bermunculan di Inggris.</li>
+  <li>Kereta api uap menghubungkan kota-kota.</li>
+  <li>Kapal uap menggantikan kapal layar.</li>
+  <li><strong>Dampak negatif:</strong> polusi udara parah di kota-kota industri (London dijuluki "Kota Kabut").</li>
+</ul>
+
+<h3>3.2.3 Revolusi Industri II — Era Minyak Bumi (1870–1914)</h3>
+<p>Penemuan <strong>mesin pembakaran dalam</strong> (internal combustion engine) oleh Nikolaus Otto (1876) dan penyempurnaan oleh Karl Benz (mobil pertama, 1886) menggeser dominasi batubara ke minyak bumi. Dampaknya:</p>
+<ul>
+  <li>Mobil, sepeda motor, dan pesawat terbang lahir.</li>
+  <li>Industri petrokimia: plastik, pupuk, obat-obatan.</li>
+  <li>Listrik mulai diproduksi massal dari batubara dan air.</li>
+</ul>
+
+<h3>3.2.4 Era Gas Alam dan Nuklir (1950–2000)</h3>
+<p>Setelah Perang Dunia II, <strong>gas alam</strong> mulai digunakan secara luas untuk pemanas rumah dan pembangkit listrik. Pada 1954, <strong>PLTN pertama</strong> di Obninsk, Uni Soviet, menandai dimulainya era energi nuklir. Energi nuklir menawarkan daya besar dengan emisi CO₂ rendah, tetapi membawa risiko kecelakaan (Chernobyl 1986, Fukushima 2011) dan limbah radioaktif.</p>
+
+<h3>3.2.5 Era Energi Terbarukan (2000–sekarang)</h3>
+<p>Krisis iklim dan penipisan sumber daya fosil mendorong dunia beralih ke <strong>energi terbarukan</strong>. Harga panel surya turun >90% sejak 2010. Mobil listrik (Tesla, BYD) mulai mendominasi pasar. Banyak negara menargetkan <strong>Net Zero Emission</strong> pada 2050–2060.</p>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — Konversi Satuan Energi</div>
+  <p>Sebuah keluarga menggunakan 300 kWh listrik per bulan. Berapa joule energi yang mereka gunakan? (1 kWh = 3,6 × 10⁶ J)</p>
+  <div class="penyelesaian">
+    E = 300 kWh × 3,6 × 10⁶ J/kWh = <strong>1,08 × 10⁹ J = 1,08 GJ</strong><br>
+    <em>Ini setara dengan energi yang dilepaskan oleh pembakaran sekitar 36 liter bensin.</em>
+  </div>
+</div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Perkiraan Masa Pakai Cadangan</div>
+  <p>Cadangan minyak bumi dunia diperkirakan 1,7 triliun barel. Konsumsi dunia saat ini sekitar 100 juta barel/hari. Berapa tahun cadangan akan habis jika konsumsi tetap?</p>
+  <div class="penyelesaian">
+    t = 1,7 × 10¹² barel ÷ (100 × 10⁶ barel/hari × 365 hari/tahun)<br>
+    t ≈ 1,7 × 10¹² ÷ 3,65 × 10¹⁰ ≈ <strong>46,6 tahun</strong><br>
+    <em>Inilah salah satu alasan kuat mengapa transisi energi menjadi keharusan!</em>
+  </div>
+</div>
+
+<!-- ============ 3.3 ============ -->
+<h2>3.3 Kondisi Sumber Energi di Indonesia</h2>
+<p>Indonesia adalah negara dengan <strong>potensi energi yang sangat besar</strong>, baik fosil maupun terbarukan. Namun, tantangan geografis (kepulauan), infrastruktur, dan kebijakan membuat pemanfaatan energi belum optimal.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Sumber Energi</th><th>Potensi Indonesia</th><th>Pemanfaatan Saat Ini</th></tr>
+  <tr><td>Minyak bumi</td><td>Cadangan ± 3,7 miliar barel (menurun)</td><td>Produksi ~650 ribu barel/hari; Indonesia kini <strong>importir netto</strong> sejak 2004</td></tr>
+  <tr><td>Gas alam</td><td>Cadangan ± 47 TCF (trillion cubic feet)</td><td>Diekspor (LNG) dan untuk domestik</td></tr>
+  <tr><td>Batubara</td><td>Cadangan ± 38 miliar ton (terbesar di Asia Tenggara)</td><td>Penyumbang ~60% listrik nasional (PLTU)</td></tr>
+  <tr><td>Panas bumi</td><td>Potensi ± 29 GW (40% cadangan dunia)</td><td>Terpakai ~2,3 GW (masih sangat kecil)</td></tr>
+  <tr><td>Surya</td><td>Potensi ± 207,8 GW (khatulistiwa)</td><td>Terpakai &lt; 0,5 GW</td></tr>
+  <tr><td>Angin</td><td>Potensi ± 154 GW</td><td>Terpakai &lt; 0,2 GW</td></tr>
+  <tr><td>Air (hidro)</td><td>Potensi ± 75 GW</td><td>Terpakai ~6 GW</td></tr>
+  <tr><td>Biomassa</td><td>Potensi ± 50 GW</td><td>Terpakai ~2 GW</td></tr>
+</table></div>
+
+<p><strong>Fakta penting:</strong> Indonesia memiliki potensi energi terbarukan &gt; 3.600 GW, tetapi yang terpakai baru ~12 GW (&lt; 0,3%). Ini berarti <strong>peluang transisi energi di Indonesia masih sangat besar</strong>.</p>
+
+<h3>3.3.1 Kebijakan Energi Nasional</h3>
+<ul>
+  <li><strong>RUEN (Rencana Umum Energi Nasional):</strong> target bauran energi terbarukan 23% pada 2025 dan 31% pada 2050.</li>
+  <li><strong>Net Zero Emission 2060:</strong> Indonesia berkomitmen mencapai nol emisi karbon pada 2060.</li>
+  <li><strong>PLTU Batubara:</strong> dihentikan pembangunan baru sejak 2023; yang ada akan <em>early retirement</em> (pensiun dini).</li>
+  <li><strong>Insentif energi terbarukan:</strong> feed-in tariff, tax allowance untuk investasi hijau.</li>
+</ul>
+
+<!-- ============ 3.4 ============ -->
+<h2>3.4 Transisi Energi: Mengapa Harus Beralih?</h2>
+<p><strong>Transisi energi</strong> adalah proses peralihan sistem energi global dari bahan bakar fosil (minyak, batubara, gas) ke sumber energi bersih dan terbarukan (matahari, angin, air, panas bumi). Transisi ini didorong oleh tiga alasan utama:</p>
+
+<ol>
+  <li><strong>Keterbatasan sumber daya fosil:</strong> cadangan minyak, batubara, dan gas suatu saat akan habis (lihat Contoh Soal 2).</li>
+  <li><strong>Dampak lingkungan:</strong> pembakaran fosil melepaskan CO₂, SO₂, NOₓ, dan partikel halus yang menyebabkan pemanasan global, hujan asam, dan penyakit pernapasan.</li>
+  <li><strong>Ketahanan energi:</strong> negara yang bergantung pada impor fosil rentan terhadap guncangan harga dan geopolitik (seperti Krisis BBM 1973).</li>
+</ol>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Indikator</th><th>Energi Fosil</th><th>Energi Terbarukan</th></tr>
+  <tr><td>Emisi CO₂</td><td>Tinggi (35–100 g CO₂/MJ)</td><td>Nol hingga sangat rendah (&lt; 5 g CO₂/MJ)</td></tr>
+  <tr><td>Ketersediaan jangka panjang</td><td>Terbatas (puluhan tahun lagi)</td><td>Tak terbatas</td></tr>
+  <tr><td>Biaya bahan bakar</td><td>Fluktuatif, cenderung naik</td><td>Nol (matahari, angin gratis)</td></tr>
+  <tr><td>Kemandirian negara</td><td>Sering impor</td><td>Dapat diproduksi lokal</td></tr>
+  <tr><td>Dampak kesehatan</td><td>Polusi udara, penyakit pernapasan</td><td>Minimal</td></tr>
+  <tr><td>Penciptaan lapangan kerja</td><td>Menurun (otomatisasi tambang)</td><td>Meningkat (instalasi, perawatan)</td></tr>
+</table></div>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"Energi terbarukan selalu lebih mahal."</strong> Tidak lagi — sejak 2020, listrik dari panel surya dan angin sudah lebih murah daripada batubara di banyak negara (termasuk sebagian Indonesia).</li>
+    <li><strong>"Indonesia tidak butuh transisi energi karena kaya batubara."</strong> Salah — batubara akan habis dalam ~70 tahun, dan ekspor batubara dunia akan menurun karena permintaan global turun.</li>
+    <li><strong>"Energi nuklir = energi terbarukan."</strong> Salah — uranium adalah sumber tak terbarukan (meskipun emisinya rendah).</li>
+    <li><strong>"Panel surya tidak bisa dipakai di Indonesia karena sering hujan."</strong> Salah — panel surya tetap menghasilkan listrik dari cahaya (bukan panas), dan Indonesia berada di khatulistiwa dengan radiasi matahari tinggi sepanjang tahun.</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Peran Pelajar dalam Transisi Energi</h5>
+  <ul>
+    <li>Matikan lampu dan peralatan listrik yang tidak digunakan.</li>
+    <li>Gunakan transportasi umum, sepeda, atau berjalan kaki untuk jarak dekat.</li>
+    <li>Pilih peralatan dengan label hemat energi (bintang energi).</li>
+    <li>Edukasi keluarga tentang pentingnya hemat energi.</li>
+    <li>Pelajari teknologi energi terbarukan — ini akan menjadi lapangan kerja masa depan!</li>
+    <li>Dukung kebijakan sekolah/komunitas yang ramah lingkungan.</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Audit Energi Rumah Tangga</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Kelompok / Individu</h5>
+  <p><strong>Alat:</strong> catatan tagihan listrik 3 bulan terakhir, daftar peralatan listrik di rumah, kalkulator.</p>
+  <p><strong>Langkah:</strong> (1) Catat daya (Watt) dan lama pemakaian (jam/hari) setiap peralatan listrik di rumah; (2) hitung konsumsi energi harian: E = P × t (dalam Wh); (3) jumlahkan untuk mendapat total konsumsi harian; (4) bandingkan dengan tagihan listrik (kWh); (5) identifikasi 3 peralatan paling boros dan usulkan alternatif hemat energi.</p>
+  <p><strong>Tabel data:</strong> isilah — Nama Alat | Daya (W) | Lama Pakai (jam/hari) | Konsumsi (Wh/hari) | Alternatif Hemat Energi.</p>
+  <p><strong>Analisis:</strong> Berapa persen konsumsi listrik rumah berasal dari peralatan yang bisa diganti dengan versi hemat energi? Berapa penghematan potensial per bulan (dalam kWh dan rupiah)?</p>
+</div>
+
+<!-- ============ KESIMPULAN ============ -->
+<h2>Kesimpulan</h2>
+<ol>
+  <li>Sumber energi diklasifikasikan menjadi <strong>terbarukan</strong> (matahari, angin, air, panas bumi, biomassa) dan <strong>tak terbarukan</strong> (minyak bumi, batubara, gas alam, uranium).</li>
+  <li>Sejarah peradaban manusia dapat dibaca dari sumber energi yang digunakan: kayu bakar → batubara → minyak → gas → nuklir → terbarukan.</li>
+  <li>Revolusi Industri I–IV didorong oleh transisi sumber energi, masing-masing membawa kemajuan teknologi dan dampak lingkungan.</li>
+  <li>Indonesia kaya akan sumber energi (fosil dan terbarukan), tetapi pemanfaatan energi terbarukan masih sangat kecil (&lt; 0,3% dari potensi).</li>
+  <li>Transisi energi dari fosil ke terbarukan adalah keharusan karena: keterbatasan cadangan fosil, dampak lingkungan (pemanasan global), dan ketahanan energi nasional.</li>
+  <li>Secara spiritual, sumber energi adalah amanah Allah — menggunakannya secara boros adalah <em>isrāf</em> yang dilarang; menggunakannya secara bijak adalah bentuk syukur dan menjaga <em>mīzān</em> (keseimbangan) alam.</li>
+</ol>
+
+<!-- ============ PUSTAKA ============ -->
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Badan Pusat Statistik. (2024). <em>Statistik Energi Indonesia 2024</em>. Jakarta: BPS.</li>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>International Energy Agency (IEA). (2024). <em>World Energy Outlook 2024</em>. Paris: IEA.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian ESDM. (2024). <em>Rencana Umum Energi Nasional (RUEN) dan Statistik Energi Terbarukan</em>. Jakarta: Kementerian ESDM RI.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: Ilmu Pengetahuan Alam (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Cengage Learning.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+  <li>United Nations. (2023). <em>World Energy Transitions Outlook</em>. Abu Dhabi: IRENA.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="2.html">← Pertemuan 2: Transformasi Energi</a> | <a href="#top">↑ Ke Atas</a> | <a href="4.html">Pertemuan 4: Energi Surya & Angin →</a>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 3</h2>
+  <p class="info">
+    ⚛️ Sumber Energi dan Perkembangan Penggunaannya<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. Sumber energi terbarukan didefinisikan sebagai…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Sumber energi yang terbentuk selama jutaan tahun</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Sumber energi yang dapat diperbarui secara alami dalam waktu singkat</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Sumber energi yang hanya ada di negara maju</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Sumber energi yang selalu menghasilkan emisi CO₂</span></label></div>
+    <div class="soal"><div class="q">2. Yang termasuk sumber energi tak terbarukan adalah…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. Energi matahari dan angin</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. Energi air dan panas bumi</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. Minyak bumi, batubara, dan gas alam</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. Biomassa dan energi gelombang</span></label></div>
+    <div class="soal"><div class="q">3. Revolusi Industri I (1760–1840) terutama didorong oleh penggunaan…</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. Minyak bumi dan mesin pembakaran dalam</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. Batubara dan mesin uap</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. Gas alam dan turbin gas</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. Energi nuklir dan panel surya</span></label></div>
+    <div class="soal"><div class="q">4. Sumber energi utama pembangkit listrik di Indonesia saat ini adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. Energi matahari</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>a. Energi angin</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. Batubara (PLTU)</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. Panas bumi</span></label></div>
+    <div class="soal"><div class="q">5. Energi fosil (minyak, batubara, gas) terbentuk dari…</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. Letusan gunung berapi</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. Reaksi nuklir di inti bumi</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. Sisa organisme purba yang tertimbun selama jutaan tahun</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. Proses fotosintesis tumbuhan modern</span></label></div>
+    <div class="soal"><div class="q">6. Yang BUKAN merupakan sumber energi terbarukan adalah…</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. Energi surya</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. Energi angin</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. Gas alam</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. Energi panas bumi</span></label></div>
+    <div class="soal"><div class="q">7. Transisi energi adalah…</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. Proses penambahan penggunaan batubara</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. Peralihan sistem energi dari bahan bakar fosil ke sumber bersih dan terbarukan</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. Penghentian total semua penggunaan energi</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. Perpindahan listrik dari satu negara ke negara lain</span></label></div>
+    <div class="soal"><div class="q">8. PLTA (Pembangkit Listrik Tenaga Air) menggunakan sumber energi…</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. Tak terbarukan — air akan habis</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. Terbarukan — air terus mengalir dalam siklus hidrologi</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. Fosil — air berasal dari minyak purba</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. Nuklir — air mengandung uranium</span></label></div>
+    <div class="soal"><div class="q">9. Dampak utama pembakaran bahan bakar fosil terhadap lingkungan adalah…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Meningkatkan kadar oksigen di atmosfer</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Menurunkan suhu bumi secara global</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Melepaskan CO₂ yang menyebabkan pemanasan global</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Membuat tanah lebih subur secara permanen</span></label></div>
+    <div class="soal"><div class="q">10. Prinsip hemat energi yang sesuai dengan ajaran Islam terdapat dalam QS. Al-A'rāf: 31, yaitu…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. Menggunakan energi sebanyak-banyaknya karena alam melimpah</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. Jangan berlebih-lebihan (isrāf) dalam menggunakan nikmat Allah</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. Hanya menggunakan energi dari sumber fosil</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. Menghemat energi hanya saat bulan Ramadhan</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan perbedaan mendasar antara sumber energi terbarukan dan tak terbarukan! Berikan masing-masing 3 contoh dan jelaskan mengapa perbedaan ini penting bagi keberlanjutan peradaban manusia!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Uraikan sejarah perkembangan penggunaan energi oleh manusia dari era kayu bakar hingga era energi terbarukan! Sebutkan minimal 4 era, sumber energi dominan masing-masing era, dan satu dampak penting bagi peradaban!</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Sebuah keluarga menggunakan 450 kWh listrik per bulan. (a) Berapa joule energi yang mereka gunakan? (b) Jika 1 liter bensin mengandung energi ~3,4 × 10⁷ J, berapa liter bensin yang setara dengan konsumsi listrik keluarga tersebut? (1 kWh = 3,6 × 10⁶ J)</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Analisislah potensi energi terbarukan di Indonesia! Mengapa pemanfaatannya masih sangat kecil dibandingkan potensinya? Sebutkan minimal 3 tantangan dan 3 solusi untuk mendorong transisi energi di Indonesia!</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan konsep transisi energi dengan QS. Luqmān: 20 (alam ditundukkan untuk manusia) dan QS. Al-A'rāf: 31 (larangan isrāf/berlebih-lebihan)! Jelaskan, sebagai pelajar Muslim, 4 tindakan nyata yang dapat Anda lakukan untuk mendukung transisi energi di lingkungan rumah dan sekolah!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 3">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+/* =========================================================
+   UJI FORMATIF PERTEMUAN 3 — LOGIKA LENGKAP
+   KUNCI JAWABAN PG (nomor 1–10): huruf a=1, b=2, c=3, d=4
+   ========================================================= */
+const KUNCI = [2,3,2,3,3,3,2,2,3,2];
+const TEKS_PG = [
+  "Sumber energi yang dapat diperbarui secara alami dalam waktu singkat",
+  "Minyak bumi, batubara, dan gas alam",
+  "Batubara dan mesin uap",
+  "Batubara (PLTU)",
+  "Sisa organisme purba yang tertimbun selama jutaan tahun",
+  "Gas alam",
+  "Peralihan sistem energi dari bahan bakar fosil ke sumber bersih dan terbarukan",
+  "Terbarukan — air terus mengalir dalam siklus hidrologi",
+  "Melepaskan CO₂ yang menyebabkan pemanasan global",
+  "Jangan berlebih-lebihan (isrāf) dalam menggunakan nikmat Allah"
+];
+const TEKS_OPS = {
+  q1:["Sumber energi yang terbentuk selama jutaan tahun","Sumber energi yang dapat diperbarui secara alami dalam waktu singkat","Sumber energi yang hanya ada di negara maju","Sumber energi yang selalu menghasilkan emisi CO₂"],
+  q2:["Energi matahari dan angin","Energi air dan panas bumi","Minyak bumi, batubara, dan gas alam","Biomassa dan energi gelombang"],
+  q3:["Minyak bumi dan mesin pembakaran dalam","Batubara dan mesin uap","Gas alam dan turbin gas","Energi nuklir dan panel surya"],
+  q4:["Energi matahari","Energi angin","Batubara (PLTU)","Panas bumi"],
+  q5:["Letusan gunung berapi","Reaksi nuklir di inti bumi","Sisa organisme purba yang tertimbun selama jutaan tahun","Proses fotosintesis tumbuhan modern"],
+  q6:["Energi surya","Energi angin","Gas alam","Energi panas bumi"],
+  q7:["Proses penambahan penggunaan batubara","Peralihan sistem energi dari bahan bakar fosil ke sumber bersih dan terbarukan","Penghentian total semua penggunaan energi","Perpindahan listrik dari satu negara ke negara lain"],
+  q8:["Tak terbarukan — air akan habis","Terbarukan — air terus mengalir dalam siklus hidrologi","Fosil — air berasal dari minyak purba","Nuklir — air mengandung uranium"],
+  q9:["Meningkatkan kadar oksigen di atmosfer","Menurunkan suhu bumi secara global","Melepaskan CO₂ yang menyebabkan pemanasan global","Membuat tanah lebih subur secara permanen"],
+  q10:["Menggunakan energi sebanyak-banyaknya karena alam melimpah","Jangan berlebih-lebihan (isrāf) dalam menggunakan nikmat Allah","Hanya menggunakan energi dari sumber fosil","Menghemat energi hanya saat bulan Ramadhan"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT (AJAX, tanpa pindah halaman) ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 3 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF LENGKAP (jendela cetak → Save as PDF) ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P3 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 3<br><small style='font-size:.9rem'>Sumber Energi dan Perkembangan Penggunaannya</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Landing Page Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA (.txt) ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 3\nSumber Energi dan Perkembangan Penggunaannya\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P3_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 11 — Penyebab Pemanasan Global (Bagian 2) | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 11: Penyebab Pemanasan Global (Bagian 2) — Deforestasi, Perubahan Albedo, Umpan Balik Positif, dan Aerosol — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  .rumus{background:#0f2447;color:#eaf6ff;border-radius:10px;padding:16px 22px;margin:14px 0;font-size:1.15rem;text-align:center;font-family:'Cambria Math','Times New Roman',serif}
+  .rumus small{display:block;color:#9fb3d1;font-family:'Segoe UI',sans-serif;font-size:.8rem;margin-top:6px}
+
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">🌡️ BAB 2 • Pertemuan 11</span>
+    <h1>Penyebab Pemanasan Global (Bagian 2)</h1>
+    <p class="sub">Memahami deforestasi dan perubahan tata guna lahan, perubahan albedo (daya pantul bumi), umpan balik positif dalam sistem iklim, serta peran aerosol dan polutan atmosfer dalam mempercepat pemanasan global.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="10.html">← Pertemuan Sebelumnya</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="12.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<h2 id="sub1">Pendahuluan</h2>
+<p>Pada Pertemuan 10, Anda telah mempelajari mekanisme efek rumah kaca, gas-gas rumah kaca utama, dan sumber-sumber emisi GRK dari aktivitas manusia. Namun, penyebab pemanasan global tidak hanya terbatas pada emisi GRK saja. Ada faktor-faktor lain yang sama pentingnya dalam mempercepat perubahan iklim, yaitu: <strong>deforestasi</strong> (penggundulan hutan), <strong>perubahan albedo</strong> (daya pantul permukaan bumi), <strong>umpan balik positif</strong> (positive feedback loops) dalam sistem iklim, serta <strong>aerosol dan polutan atmosfer</strong>.</p>
+<p>Pada pertemuan kesebelas ini (bagian kedua dari dua bagian), Anda akan mempelajari:</p>
+<ol>
+  <li><strong>Deforestasi</strong> dan perubahan tata guna lahan: bagaimana penggundulan hutan melepaskan karbon dan mengurangi kemampuan bumi menyerap CO₂.</li>
+  <li><strong>Albedo</strong> dan perubahan albedo: bagaimana perubahan warna permukaan bumi (es mencair, hutan gundul) mempengaruhi jumlah panas yang diserap bumi.</li>
+  <li><strong>Umpan balik positif</strong> (positive feedback loops): mekanisme di mana pemanasan global menyebabkan efek yang justru mempercepat pemanasan lebih lanjut.</li>
+  <li><strong>Aerosol dan polutan atmosfer</strong>: partikel-partikel kecil di atmosfer yang dapat mendinginkan atau menghangatkan bumi.</li>
+  <li>Interaksi kompleks antara berbagai faktor penyebab pemanasan global.</li>
+</ol>
+<p>Pemahaman pada pertemuan ini akan melengkapi pemahaman Anda tentang penyebab pemanasan global dan menjadi fondasi untuk mempelajari dampaknya pada Pertemuan 12.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Deforestasi, Albedo, dan Umpan Balik Positif</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk memahami bagaimana deforestasi Amazon, pencairan es Arktik, dan kebakaran hutan menciptakan siklus yang mempercepat pemanasan global.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=deforestasi+albedo+umpan+balik+positif+pemanasan+global" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Deforestasi:</strong> penggundulan atau pengurangan luas hutan secara permanen, biasanya untuk pertanian, peternakan, atau pertambangan.</li>
+    <li><strong>Perubahan Tata Guna Lahan (Land Use Change):</strong> perubahan fungsi lahan dari satu用途 ke用途 lain (misal: hutan → sawit, rawa → pemukiman).</li>
+    <li><strong>Albedo:</strong> fraksi radiasi matahari yang dipantulkan kembali oleh permukaan bumi (0 = menyerap semua, 1 = memantulkan semua).</li>
+    <li><strong>Umpan Balik Positif (Positive Feedback):</strong> proses di mana hasil dari suatu perubahan memperkuat perubahan itu sendiri, menyebabkan efek yang semakin besar.</li>
+    <li><strong>Umpan Balik Negatif (Negative Feedback):</strong> proses di mana hasil dari suatu perubahan melemahkan perubahan itu sendiri, menstabilkan sistem.</li>
+    <li><strong>Aerosol:</strong> partikel-partikel kecil (padat atau cair) yang tersuspensi di atmosfer (debu, abu vulkanik, sulfat, karbon hitam).</li>
+    <li><strong>Carbon Sink:</strong> sistem alami yang menyerap dan menyimpan karbon dari atmosfer (hutan, laut, tanah).</li>
+    <li><strong>Carbon Source:</strong> sistem yang melepaskan karbon ke atmosfer (kebakaran hutan, pembakaran fosil).</li>
+  </ul>
+</div>
+
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: Deforestasi Amazon — Paru-Paru Dunia yang Terancam</h5>
+  <p><strong>Hutan Amazon</strong> di Amerika Selatan adalah hutan hujan tropis terbesar di dunia, mencakup ~5,5 juta km² (setara dengan 3× ukuran Indonesia). Amazon sering disebut "paru-paru dunia" karena menghasilkan ~20% oksigen global dan menyerap ~2 miliar ton CO₂ per tahun.</p>
+  <p><strong>Data deforestasi Amazon:</strong></p>
+  <ul>
+    <li>Tahun 1970: ~99% hutan masih utuh</li>
+    <li>Tahun 2004: puncak deforestasi (~27.000 km²/hari)</li>
+    <li>Tahun 2012: turun drastis berkat kebijakan pemerintah Brasil</li>
+    <li>Tahun 2019–2020: meningkat lagi (~11.000 km²/tahun)</li>
+    <li>Tahun 2023: ~9.000 km² (masih tinggi)</li>
+  </ul>
+  <p><strong>Penyebab utama:</strong> peternakan sapi (~80%), pertanian kedelai, pertambangan emas, dan pembalakan liar.</p>
+  <p><strong>Dampak iklim:</strong> selain melepaskan CO₂, deforestasi Amazon mengurangi curah hujan regional (hutan menghasilkan "sungai terbang" — uap air yang terbang ke daerah lain), mengancam keberlangsungan hutan itu sendiri, dan dapat mengubah Amazon dari <em>carbon sink</em> menjadi <em>carbon source</em>.</p>
+  <p><strong>Pelajaran:</strong> deforestasi bukan hanya masalah lokal — ia memiliki dampak global terhadap iklim. Melindungi hutan Amazon adalah tanggung jawab seluruh dunia.</p>
+</div>
+
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Larangan Merusak Hutan dan Alam</h5>
+  <p>Al-Qur'an dengan tegas melarang kerusakan di bumi, termasuk penggundulan hutan yang merusak keseimbangan ekosistem:</p>
+  <p class="dalil-ar">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</p>
+  <p class="dalil-id">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'rāf [7]: 56)</p>
+  <p class="dalil-ar">وَإِذَا تَوَلَّىٰ سَعَىٰ فِي الْأَرْضِ لِيُفْسِدَ فِيهَا وَيُهْلِكَ الْحَرْثَ وَالنَّسْلَ ۗ وَاللَّهُ لَا يُحِبُّ الْفَسَادَ</p>
+  <p class="dalil-id">"Dan apabila ia berpaling (dari kamu), ia berjalan di bumi untuk mengadakan kerusakan padanya, dan merusak tanam-tanaman dan binatang ternak, dan Allah tidak menyukai kebinasaan." (QS. Al-Baqarah [2]: 205)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Jika hari kiamat tiba dan di tangan salah seorang dari kalian ada bibit kurma, maka jika ia mampu menanamnya sebelum kiamat terjadi, hendaklah ia menanamnya."</em> (HR. Ahmad no. 12981). Hadits ini mengajarkan bahwa <strong>menanam pohon</strong> adalah amal jariyah yang pahalanya terus mengalir, bahkan di saat-saat terakhir sekalipun.</p>
+  <p>📜 Rasulullah ﷺ juga bersabda: <em>"Tidaklah seorang muslim menanam suatu tanaman, lalu burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320). Hadits ini menunjukkan bahwa <strong>menjaga dan menanam pohon</strong> adalah bentuk ibadah dan sedekah yang mulia.</p>
+  <p><strong>Refleksi:</strong> deforestasi adalah bentuk <em>fasād fil ardh</em> (kerusakan di bumi) yang merusak keseimbangan (<em>mīzān</em>) ekosistem. Menanam pohon dan menjaga hutan adalah wujud tanggung jawab kekhalifahan dan amal jariyah yang pahalanya terus mengalir.</p>
+</div>
+
+<h2>11.1 Deforestasi dan Perubahan Tata Guna Lahan</h2>
+<p><strong>Deforestasi</strong> adalah penggundulan atau pengurangan luas hutan secara permanen, biasanya untuk mengubah fungsi lahan menjadi pertanian, peternakan, pertambangan, atau pemukiman. Deforestasi adalah penyebab pemanasan global terbesar kedua setelah pembakaran bahan bakar fosil, menyumbang ~10% emisi GRK global.</p>
+
+<h3>11.1.1 Bagaimana Deforestasi Menyebabkan Pemanasan Global?</h3>
+<p>Deforestasi menyebabkan pemanasan global melalui dua mekanisme utama:</p>
+<ol>
+  <li><strong>Melepaskan karbon yang tersimpan:</strong> pohon menyimpan karbon dalam biomassa (batang, cabang, akar, daun). Ketika pohon ditebang atau dibakar, karbon ini dilepaskan ke atmosfer sebagai CO₂. Satu hektar hutan tropis menyimpan ~150–200 ton karbon.</li>
+  <li><strong>Mengurangi kemampuan bumi menyerap CO₂:</strong> hutan adalah <em>carbon sink</em> (penyerap karbon) alami. Ketika hutan berkurang, kemampuan bumi menyerap CO₂ dari atmosfer juga berkurang, sehingga lebih banyak CO₂ yang tertinggal di atmosfer.</li>
+</ol>
+
+<div class="rumus">Emisi CO₂ dari deforestasi = Biomassa yang hilang × Faktor konversi karbon<small>Contoh: 1 hektar hutan tropis → ~150 ton karbon → ~550 ton CO₂ (karena CO₂ = C × 44/12)</small></div>
+
+<h3>11.1.2 Laju Deforestasi Global</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Wilayah</th><th>Laju Deforestasi (km²/tahun)</th><th>Penyebab Utama</th></tr>
+  <tr><td>Amazon (Brasil)</td><td>~9.000</td><td>Peternakan sapi, kedelai, pertambangan</td></tr>
+  <tr><td>Asia Tenggara (Indonesia, Malaysia)</td><td>~5.000</td><td>Perkebunan kelapa sawit, pulp & kertas</td></tr>
+  <tr><td>Afrika Tengah (Kongo)</td><td>~2.000</td><td>Pertanian subsisten, kayu bakar</td></tr>
+  <tr><td>Global (total)</td><td>~47.000</td><td>Berbagai penyebab</td></tr>
+</table></div>
+
+<h3>11.1.3 Deforestasi di Indonesia</h3>
+<p>Indonesia pernah menjadi negara dengan laju deforestasi tertinggi di dunia (2000–2012), terutama untuk perkebunan kelapa sawit dan pertambangan. Namun, berkat kebijakan <strong>moratorium hutan</strong> (2011) dan <strong>restorasi gambut</strong> (2016), laju deforestasi Indonesia <strong>menurun signifikan</strong>:</p>
+<ul>
+  <li>Tahun 2016: deforestasi ~1,17 juta hektar</li>
+  <li>Tahun 2020: deforestasi ~115.000 hektar (turun ~90%!)</li>
+  <li>Tahun 2023: deforestasi ~62.000 hektar (terendah dalam 23 tahun)</li>
+</ul>
+<p><strong>Tantangan:</strong> meskipun laju deforestasi menurun, Indonesia masih kehilangan hutan primer (hutan yang belum pernah ditebang) yang sangat berharga untuk keanekaragaman hayati dan penyimpanan karbon.</p>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — Emisi CO₂ dari Deforestasi</div>
+  <p>Sebuah perusahaan membuka 500 hektar hutan tropis untuk perkebunan kelapa sawit. Jika setiap hektar hutan menyimpan 150 ton karbon, berapa ton CO₂ yang dilepaskan ke atmosfer? (Konversi: C → CO₂ = × 44/12)</p>
+  <div class="penyelesaian">
+    Total karbon = 500 hektar × 150 ton/hektar = 75.000 ton karbon<br>
+    CO₂ = 75.000 × (44/12) = 75.000 × 3,67 = <strong>275.000 ton CO₂</strong><br>
+    <em>Ini setara dengan emisi dari ~60.000 mobil yang masing-masing menghasilkan 4,6 ton CO₂/tahun!</em>
+  </div>
+</div>
+
+<h2>11.2 Albedo dan Perubahan Albedo</h2>
+<p><strong>Albedo</strong> adalah fraksi radiasi matahari yang dipantulkan kembali oleh permukaan bumi. Albedo diukur dalam skala 0 hingga 1 (atau 0% hingga 100%):</p>
+<ul>
+  <li><strong>Albedo = 0:</strong> permukaan menyerap semua radiasi (hitam sempurna)</li>
+  <li><strong>Albedo = 1:</strong> permukaan memantulkan semua radiasi (putih sempurna)</li>
+</ul>
+
+<h3>11.2.1 Albedo Berbagai Permukaan</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Permukaan</th><th>Albedo</th><th>% Radiasi Dipantulkan</th></tr>
+  <tr><td>Salju segar</td><td>0,80–0,90</td><td>80–90%</td></tr>
+  <tr><td>Es laut</td><td>0,50–0,70</td><td>50–70%</td></tr>
+  <tr><td>Awan tebal</td><td>0,60–0,90</td><td>60–90%</td></tr>
+  <tr><td>Pasir gurun</td><td>0,35–0,45</td><td>35–45%</td></tr>
+  <tr><td>Rumput/hutan</td><td>0,15–0,25</td><td>15–25%</td></tr>
+  <tr><td>Lautan (tegak lurus)</td><td>0,05–0,10</td><td>5–10%</td></tr>
+  <tr><td>Aspal jalan</td><td>0,05–0,10</td><td>5–10%</td></tr>
+  <tr><td>Rata-rata bumi</td><td>~0,30</td><td>30%</td></tr>
+</table></div>
+
+<h3>11.2.2 Perubahan Albedo Akibat Pemanasan Global</h3>
+<p>Pemanasan global menyebabkan perubahan albedo yang justru <strong>mempercepat</strong> pemanasan lebih lanjut. Ini adalah contoh <strong>umpan balik positif</strong>:</p>
+<ol>
+  <li><strong>Es mencair → albedo turun → lebih banyak panas diserap → lebih banyak es mencair:</strong> es dan salju memiliki albedo tinggi (0,5–0,9). Ketika es mencair karena pemanasan, permukaan yang terbuka (lautan atau tanah) memiliki albedo rendah (0,05–0,25), sehingga menyerap lebih banyak panas, yang menyebabkan lebih banyak es mencair, dan seterusnya.</li>
+  <li><strong>Hutan gundul → albedo berubah → iklim regional berubah:</strong> hutan tropis memiliki albedo rendah (~0,15) tetapi mendinginkan lingkungan melalui evapotranspirasi. Ketika hutan diganti dengan padang rumput atau lahan pertanian (albedo ~0,20–0,25), permukaan memantulkan lebih banyak cahaya tetapi kehilangan efek pendinginan dari evapotranspirasi, sehingga suhu regional naik.</li>
+  <li><strong>Kebakaran hutan → abu hitam → albedo turun:</strong> abu dari kebakaran hutan yang jatuh di es/salju mengurangi albedo, mempercepat pencairan.</li>
+</ol>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Perubahan Albedo Es Laut</div>
+  <p>Es laut Arktik memiliki albedo 0,60. Ketika es mencair, laut yang terbuka memiliki albedo 0,10. Jika radiasi matahari yang masuk adalah 1.000 W/m², berapa perbedaan energi yang diserap antara permukaan es dan laut terbuka?</p>
+  <div class="penyelesaian">
+    <strong>Es laut (albedo 0,60):</strong><br>
+    Energi dipantulkan = 1.000 × 0,60 = 600 W/m²<br>
+    Energi diserap = 1.000 − 600 = 400 W/m²<br><br>
+    <strong>Laut terbuka (albedo 0,10):</strong><br>
+    Energi dipantulkan = 1.000 × 0,10 = 100 W/m²<br>
+    Energi diserap = 1.000 − 100 = 900 W/m²<br><br>
+    <strong>Perbedaan:</strong> 900 − 400 = <strong>500 W/m² lebih banyak diserap</strong><br>
+    <em>Artinya, laut terbuka menyerap 2,25× lebih banyak energi daripada es laut! Inilah mengapa pencairan es Arktik sangat mempercepat pemanasan global.</em>
+  </div>
+</div>
+
+<h2>11.3 Umpan Balik Positif dalam Sistem Iklim</h2>
+<p><strong>Umpan balik positif</strong> (positive feedback) adalah proses di mana hasil dari suatu perubahan memperkuat perubahan itu sendiri, menyebabkan efek yang semakin besar. Dalam konteks pemanasan global, umpan balik positif adalah mekanisme yang <strong>mempercepat</strong> pemanasan, membuat perubahan iklim semakin sulit dikendalikan.</p>
+
+<h3>11.3.1 Contoh Umpan Balik Positif</h3>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Umpan Balik</th><th>Mekanisme</th><th>Dampak</th></tr>
+  <tr><td><strong>Es-Albedo</strong></td><td>Pemanasan → es mencair → albedo turun → lebih banyak panas diserap → lebih banyak es mencair</td><td>Mempercepat pencairan es kutub dan gletser</td></tr>
+  <tr><td><strong>Uap Air</strong></td><td>Pemanasan → lebih banyak penguapan → lebih banyak uap air (GRK kuat) → lebih banyak pemanasan</td><td>Memperkuat efek rumah kaca (uap air adalah GRK paling kuat)</td></tr>
+  <tr><td><strong>Permafrost</strong></td><td>Pemanasan → permafrost (tanah beku) mencair → metana & CO₂ terlepas → lebih banyak pemanasan</td><td>Melepaskan ~1.500 miliar ton karbon yang tersimpan di permafrost</td></tr>
+  <tr><td><strong>Kebakaran Hutan</strong></td><td>Pemanasan → kekeringan → kebakaran hutan → CO₂ terlepas → lebih banyak pemanasan</td><td>Mengubah hutan dari carbon sink menjadi carbon source</td></tr>
+  <tr><td><strong>Amazon</strong></td><td>Deforestasi + kekeringan → hutan mati → kurang evapotranspirasi → kurang hujan → lebih banyak hutan mati</td><td>Dapat mengubah Amazon dari hutan menjadi sabana</td></tr>
+  <tr><td><strong>Lautan</strong></td><td>Pemanasan → laut menyerap kurang CO₂ → lebih banyak CO₂ di atmosfer → lebih banyak pemanasan</td><td>Mengurangi kemampuan laut sebagai carbon sink</td></tr>
+</table></div>
+
+<h3>11.3.2 Umpan Balik Negatif (Penstabil)</h3>
+<p>Tidak semua umpan balik bersifat positif. <strong>Umpan balik negatif</strong> (negative feedback) adalah proses di mana hasil dari suatu perubahan melemahkan perubahan itu sendiri, menstabilkan sistem. Contoh:</p>
+<ul>
+  <li><strong>Peningkatan awan:</strong> pemanasan → lebih banyak penguapan → lebih banyak awan → awan memantulkan lebih banyak cahaya matahari → pendinginan (tetapi awan juga memerangkap panas, sehingga efeknya kompleks).</li>
+  <li><strong>Peningkatan fotosintesis:</strong> lebih banyak CO₂ → tumbuhan tumbuh lebih cepat → lebih banyak CO₂ diserap (tetapi efek ini terbatas oleh nutrisi dan air).</li>
+</ul>
+
+<div class="rumus">Umpan Balik Positif: Perubahan A → Memperkuat A → Perubahan A lebih besar
+Umpan Balik Negatif: Perubahan A → Melemahkan A → Perubahan A lebih kecil<small>Umpan balik positif mempercepat perubahan; umpan balik negatif menstabilkan sistem</small></div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 3 — Umpan Balik Es-Albedo</div>
+  <p>Jika pencairan es Arktik mengurangi albedo regional dari 0,60 menjadi 0,30, dan radiasi matahari rata-rata adalah 200 W/m², berapa tambahan energi yang diserap per m² per tahun? (1 tahun = 31,5 juta detik)</p>
+  <div class="penyelesaian">
+    <strong>Sebelum (albedo 0,60):</strong><br>
+    Energi diserap = 200 × (1 − 0,60) = 200 × 0,40 = 80 W/m²<br><br>
+    <strong>Sesudah (albedo 0,30):</strong><br>
+    Energi diserap = 200 × (1 − 0,30) = 200 × 0,70 = 140 W/m²<br><br>
+    <strong>Tambahan:</strong> 140 − 80 = 60 W/m²<br>
+    Per tahun: 60 W/m² × 31,5 × 10⁶ detik = <strong>1,89 × 10⁹ J/m² = 1.890 MJ/m² per tahun</strong><br>
+    <em>Ini adalah energi tambahan yang sangat besar — setara dengan membakar ~63 liter bensin per m² per tahun!</em>
+  </div>
+</div>
+
+<h2>11.4 Aerosol dan Polutan Atmosfer</h2>
+<p><strong>Aerosol</strong> adalah partikel-partikel kecil (padat atau cair) yang tersuspensi di atmosfer. Aerosol dapat berasal dari sumber alami (debu gurun, abu vulkanik, garam laut) atau aktivitas manusia (asap kendaraan, emisi industri, kebakaran hutan).</p>
+
+<h3>11.4.1 Efek Aerosol terhadap Iklim</h3>
+<p>Aerosol memiliki efek yang <strong>kompleks</strong> terhadap iklim — beberapa mendinginkan bumi, beberapa menghangatkan:</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Aerosol</th><th>Sumber</th><th>Efek terhadap Iklim</th><th>Mekanisme</th></tr>
+  <tr><td>Sulfat (SO₄²⁻)</td><td>Emisi industri, gunung berapi</td><td><strong>Mendinginkan</strong></td><td>Memantulkan cahaya matahari kembali ke luar angkasa</td></tr>
+  <tr><td>Karbon hitam (Black Carbon)</td><td>Pembakaran diesel, kebakaran hutan</td><td><strong>Menghangatkan</strong></td><td>Menyerap radiasi matahari, menghangatkan atmosfer</td></tr>
+  <tr><td>Debu mineral</td><td>Gurun, erosi tanah</td><td>Bervariasi</td><td>Bergantung ukuran dan komposisi</td></tr>
+  <tr><td>Garam laut</td><td>Ombak laut</td><td><strong>Mendinginkan</strong></td><td>Membentuk inti kondensasi awan, meningkatkan albedo awan</td></tr>
+  <tr><td>Abu vulkanik</td><td>Letusan gunung berapi</td><td><strong>Mendinginkan (sementara)</strong></td><td>Menyuntikkan sulfat ke stratosfer, memantulkan cahaya matahari</td></tr>
+</table></div>
+
+<h3>11.4.2 Efek Pendinginan Aerosol</h3>
+<p>Secara keseluruhan, aerosol antropogenik (buatan manusia) memiliki <strong>efek pendinginan</strong> yang menutupi sebagian pemanasan dari GRK. Diperkirakan aerosol telah "menutupi" ~0,5°C pemanasan yang seharusnya terjadi. Ini berarti jika kita tiba-tiba menghentikan semua emisi aerosol (misalnya dengan membersihkan polusi udara), suhu global akan <strong>naik tajam</strong> dalam waktu singkat.</p>
+
+<h3>11.4.3 Dampak Negatif Aerosol</h3>
+<p>Meskipun aerosol memiliki efek pendinginan, mereka juga memiliki dampak negatif yang besar:</p>
+<ul>
+  <li><strong>Polusi udara:</strong> aerosol halus (PM2.5) menyebabkan ~7 juta kematian dini per tahun secara global (WHO, 2022).</li>
+  <li><strong>Hujan asam:</strong> aerosol sulfat dan nitrat bereaksi dengan uap air membentuk asam sulfat dan asam nitrat.</li>
+  <li><strong>Mengganggu siklus air:</strong> aerosol dapat mengubah pola curah hujan dengan mempengaruhi pembentukan awan.</li>
+  <li><strong>Menutupi es/salju:</strong> karbon hitam yang jatuh di es/salju mengurangi albedo, mempercepat pencairan.</li>
+</ul>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"Aerosol mendinginkan bumi, jadi kita harus menambah polusi."</strong> Sangat salah! Aerosol memang mendinginkan, tetapi mereka juga membunuh jutaan orang melalui polusi udara. Solusinya adalah mengurangi GRK, bukan menambah polusi.</li>
+    <li><strong>"Deforestasi hanya masalah lokal."</strong> Salah — deforestasi Amazon dan Indonesia mempengaruhi iklim global melalui pelepasan CO₂ dan perubahan pola curah hujan.</li>
+    <li><strong>"Umpan balik positif berarti baik."</strong> Salah — dalam konteks iklim, "positif" berarti memperkuat perubahan (bukan baik/buruk). Umpan balik positif dalam sistem iklim justru berbahaya karena mempercepat pemanasan.</li>
+    <li><strong>"Albedo hanya penting di kutub."</strong> Salah — perubahan albedo terjadi di mana-mana: perkotaan (aspal vs taman), pertanian (hutan vs sawah), dan lautan (es vs air terbuka).</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Peran Pelajar dalam Mengatasi Deforestasi dan Perubahan Iklim</h5>
+  <ul>
+    <li><strong>Kurangi konsumsi kertas:</strong> gunakan kertas bolak-balik, digitalisasi tugas, daur ulang kertas.</li>
+    <li><strong>Pilih produk bersertifikat:</strong> beli produk kayu/kertas dengan label FSC (Forest Stewardship Council) atau produk sawit berkelanjutan (RSPO).</li>
+    <li><strong>Tanam pohon:</strong> ikuti program penanaman pohon di sekolah/komunitas.</li>
+    <li><strong>Edukasi:</strong> sebarkan kesadaran tentang pentingnya hutan dan dampak deforestasi.</li>
+    <li><strong>Kurangi konsumsi daging sapi:</strong> peternakan sapi adalah penyebab utama deforestasi Amazon.</li>
+    <li><strong>Dukung kebijakan:</strong> dukung kebijakan pemerintah yang melindungi hutan dan restorasi gambut.</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Mengukur Albedo Permukaan Berbeda</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Kelompok</h5>
+  <p><strong>Alat:</strong> lux meter (atau aplikasi lux meter di HP), berbagai sampel permukaan (kertas putih, kertas hitam, aspal, rumput, air, es batu), sumber cahaya (lampu atau matahari).</p>
+  <p><strong>Langkah:</strong> (1) Ukur intensitas cahaya yang dipantulkan dari setiap permukaan dengan lux meter; (2) ukur intensitas cahaya sumber; (3) hitung albedo = (cahaya dipantulkan / cahaya sumber); (4) bandingkan albedo berbagai permukaan; (5) diskusikan implikasi terhadap pemanasan global.</p>
+  <p><strong>Tabel data:</strong> isilah — Permukaan | Warna | Cahaya Dipantulkan (lux) | Albedo (estimasi) | Implikasi terhadap iklim.</p>
+  <p><strong>Analisis:</strong> Permukaan mana yang memiliki albedo tertinggi? Terendah? Bagaimana ini terkait dengan pemanasan global? Apa yang terjadi jika es Arktik mencair dan digantikan oleh laut terbuka?</p>
+</div>
+
+<h2>Kesimpulan</h2>
+<ol>
+  <li><strong>Deforestasi</strong> adalah penyebab pemanasan global terbesar kedua setelah pembakaran fosil, menyumbang ~10% emisi GRK global melalui pelepasan karbon dan pengurangan carbon sink.</li>
+  <li>Indonesia pernah menjadi negara dengan laju deforestasi tertinggi, tetapi berkat kebijakan moratorium dan restorasi gambut, laju deforestasi <strong>menurun drastis</strong> (dari 1,17 juta hektar/tahun di 2016 menjadi 62.000 hektar/tahun di 2023).</li>
+  <li><strong>Albedo</strong> adalah fraksi radiasi matahari yang dipantulkan oleh permukaan bumi. Es dan salju memiliki albedo tinggi (0,5–0,9), sementara laut dan aspal memiliki albedo rendah (0,05–0,10).</li>
+  <li><strong>Perubahan albedo</strong> akibat pencairan es dan deforestasi menciptakan umpan balik positif yang mempercepat pemanasan global.</li>
+  <li><strong>Umpan balik positif</strong> (positive feedback) adalah mekanisme di mana hasil dari suatu perubahan memperkuat perubahan itu sendiri. Contoh: es-albedo, uap air, permafrost, kebakaran hutan.</li>
+  <li><strong>Aerosol</strong> memiliki efek kompleks: sulfat mendinginkan bumi, karbon hitam menghangatkan. Secara keseluruhan, aerosol antropogenik menutupi ~0,5°C pemanasan dari GRK.</li>
+  <li>Meskipun aerosol mendinginkan, mereka juga menyebabkan polusi udara yang membunuh ~7 juta orang per tahun — solusinya adalah mengurangi GRK, bukan menambah polusi.</li>
+  <li>Secara spiritual, deforestasi adalah bentuk <em>fasād fil ardh</em> (QS. Al-A'rāf: 56, QS. Al-Baqarah: 205) — menanam pohon dan menjaga hutan adalah amal jariyah (HR. Bukhari 2320, HR. Ahmad 12981).</li>
+</ol>
+
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Intergovernmental Panel on Climate Change (IPCC). (2023). <em>Climate Change 2023: Synthesis Report</em>. Geneva: IPCC.</li>
+  <li>NASA Goddard Institute for Space Studies (GISS). (2024). <em>Global Temperature Anomalies &amp; Albedo Data</em>. New York: NASA.</li>
+  <li>National Oceanic and Atmospheric Administration (NOAA). (2024). <em>Annual Climate Report</em>. Washington DC: NOAA.</li>
+  <li>World Meteorological Organization (WMO). (2023). <em>State of the Global Climate 2023</em>. Geneva: WMO.</li>
+  <li>Badan Pusat Statistik &amp; Kementerian LHK. (2024). <em>Statistik Lingkungan Hidup Indonesia 2024</em>. Jakarta: BPS.</li>
+  <li>Global Forest Watch. (2024). <em>Deforestation Rates and Trends</em>. Washington DC: World Resources Institute.</li>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: IPA (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Cengage Learning.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="10.html">← Pertemuan 10: Penyebab Pemanasan Global (Bagian 1)</a> | <a href="#top">↑ Ke Atas</a> | <a href="12.html">Pertemuan 12: Dampak Pemanasan Global →</a>
+</div>
+
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 11</h2>
+  <p class="info">
+    🌡️ Penyebab Pemanasan Global (Bagian 2)<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. Deforestasi menyebabkan pemanasan global melalui dua mekanisme utama, yaitu…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Melepaskan oksigen dan meningkatkan curah hujan</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Melepaskan karbon yang tersimpan dan mengurangi kemampuan bumi menyerap CO₂</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Meningkatkan albedo dan mendinginkan bumi</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Menghasilkan uap air dan awan</span></label></div>
+    <div class="soal"><div class="q">2. Albedo didefinisikan sebagai…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. Jumlah radiasi matahari yang diserap bumi</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. Fraksi radiasi matahari yang dipantulkan kembali oleh permukaan bumi</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. Suhu rata-rata permukaan bumi</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. Kecepatan angin di atmosfer</span></label></div>
+    <div class="soal"><div class="q">3. Permukaan dengan albedo tertinggi adalah…</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. Aspal jalan</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. Lautan</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. Salju segar</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. Hutan tropis</span></label></div>
+    <div class="soal"><div class="q">4. Umpan balik positif (positive feedback) dalam sistem iklim adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. Proses yang menstabilkan sistem iklim</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>b. Proses di mana hasil dari suatu perubahan memperkuat perubahan itu sendiri</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. Proses yang mendinginkan bumi</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. Proses yang mengurangi emisi GRK</span></label></div>
+    <div class="soal"><div class="q">5. Contoh umpan balik positif es-albedo adalah…</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. Es mencair → albedo naik → lebih banyak panas dipantulkan</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. Es mencair → albedo turun → lebih banyak panas diserap → lebih banyak es mencair</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. Es bertambah → albedo turun → bumi mendingin</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. Es mencair → laut naik → curah hujan meningkat</span></label></div>
+    <div class="soal"><div class="q">6. Aerosol sulfat (SO₄²⁻) dari emisi industri memiliki efek… terhadap iklim.</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. Menghangatkan bumi</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. Mendinginkan bumi</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. Tidak ada efek</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. Meningkatkan curah hujan</span></label></div>
+    <div class="soal"><div class="q">7. Karbon hitam (black carbon) dari pembakaran diesel memiliki efek… terhadap iklim.</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. Mendinginkan bumi</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. Menghangatkan bumi</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. Tidak ada efek</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. Meningkatkan albedo</span></label></div>
+    <div class="soal"><div class="q">8. Laju deforestasi Indonesia pada tahun 2023 adalah… (terendah dalam 23 tahun)</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. 1,17 juta hektar</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. 500.000 hektar</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. 115.000 hektar</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. 62.000 hektar</span></label></div>
+    <div class="soal"><div class="q">9. Hutan Amazon sering disebut "paru-paru dunia" karena…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Menghasilkan 50% oksigen global</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Menghasilkan ~20% oksigen global dan menyerap ~2 miliar ton CO₂ per tahun</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Terletak di tengah benua Amerika</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Memiliki pohon tertinggi di dunia</span></label></div>
+    <div class="soal"><div class="q">10. Hadits Nabi Muhammad ﷺ tentang menanam pohon meskipun kiamat akan tiba terdapat dalam…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. HR. Bukhari no. 2320</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. HR. Muslim no. 1829</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. HR. Ahmad no. 12981</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. HR. Abu Dawud no. 1683</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan dua mekanisme utama bagaimana deforestasi menyebabkan pemanasan global! Berikan contoh konkret dari Amazon atau Indonesia, dan jelaskan mengapa deforestasi bukan hanya masalah lokal tetapi masalah global!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Apa yang dimaksud dengan albedo? Bandingkan albedo berbagai permukaan (es, laut, hutan, aspal)! Jelaskan bagaimana perubahan albedo akibat pencairan es Arktik menciptakan umpan balik positif yang mempercepat pemanasan global!</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Jelaskan perbedaan antara umpan balik positif dan umpan balik negatif dalam sistem iklim! Berikan minimal 3 contoh umpan balik positif dan jelaskan mengapa umpan balik positif berbahaya bagi stabilitas iklim bumi!</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Apa itu aerosol? Bandingkan efek aerosol sulfat dan karbon hitam terhadap iklim! Mengapa meskipun aerosol memiliki efek pendinginan, kita tidak boleh menambah polusi aerosol untuk melawan pemanasan global?</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan deforestasi dengan QS. Al-A'rāf: 56 ("Dan janganlah kamu membuat kerusakan di muka bumi") dan HR. Bukhari no. 2320 (menanam pohon sebagai sedekah)! Jelaskan, sebagai pelajar Muslim, 5 tindakan nyata yang dapat Anda lakukan untuk mengurangi deforestasi dan menjaga keseimbangan (<em>mīzān</em>) alam!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 11">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+const KUNCI = [2,2,3,2,2,2,2,4,2,3];
+const TEKS_PG = [
+  "Melepaskan karbon yang tersimpan dan mengurangi kemampuan bumi menyerap CO₂",
+  "Fraksi radiasi matahari yang dipantulkan kembali oleh permukaan bumi",
+  "Salju segar",
+  "Proses di mana hasil dari suatu perubahan memperkuat perubahan itu sendiri",
+  "Es mencair → albedo turun → lebih banyak panas diserap → lebih banyak es mencair",
+  "Mendinginkan bumi",
+  "Menghangatkan bumi",
+  "62.000 hektar",
+  "Menghasilkan ~20% oksigen global dan menyerap ~2 miliar ton CO₂ per tahun",
+  "HR. Ahmad no. 12981"
+];
+const TEKS_OPS = {
+  q1:["Melepaskan oksigen dan meningkatkan curah hujan","Melepaskan karbon yang tersimpan dan mengurangi kemampuan bumi menyerap CO₂","Meningkatkan albedo dan mendinginkan bumi","Menghasilkan uap air dan awan"],
+  q2:["Jumlah radiasi matahari yang diserap bumi","Fraksi radiasi matahari yang dipantulkan kembali oleh permukaan bumi","Suhu rata-rata permukaan bumi","Kecepatan angin di atmosfer"],
+  q3:["Aspal jalan","Lautan","Salju segar","Hutan tropis"],
+  q4:["Proses yang menstabilkan sistem iklim","Proses di mana hasil dari suatu perubahan memperkuat perubahan itu sendiri","Proses yang mendinginkan bumi","Proses yang mengurangi emisi GRK"],
+  q5:["Es mencair → albedo naik → lebih banyak panas dipantulkan","Es mencair → albedo turun → lebih banyak panas diserap → lebih banyak es mencair","Es bertambah → albedo turun → bumi mendingin","Es mencair → laut naik → curah hujan meningkat"],
+  q6:["Menghangatkan bumi","Mendinginkan bumi","Tidak ada efek","Meningkatkan curah hujan"],
+  q7:["Mendinginkan bumi","Menghangatkan bumi","Tidak ada efek","Meningkatkan albedo"],
+  q8:["1,17 juta hektar","500.000 hektar","115.000 hektar","62.000 hektar"],
+  q9:["Menghasilkan 50% oksigen global","Menghasilkan ~20% oksigen global dan menyerap ~2 miliar ton CO₂ per tahun","Terletak di tengah benua Amerika","Memiliki pohon tertinggi di dunia"],
+  q10:["HR. Bukhari no. 2320","HR. Muslim no. 1829","HR. Ahmad no. 12981","HR. Abu Dawud no. 1683"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 11 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P11 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 11<br><small style='font-size:.9rem'>Penyebab Pemanasan Global (Bagian 2)</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 11\nPenyebab Pemanasan Global (Bagian 2)\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P11_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

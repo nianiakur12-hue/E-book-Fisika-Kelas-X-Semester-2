@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 6 — Sumber Energi Tidak Terbarukan: Minyak Bumi, Gas Bumi, Batubara, Nuklir | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 6: Sumber Energi Tidak Terbarukan (Minyak Bumi, Gas Bumi, Batubara, Nuklir): Keterbatasan dan Dampaknya — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* BOXES */
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  /* VIDEO */
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  /* TABLES */
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  /* RUMUS */
+  .rumus{background:#0f2447;color:#eaf6ff;border-radius:10px;padding:16px 22px;margin:14px 0;font-size:1.15rem;text-align:center;font-family:'Cambria Math','Times New Roman',serif}
+  .rumus small{display:block;color:#9fb3d1;font-family:'Segoe UI',sans-serif;font-size:.8rem;margin-top:6px}
+
+  /* CONTOH SOAL */
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  /* FOOTER NAV */
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">📘 BAB 1 • Pertemuan 6</span>
+    <h1>Sumber Energi Tidak Terbarukan: Minyak Bumi, Gas Bumi, Batubara, Nuklir — Keterbatasan dan Dampaknya</h1>
+    <p class="sub">Memahami proses pembentukan, ekstraksi, pemanfaatan, keterbatasan cadangan, serta dampak lingkungan dan sosial dari sumber energi fosil dan nuklir — fondasi untuk memahami urgensi transisi energi.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="5.html">← Pertemuan Sebelumnya</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="7.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ PENDAHULUAN ============ -->
+<h2 id="sub1">Pendahuluan</h2>
+<p>Pada Pertemuan 3–5, Anda telah mempelajari berbagai sumber energi terbarukan: surya, angin, air, dan panas bumi. Namun, fakta pahitnya adalah <strong>lebih dari 80% energi dunia saat ini masih berasal dari sumber energi tidak terbarukan</strong> — terutama minyak bumi, gas alam, dan batubara (ketiganya disebut <strong>energi fosil</strong>), ditambah energi nuklir dari uranium.</p>
+<p><strong>Sumber energi tidak terbarukan</strong> adalah sumber energi yang terbentuk selama jutaan hingga ratusan juta tahun dari proses alam yang sangat lambat. Begitu cadangannya habis, ia tidak dapat diganti dalam waktu manusia. Inilah mengapa sumber-sumber ini disebut "tidak terbarukan" — mereka seperti tabungan yang hanya bisa ditarik, tidak bisa diisi ulang.</p>
+<p>Selain keterbatasan cadangan, penggunaan energi fosil dan nuklir juga meninggalkan <strong>dampak lingkungan dan sosial yang sangat besar</strong>: emisi gas rumah kaca yang memicu pemanasan global, polusi udara yang menyebabkan penyakit pernapasan, tumpahan minyak yang merusak ekosistem laut, hujan asam yang merusak hutan, hingga limbah radioaktif yang berbahaya selama ribuan tahun.</p>
+<p>Pada pertemuan keenam ini, Anda akan mempelajari:</p>
+<ol>
+  <li>Proses pembentukan minyak bumi, gas alam, dan batubara dari sisa-sisa organisme purba.</li>
+  <li>Cara ekstraksi, pengolahan, dan pemanfaatan masing-masing sumber energi fosil.</li>
+  <li>Energi nuklir: prinsip fisi nuklir, PLTN, keunggulan, dan risikonya.</li>
+  <li>Keterbatasan cadangan: konsep <em>peak oil</em>, rasio cadangan-terhadap-produksi (R/P ratio).</li>
+  <li>Dampak lingkungan: pemanasan global, hujan asam, polusi udara, tumpahan minyak, limbah radioaktif.</li>
+  <li>Dampak sosial-ekonomi: ketergantungan impor, konflik geopolitik, ketimpangan energi.</li>
+</ol>
+<p>Pemahaman pada pertemuan ini akan membantu Anda menjawab pertanyaan besar: <em>"Mengapa dunia harus segera beralih dari energi fosil ke energi terbarukan?"</em> — jawabannya terletak pada kombinasi keterbatasan cadangan dan kerusakan lingkungan yang semakin mengancam kehidupan di bumi.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Dampak Energi Fosil terhadap Lingkungan</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk memahami bagaimana pembakaran batubara, minyak, dan gas alam berkontribusi terhadap pemanasan global, polusi udara, dan kerusakan ekosistem.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=dampak+energi+fosil+lingkungan+pemanasan+global" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<!-- ============ KONSEP KUNCI ============ -->
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Energi Fosil:</strong> energi yang berasal dari sisa-sisa organisme purba (tumbuhan & hewan) yang tertimbun dan mengalami tekanan serta panas selama jutaan tahun.</li>
+    <li><strong>Minyak Bumi (Petroleum):</strong> cairan kental berwarna hitam-coklat yang terbentuk dari plankton dan alga purba; diolah menjadi bensin, solar, avtur, plastik, dan produk petrokimia lainnya.</li>
+    <li><strong>Gas Alam (Natural Gas):</strong> campuran gas hidrokarbon (terutama metana, CH₄) yang terbentuk bersama minyak bumi atau secara terpisah; digunakan sebagai bahan bakar dan bahan baku industri.</li>
+    <li><strong>Batubara (Coal):</strong> batuan sedimen berwarna hitam yang terbentuk dari tumbuhan purba di rawa-rawa; digunakan terutama untuk pembangkit listrik (PLTU) dan industri baja.</li>
+    <li><strong>Energi Nuklir:</strong> energi yang dilepaskan dari reaksi inti atom, terutama melalui <em>fisi nuklir</em> (pembelahan inti uranium-235).</li>
+    <li><strong>Peak Oil:</strong> titik di mana produksi minyak bumi dunia mencapai puncak dan kemudian menurun secara permanen.</li>
+    <li><strong>R/P Ratio (Reserve-to-Production):</strong> rasio cadangan terbukti terhadap laju produksi tahunan; menunjukkan berapa tahun cadangan akan habis jika produksi tetap.</li>
+    <li><strong>Efek Rumah Kaca (Greenhouse Effect):</strong> proses di mana gas-gas seperti CO₂, CH₄, dan N₂O memerangkap panas di atmosfer, menyebabkan pemanasan global.</li>
+    <li><strong>Hujan Asam:</strong> hujan yang mengandung asam sulfat (H₂SO₄) dan asam nitrat (HNO₃) akibat emisi SO₂ dan NOₓ dari pembakaran fosil.</li>
+  </ul>
+</div>
+
+<!-- ============ STUDI KASUS ============ -->
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: Tumpahan Minyak Deepwater Horizon (2010) — Bencana Lingkungan Terburuk di AS</h5>
+  <p>Pada tanggal 20 April 2010, anjungan pengeboran <strong>Deepwater Horizon</strong> milik BP di Teluk Meledak dan tenggelam, menyebabkan tumpahan minyak terbesar dalam sejarah Amerika Serikat. Selama 87 hari, sekitar <strong>4,9 juta barel (780 juta liter) minyak mentah</strong> tumpah ke Teluk Meksiko.</p>
+  <p><strong>Dampak lingkungan:</strong></p>
+  <ul>
+    <li>~2.000 km garis pantai tercemar di AS (Louisiana, Mississippi, Alabama, Florida).</li>
+    <li>Ratusan ribu burung, mamalia laut (lumba-lumba, paus), dan penyu mati.</li>
+    <li>Ekosistem terumbu karang dan padang lamun rusak parah.</li>
+    <li>Industri perikanan lokal lumpuh selama bertahun-tahun.</li>
+  </ul>
+  <p><strong>Biaya:</strong> BP membayar lebih dari <strong>$65 miliar</strong> untuk pembersihan, kompensasi, dan denda.</p>
+  <p><strong>Pelajaran:</strong> ketergantungan pada minyak bumi tidak hanya berisiko terhadap iklim, tetapi juga terhadap bencana lokal yang dapat menghancurkan ekosistem dan mata pencaharian masyarakat. Inilah salah satu alasan kuat mengapa transisi ke energi terbarukan menjadi keharusan.</p>
+</div>
+
+<!-- ============ DALIL ============ -->
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Larangan Merusak Alam</h5>
+  <p>Al-Qur'an dengan tegas memperingatkan bahwa kerusakan di darat dan laut adalah akibat ulah tangan manusia sendiri — termasuk eksploitasi sumber daya alam secara serakah dan merusak:</p>
+  <p class="dalil-ar">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</p>
+  <p class="dalil-id">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia, supaya Allah merasakan kepada mereka sebagian dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang benar)." (QS. Ar-Rūm [30]: 41)</p>
+  <p class="dalil-ar">وَإِذَا تَوَلَّىٰ سَعَىٰ فِي الْأَرْضِ لِيُفْسِدَ فِيهَا وَيُهْلِكَ الْحَرْثَ وَالنَّسْلَ ۗ وَاللَّهُ لَا يُحِبُّ الْفَسَادَ</p>
+  <p class="dalil-id">"Dan apabila ia berpaling (dari kamu), ia berjalan di bumi untuk mengadakan kerusakan padanya, dan merusak tanam-tanaman dan binatang ternak, dan Allah tidak menyukai kebinasaan." (QS. Al-Baqarah [2]: 205)</p>
+  <p class="dalil-ar">لَا ضَرَرَ وَلَا ضِرَارَ</p>
+  <p class="dalil-id">"Tidak boleh membahayakan diri sendiri dan tidak boleh (pula) membahayakan orang lain." (Hadits riwayat Ibnu Majah no. 2341 &amp; Ahmad — hadits shahih)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Jika hari kiamat tiba dan di tangan salah seorang dari kalian ada bibit kurma, maka jika ia mampu menanamnya sebelum kiamat terjadi, hendaklah ia menanamnya."</em> (HR. Ahmad no. 12981 — hadits shahih). Hadits ini mengajarkan bahwa <strong>menjaga dan memakmurkan bumi</strong> adalah tanggung jawab setiap manusia, bahkan di saat-saat terakhir sekalipun.</p>
+  <p><strong>Refleksi:</strong> penggunaan energi fosil yang berlebihan dan merusak lingkungan adalah bentuk <em>fasād fil ardh</em> (kerusakan di bumi) yang diperingatkan Allah. Sebagai <em>khalifah</em>, kita diperintahkan memakmurkan bumi, bukan merusaknya. Transisi ke energi bersih adalah wujud tanggung jawab kekhalifahan.</p>
+</div>
+
+<!-- ============ 6.1 ============ -->
+<h2>6.1 Minyak Bumi: Pembentukan, Ekstraksi, dan Pemanfaatan</h2>
+<p><strong>Minyak bumi</strong> (petroleum, dari bahasa Latin: <em>petra</em> = batu, <em>oleum</em> = minyak) adalah cairan kental berwarna hitam-coklat yang terbentuk dari <strong>sisa-sisa organisme laut purba</strong> (plankton, alga, bakteri) yang hidup ratusan juta tahun lalu.</p>
+
+<h3>6.1.1 Proses Pembentukan Minyak Bumi</h3>
+<ol>
+  <li><strong>Organisme mati:</strong> plankton dan alga mati dan tenggelam ke dasar laut/laut dangkal.</li>
+  <li><strong>Tertimbun sedimen:</strong> lapisan lumpur dan pasir menimbun sisa organisme, menguburnya dalam kondisi anaerob (tanpa oksigen).</li>
+  <li><strong>Tekanan &amp; panas:</strong> selama jutaan tahun, tekanan lapisan di atasnya dan panas dari dalam bumi mengubah materi organik menjadi <strong>kerogen</strong>, lalu menjadi <strong>minyak dan gas</strong>.</li>
+  <li><strong>Migrasi:</strong> minyak dan gas yang lebih ringan dari air naik melalui batuan berpori hingga terperangkap di bawah lapisan batuan kedap (cap rock) — membentuk <strong>reservoir minyak</strong>.</li>
+</ol>
+<p>Proses ini membutuhkan waktu <strong>50–300 juta tahun</strong> — inilah mengapa minyak bumi disebut "tidak terbarukan": kita menggunakannya jauh lebih cepat daripada alam mampu menciptakannya kembali.</p>
+
+<h3>6.1.2 Ekstraksi dan Pengolahan</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Tahap</th><th>Proses</th><th>Keterangan</th></tr>
+  <tr><td>Eksplorasi</td><td>Survei seismik, pengeboran eksplorasi</td><td>Mencari lokasi reservoir minyak</td></tr>
+  <tr><td>Ekstraksi (Produksi)</td><td>Pengeboran sumur, pompa, Enhanced Oil Recovery (EOR)</td><td>Mengangkat minyak ke permukaan</td></tr>
+  <tr><td>Transportasi</td><td>Pipa, tanker, kapal</td><td>Mengangkut minyak ke kilang</td></tr>
+  <tr><td>Pemurnian (Refining)</td><td>Distilasi fraksional di kilang minyak</td><td>Memisahkan minyak mentah menjadi berbagai produk</td></tr>
+  <tr><td>Distribusi</td><td>SPBU, industri, ekspor</td><td>Menyalurkan produk ke konsumen</td></tr>
+</table></div>
+
+<h3>6.1.3 Produk-Produk Minyak Bumi</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Produk</th><th>Titik Didih (°C)</th><th>Penggunaan</th></tr>
+  <tr><td>Gas (LPG)</td><td>&lt; 30</td><td>Bahan bakar rumah tangga, kendaraan (LPG)</td></tr>
+  <tr><td>Bensin (Gasoline)</td><td>30–200</td><td>Bahan bakar kendaraan bermotor</td></tr>
+  <tr><td>Nafta</td><td>70–200</td><td>Bahan baku petrokimia (plastik, sintetis)</td></tr>
+  <tr><td>Kerosin (Minyak Tanah)</td><td>150–300</td><td>Bahan bakar pesawat (avtur), kompor</td></tr>
+  <tr><td>Solar (Diesel)</td><td>200–350</td><td>Bahan bakar truk, bus, kapal, generator</td></tr>
+  <tr><td>Minyak Pelumas</td><td>300–500</td><td>Pelumas mesin, oli</td></tr>
+  <tr><td>Residu (Aspal)</td><td>&gt; 500</td><td>Aspal jalan, bahan bakar kapal besar</td></tr>
+</table></div>
+
+<h3>6.1.4 Keterbatasan Cadangan Minyak Bumi</h3>
+<p>Cadangan minyak bumi dunia diperkirakan <strong>~1,7 triliun barel</strong> (data 2024). Dengan konsumsi global ~100 juta barel/hari, cadangan akan habis dalam <strong>~46 tahun</strong> jika produksi tetap (R/P ratio ≈ 46). Namun, angka ini bisa berubah karena:</p>
+<ul>
+  <li>Penemuan cadangan baru (misalnya shale oil di AS).</li>
+  <li>Perubahan teknologi ekstraksi (fracking, deepwater drilling).</li>
+  <li>Penurunan konsumsi akibat transisi energi.</li>
+</ul>
+<p>Konsep <strong>Peak Oil</strong> dipopulerkan oleh geolog <strong>M. King Hubbert</strong> pada 1956. Ia memprediksi produksi minyak AS akan mencapai puncak pada 1970 — dan ternyata <strong>terbukti benar</strong>! Banyak ahli percaya produksi minyak dunia akan mencapai puncak antara 2025–2040.</p>
+
+<!-- ============ 6.2 ============ -->
+<h2>6.2 Gas Bumi (Gas Alam)</h2>
+<p><strong>Gas alam</strong> adalah campuran gas hidrokarbon yang terbentuk bersama minyak bumi (associated gas) atau secara terpisah (non-associated gas). Komponen utamanya adalah <strong>metana (CH₄, 70–90%)</strong>, ditambah etana, propana, butana, dan sedikit gas lain.</p>
+
+<h3>6.2.1 Karakteristik Gas Alam</h3>
+<ul>
+  <li><strong>Tidak berwarna, tidak berbau</strong> (bau yang kita cium dari gas rumah tangga adalah zat aditif <em>mercaptan</em> yang ditambahkan untuk deteksi kebocoran).</li>
+  <li><strong>Lebih ringan dari udara</strong> — jika bocor, ia naik dan menyebar (lebih aman daripada LPG yang lebih berat).</li>
+  <li><strong>Pembakaran lebih bersih</strong> daripada batubara/minyak — emisi CO₂ per unit energi ~50% lebih rendah daripada batubara.</li>
+  <li><strong>Nilai kalor tinggi:</strong> ~55 MJ/kg (lebih tinggi dari batubara ~24 MJ/kg).</li>
+</ul>
+
+<h3>6.2.2 Bentuk Pemanfaatan</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Bentuk</th><th>Keterangan</th><th>Penggunaan</th></tr>
+  <tr><td>Gas Alam Langsung (Pipeline Gas)</td><td>Dialirkan melalui pipa dari sumur ke konsumen</td><td>Pembangkit listrik (PLTG), industri, rumah tangga</td></tr>
+  <tr><td>LNG (Liquefied Natural Gas)</td><td>Gas dicairkan pada suhu -162°C untuk transportasi kapal</td><td>Ekspor-impor antar negara</td></tr>
+  <tr><td>LPG (Liquefied Petroleum Gas)</td><td>Propana/butana dicairkan pada tekanan sedang</td><td>Tabung gas rumah tangga (3 kg, 12 kg, 50 kg)</td></tr>
+  <tr><td>CNG (Compressed Natural Gas)</td><td>Gas dimampatkan pada tekanan tinggi (200–250 bar)</td><td>Bahan bakar kendaraan (bus, taksi)</td></tr>
+</table></div>
+
+<h3>6.2.3 Cadangan dan Produksi</h3>
+<p>Cadangan gas alam dunia diperkirakan <strong>~190 triliun m³</strong> (R/P ratio ≈ 50 tahun). Pemegang cadangan terbesar: Rusia, Iran, Qatar, Turkmenistan, AS. Indonesia memiliki cadangan ~<strong>47 TCF (trillion cubic feet)</strong> — peringkat ~13 dunia — dan merupakan <strong>eksportir LNG terbesar kedua</strong> setelah Qatar (meskipun posisi ini terus tergerus).</p>
+
+<!-- ============ 6.3 ============ -->
+<h2>6.3 Batubara</h2>
+<p><strong>Batubara</strong> adalah batuan sedimen berwarna hitam-coklat yang terbentuk dari <strong>sisa-sisa tumbuhan purba</strong> (pohon pakis raksasa, lumut, ganggang) yang hidup di rawa-rawa pada periode Karbon (~300–360 juta tahun lalu). Berbeda dengan minyak dan gas yang berasal dari organisme laut, batubara berasal dari <strong>organisme darat</strong>.</p>
+
+<h3>6.3.1 Proses Pembentukan Batubara (Coalification)</h3>
+<ol>
+  <li><strong>Tumbuhan mati</strong> di rawa-rawa, tergenang air (kondisi anaerob).</li>
+  <li><strong>Gambut (Peat):</strong> materi organik terakumulasi, belum mengalami tekanan besar.</li>
+  <li><strong>Lignit (Batubara Coklat):</strong> tekanan mulai memadatkan, kadar karbon ~25–35%.</li>
+  <li><strong>Sub-bituminous:</strong> tekanan lebih besar, kadar karbon ~35–45%.</li>
+  <li><strong>Bituminous (Batubara Lunak):</strong> kadar karbon ~45–86%, paling umum ditambang.</li>
+  <li><strong>Antrasit (Batubara Keras):</strong> kadar karbon ~86–98%, nilai kalor tertinggi, paling langka.</li>
+</ol>
+<p>Semakin tinggi kadar karbon, semakin tinggi nilai kalor dan semakin bersih pembakarannya (relatif).</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Batubara</th><th>Kadar Karbon (%)</th><th>Nilai Kalor (MJ/kg)</th><th>Penggunaan</th></tr>
+  <tr><td>Gambut (Peat)</td><td>&lt; 25</td><td>&lt; 15</td><td>Bukan batubara sejati; bahan bakar lokal</td></tr>
+  <tr><td>Lignit</td><td>25–35</td><td>15–20</td><td>PLTU lokal (kualitas rendah)</td></tr>
+  <tr><td>Sub-bituminous</td><td>35–45</td><td>20–24</td><td>PLTU, industri semen</td></tr>
+  <tr><td>Bituminous</td><td>45–86</td><td>24–30</td><td>PLTU, pembuatan baja (kokas)</td></tr>
+  <tr><td>Antrasit</td><td>86–98</td><td>30–33</td><td>Industri khusus, pemanas rumah (langka)</td></tr>
+</table></div>
+
+<h3>6.3.2 Pemanfaatan Batubara</h3>
+<ul>
+  <li><strong>PLTU (Pembangkit Listrik Tenaga Uap):</strong> ~60% listrik di Indonesia berasal dari batubara. Batubara dibakar untuk mendidihkan air → uap memutar turbin → generator menghasilkan listrik.</li>
+  <li><strong>Industri baja:</strong> batubara diubah menjadi <strong>kokas (coke)</strong> untuk melebur bijih besi.</li>
+  <li><strong>Industri semen:</strong> batubara sebagai bahan bakar tungku.</li>
+  <li><strong>Gasifikasi batubara:</strong> batubara diubah menjadi gas sintetis (syngas) untuk bahan bakar/industri kimia.</li>
+  <li><strong>Liquefaction (CTL):</strong> batubara dicairkan menjadi bahan bakar cair (teknologi mahal, jarang digunakan).</li>
+</ul>
+
+<h3>6.3.3 Cadangan Batubara Dunia</h3>
+<p>Cadangan batubara dunia diperkirakan <strong>~1 triliun ton</strong> (R/P ratio ≈ 130 tahun) — paling melimpah di antara energi fosil. Pemegang cadangan terbesar: AS, Rusia, China, Australia, India. Indonesia memiliki cadangan ~<strong>38 miliar ton</strong> (terbesar di Asia Tenggara) dan merupakan <strong>eksportir batubara termal terbesar di dunia</strong>.</p>
+
+<!-- ============ 6.4 ============ -->
+<h2>6.4 Energi Nuklir</h2>
+<p><strong>Energi nuklir</strong> adalah energi yang dilepaskan dari reaksi inti atom. Ada dua jenis reaksi nuklir yang dapat menghasilkan energi: <strong>fisi</strong> (pembelahan inti berat) dan <strong>fusi</strong> (penggabungan inti ringan). Saat ini, hanya <strong>fisi nuklir</strong> yang digunakan secara komersial dalam PLTN.</p>
+
+<h3>6.4.1 Prinsip Fisi Nuklir</h3>
+<p>Fisi nuklir terjadi ketika inti atom berat (biasanya <strong>Uranium-235</strong>) ditembak dengan neutron, menyebabkan inti terbelah menjadi dua inti yang lebih ringan, melepaskan energi besar dan 2-3 neutron baru. Neutron-neutron ini kemudian menumbuk inti U-235 lain, menyebabkan reaksi berantai.</p>
+<div class="rumus">²³⁵U + ¹n → ¹⁴¹Ba + ⁹²Kr + 3¹n + ~200 MeV<small>Contoh reaksi fisi U-235: menghasilkan Barium-141, Krypton-92, 3 neutron, dan energi ~200 MeV per reaksi</small></div>
+<p><strong>Fakta mengejutkan:</strong> 1 kg U-235 yang mengalami fisi lengkap melepaskan energi setara dengan <strong>pembakaran ~3.000 ton batubara</strong>! Inilah mengapa energi nuklir sangat padat energi.</p>
+
+<h3>6.4.2 Komponen PLTN</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Komponen</th><th>Fungsi</th></tr>
+  <tr><td>Bahan Bakar (Fuel Rod)</td><td>Batang uranium yang diperkaya (3–5% U-235)</td></tr>
+  <tr><td>Moderator</td><td>Memperlambat neutron agar reaksi fisi efisien (air ringan, air berat, grafit)</td></tr>
+  <tr><td>Batang Kendali (Control Rod)</td><td>Menyerap neutron untuk mengatur/menghentikan reaksi (boron, kadmium)</td></tr>
+  <tr><td>Coolant (Pendingin)</td><td>Mengangkut panas dari reaktor ke sistem pembangkit listrik (air, gas, logam cair)</td></tr>
+  <tr><td>Containment</td><td>Struktur beton-baja tebal yang melingkupi reaktor untuk mencegah kebocoran radiasi</td></tr>
+  <tr><td>Steam Generator</td><td>Mengubah air menjadi uap untuk memutar turbin</td></tr>
+  <tr><td>Turbin &amp; Generator</td><td>Mengubah energi uap menjadi listrik (sama seperti PLTU)</td></tr>
+  <tr><td>Spent Fuel Pool</td><td>Kolam pendingin untuk menyimpan bahan bakar bekas yang masih radioaktif</td></tr>
+</table></div>
+
+<h3>6.4.3 Keunggulan dan Risiko Energi Nuklir</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Aspek</th><th>Keunggulan</th><th>Risiko/Tantangan</th></tr>
+  <tr><td>Emisi CO₂</td><td>Sangat rendah (hampir nol saat operasi)</td><td>—</td></tr>
+  <tr><td>Kepadatan energi</td><td>Sangat tinggi (1 kg U-235 = 3.000 ton batubara)</td><td>—</td></tr>
+  <tr><td>Ketersediaan</td><td>Cadangan uranium cukup untuk ratusan tahun</td><td>Uranium tetap tak terbarukan</td></tr>
+  <tr><td>Keselamatan</td><td>Statistik kecelakaan sangat rendah</td><td>Kecelakaan besar (Chernobyl, Fukushima) dampaknya katastrofik</td></tr>
+  <tr><td>Limbah</td><td>Volume limbah kecil</td><td>Limbah radioaktif berbahaya ribuan tahun, belum ada solusi penyimpanan permanen</td></tr>
+  <tr><td>Biaya</td><td>Bahan bakar murah</td><td>Biaya pembangunan PLTN sangat tinggi, waktu konstruksi panjang</td></tr>
+  <tr><td>Senjata nuklir</td><td>—</td><td>Teknologi nuklir sipil dapat disalahgunakan untuk senjata</td></tr>
+</table></div>
+
+<h3>6.4.4 Kecelakaan Nuklir Besar</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Kecelakaan</th><th>Tahun</th><th>Lokasi</th><th>Penyebab</th><th>Dampak</th></tr>
+  <tr><td>Three Mile Island</td><td>1979</td><td>AS</td><td>Kegagalan pendinginan, kesalahan operator</td><td>Tidak ada korban jiwa, kerusakan lokal</td></tr>
+  <tr><td>Chernobyl</td><td>1986</td><td>Ukraina (Uni Soviet)</td><td>Uji coba tidak aman, desain reaktor RBMK cacat</td><td>31 kematian langsung, ~4.000 kematian jangka panjang, zona eksklusi 2.600 km²</td></tr>
+  <tr><td>Fukushima Daiichi</td><td>2011</td><td>Jepang</td><td>Gempa + tsunami melumpuhkan sistem pendingin</td><td>Tidak ada kematian langsung akibat radiasi, 154.000 orang dievakuasi, biaya pembersihan ~$200 miliar</td></tr>
+</table></div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — R/P Ratio Minyak Bumi</div>
+  <p>Cadangan minyak bumi dunia diperkirakan 1,7 triliun barel. Konsumsi global saat ini 100 juta barel/hari. Hitung R/P ratio (berapa tahun cadangan akan habis jika produksi tetap)!</p>
+  <div class="penyelesaian">
+    Konsumsi per tahun = 100 × 10⁶ barel/hari × 365 hari/tahun = 3,65 × 10¹⁰ barel/tahun<br>
+    R/P ratio = 1,7 × 10¹² ÷ 3,65 × 10¹⁰ ≈ <strong>46,6 tahun</strong><br>
+    <em>Artinya, pada tingkat konsumsi saat ini, cadangan minyak bumi dunia akan habis dalam ~47 tahun!</em>
+  </div>
+</div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Emisi CO₂ dari Batubara</div>
+  <p>Sebuah PLTU batubara berkapasitas 1.000 MW beroperasi 24 jam/hari. Jika emisi CO₂ batubara adalah 0,9 kg CO₂ per kWh listrik yang dihasilkan, berapa ton CO₂ yang dilepaskan PLTU tersebut per hari?</p>
+  <div class="penyelesaian">
+    Energi per hari = 1.000 MW × 24 jam = 24.000 MWh = 24 × 10⁶ kWh<br>
+    Emisi CO₂ = 24 × 10⁶ kWh × 0,9 kg/kWh = 21,6 × 10⁶ kg = <strong>21.600 ton CO₂/hari</strong><br>
+    <em>Dalam satu tahun: 21.600 × 365 ≈ 7,9 juta ton CO₂ — setara dengan emisi dari ~1,7 juta mobil!</em>
+  </div>
+</div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 3 — Energi dari Fisi Nuklir</div>
+  <p>Jika 1 kg U-235 yang mengalami fisi lengkap melepaskan energi setara 3.000 ton batubara, dan 1 kg batubara menghasilkan ~24 MJ energi, berapa joule energi yang dilepaskan dari 1 kg U-235?</p>
+  <div class="penyelesaian">
+    Energi = 3.000 ton × 1.000 kg/ton × 24 MJ/kg<br>
+    = 3 × 10⁶ kg × 24 × 10⁶ J/kg<br>
+    = <strong>7,2 × 10¹³ J = 72 TJ (terajoule)</strong><br>
+    <em>Inilah mengapa energi nuklir sangat padat energi — 1 kg uranium = 3 juta kg batubara!</em>
+  </div>
+</div>
+
+<!-- ============ 6.5 ============ -->
+<h2>6.5 Dampak Lingkungan Energi Fosil dan Nuklir</h2>
+
+<h3>6.5.1 Pemanasan Global dan Emisi Gas Rumah Kaca</h3>
+<p>Pembakaran energi fosil adalah <strong>penyebab utama (~75%) emisi gas rumah kaca global</strong>. Gas-gas utama yang dilepaskan:</p>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Gas</th><th>Sumber Utama</th><th>Potensi Pemanasan Global (100 tahun)</th></tr>
+  <tr><td>CO₂ (Karbon Dioksida)</td><td>Pembakaran batubara, minyak, gas</td><td>1 (baseline)</td></tr>
+  <tr><td>CH₄ (Metana)</td><td>Produksi gas alam, peternakan, TPA</td><td>28–36× lebih kuat dari CO₂</td></tr>
+  <tr><td>N₂O (Nitrous Oxide)</td><td>Pembakaran bahan bakar, pupuk</td><td>265–298× lebih kuat dari CO₂</td></tr>
+  <tr><td>CFC/HFC</td><td>Refrigeran, aerosol (sudah dibatasi)</td><td>Ribuan kali lebih kuat dari CO₂</td></tr>
+</table></div>
+<p>Konsentrasi CO₂ di atmosfer telah meningkat dari ~280 ppm (era pra-industri) menjadi <strong>~425 ppm (2024)</strong> — tertinggi dalam 800.000 tahun terakhir!</p>
+
+<h3>6.5.2 Hujan Asam</h3>
+<p>Emisi <strong>SO₂</strong> (dari batubara) dan <strong>NOₓ</strong> (dari kendaraan & PLTU) bereaksi dengan uap air di atmosfer membentuk asam sulfat (H₂SO₄) dan asam nitrat (HNO₃), yang jatuh sebagai hujan asam.</p>
+<p><strong>Dampak hujan asam:</strong></p>
+<ul>
+  <li>Merusak hutan (daun menguning, pohon mati).</li>
+  <li>Mengasamkan danau dan sungai, membunuh ikan.</li>
+  <li>Mengikis bangunan bersejarah (batu kapur, marmer).</li>
+  <li>Merusak tanaman pertanian.</li>
+</ul>
+
+<h3>6.5.3 Polusi Udara dan Kesehatan</h3>
+<p>Pembakaran fosil melepaskan partikel halus (PM2.5, PM10), ozon permukaan tanah, dan logam berat (merkuri, timbal). Menurut WHO, <strong>polusi udara membunuh ~7 juta orang per tahun</strong> secara global — lebih banyak dari malaria, HIV/AIDS, dan tuberkulosiscombined!</p>
+
+<h3>6.5.4 Tumpahan Minyak dan Kerusakan Ekosistem Laut</h3>
+<p>Selain Deepwater Horizon (2010), tumpahan minyak besar lainnya: Exxon Valdez (1989, Alaska), Prestige (2002, Spanyol), dan banyak tumpahan kecil yang tidak terdokumentasi. Minyak menutupi permukaan laut, menghalangi fotosintesis fitoplankton, meracuni burung dan mamalia laut, dan merusak ekosistem selama puluhan tahun.</p>
+
+<h3>6.5.5 Limbah Radioaktif</h3>
+<p>Limbah radioaktif dari PLTN tetap berbahaya selama <strong>puluhan hingga ratusan ribu tahun</strong>. Beberapa isotop dan waktu paruhnya:</p>
+<ul>
+  <li><strong>Iodium-131:</strong> 8 hari (berbahaya jangka pendek)</li>
+  <li><strong>Cesium-137:</strong> 30 tahun</li>
+  <li><strong>Strontium-90:</strong> 29 tahun</li>
+  <li><strong>Plutonium-239:</strong> 24.100 tahun!</li>
+</ul>
+<p>Hingga saat ini, <strong>belum ada negara yang memiliki tempat penyimpanan limbah radioaktif tingkat tinggi yang beroperasi permanen</strong>. Finlandia sedang membangun Onkalo — repositori bawah tanah pertama di dunia — yang direncanakan beroperasi 2025.</p>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"Energi nuklir = bom nuklir."</strong> Salah — bahan bakar PLTN hanya 3–5% U-235 (tidak bisa meledak seperti bom yang butuh &gt;90%). Risiko PLTN adalah kebocoran radiasi, bukan ledakan nuklir.</li>
+    <li><strong>"Gas alam = energi bersih."</strong> Tidak sepenuhnya — gas alam memang lebih bersih dari batubara, tetapi tetap menghasilkan CO₂ dan metana (CH₄) yang 28× lebih kuat dari CO₂ sebagai gas rumah kaca.</li>
+    <li><strong>"Batubara murah jadi tidak masalah."</strong> Salah — harga murah batubara tidak memperhitungkan <em>biaya eksternal</em> (kesehatan, lingkungan, perubahan iklim) yang ditanggung masyarakat.</li>
+    <li><strong>"Cadangan minyak akan habis besok."</strong> Tidak — cadangan masih ada untuk ~47 tahun, dan bisa bertambah dengan teknologi baru. Namun, masalahnya bukan "kapan habis" tetapi <strong>"berapa banyak kerusakan yang kita timbulkan sebelum habis"</strong>.</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Peran Pelajar dalam Mengurangi Ketergantungan pada Energi Fosil</h5>
+  <ul>
+    <li>Gunakan transportasi umum, sepeda, atau berjalan kaki — kurangi konsumsi BBM.</li>
+    <li>Hemat listrik di rumah — sebagian besar listrik Indonesia masih dari batubara.</li>
+    <li>Kurangi penggunaan plastik sekali pakai — plastik berasal dari minyak bumi.</li>
+    <li>Edukasi keluarga tentang bahaya polusi udara dan pentingnya energi bersih.</li>
+    <li>Dukung kebijakan sekolah/komunitas yang ramah lingkungan.</li>
+    <li>Pelajari teknologi energi terbarukan — ini akan menjadi lapangan kerja masa depan!</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Analisis Jejak Karbon Pribadi</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Individu/Kelompok</h5>
+  <p><strong>Alat:</strong> kalkulator, catatan aktivitas harian, akses internet (kalkulator jejak karbon online).</p>
+  <p><strong>Langkah:</strong> (1) Catat semua aktivitas yang menggunakan energi fosil selama 1 hari: transportasi (motor/mobil/bus), listrik yang digunakan, makanan (terutama daging), barang yang dibeli; (2) gunakan kalkulator jejak karbon online (misal: carbonfootprint.com) untuk menghitung jejak karbon harian Anda; (3) bandingkan dengan rata-rata nasional Indonesia (~2,3 ton CO₂/tahun) dan dunia (~4,7 ton CO₂/tahun); (4) identifikasi 3 aktivitas yang paling banyak menyumbang emisi; (5) buat rencana pengurangan jejak karbon pribadi.</p>
+  <p><strong>Tabel data:</strong> isilah — Aktivitas | Durasi/Jumlah | Estimasi Emisi CO₂ (kg) | Alternatif Rendah Karbon.</p>
+  <p><strong>Analisis:</strong> Berapa ton CO₂ yang Anda hasilkan per tahun? Bagaimana cara menguranginya 20% dalam 6 bulan ke depan?</p>
+</div>
+
+<!-- ============ KESIMPULAN ============ -->
+<h2>Kesimpulan</h2>
+<ol>
+  <li><strong>Energi fosil</strong> (minyak bumi, gas alam, batubara) terbentuk dari sisa-sisa organisme purba selama jutaan tahun — tidak dapat diperbarui dalam waktu manusia.</li>
+  <li><strong>Minyak bumi</strong> diolah menjadi bensin, solar, avtur, LPG, plastik, dan produk petrokimia lainnya. Cadangan dunia ~47 tahun lagi pada tingkat konsumsi saat ini.</li>
+  <li><strong>Gas alam</strong> (terutama metana) adalah bahan bakar fosil paling "bersih" tetapi tetap menghasilkan CO₂ dan metana yang merupakan gas rumah kaca kuat.</li>
+  <li><strong>Batubara</strong> adalah sumber listrik utama Indonesia (~60%) dan penyumbang emisi CO₂ terbesar per unit energi.</li>
+  <li><strong>Energi nuklir</strong> (fisi U-235) sangat padat energi dan rendah emisi, tetapi membawa risiko kecelakaan katastrofik dan limbah radioaktif yang berbahaya ribuan tahun.</li>
+  <li>Dampak lingkungan energi fosil: <strong>pemanasan global</strong> (emisi CO₂), <strong>hujan asam</strong> (SO₂, NOₓ), <strong>polusi udara</strong> (PM2.5, merkuri), <strong>tumpahan minyak</strong>, dan <strong>kerusakan ekosistem</strong>.</li>
+  <li>Secara spiritual, kerusakan lingkungan akibat eksploitasi energi fosil adalah peringatan Allah dalam QS. Ar-Rūm: 41 — "Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia."</li>
+  <li>Transisi dari energi fosil ke energi terbarukan bukan hanya pilihan, tetapi <strong>keharusan</strong> untuk menjaga kelangsungan hidup manusia dan keseimbangan alam (<em>mīzān</em>) yang telah Allah tetapkan.</li>
+</ol>
+
+<!-- ============ PUSTAKA ============ -->
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Badan Pusat Statistik. (2024). <em>Statistik Energi Indonesia 2024</em>. Jakarta: BPS.</li>
+  <li>BP (British Petroleum). (2024). <em>Statistical Review of World Energy 2024</em>. London: BP.</li>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>Intergovernmental Panel on Climate Change (IPCC). (2023). <em>Climate Change 2023: Synthesis Report</em>. Geneva: IPCC.</li>
+  <li>International Atomic Energy Agency (IAEA). (2024). <em>Nuclear Power Reactors in the World</em>. Vienna: IAEA.</li>
+  <li>International Energy Agency (IEA). (2024). <em>World Energy Outlook 2024</em>. Paris: IEA.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian ESDM. (2024). <em>Rencana Umum Energi Nasional (RUEN) dan Statistik Energi Terbarukan</em>. Jakarta: Kementerian ESDM RI.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: Ilmu Pengetahuan Alam (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Cengage Learning.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+  <li>World Health Organization (WHO). (2022). <em>Ambient Air Pollution: Health Impacts</em>. Geneva: WHO.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="5.html">← Pertemuan 5: Energi Air & Geotermal</a> | <a href="#top">↑ Ke Atas</a> | <a href="7.html">Pertemuan 7: Ulangan Harian →</a>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 6</h2>
+  <p class="info">
+    ⚛️ Sumber Energi Tidak Terbarukan: Minyak Bumi, Gas Bumi, Batubara, Nuklir — Keterbatasan dan Dampaknya<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. Sumber energi tidak terbarukan didefinisikan sebagai…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Sumber energi yang dapat diperbarui dalam waktu singkat</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Sumber energi yang berasal dari matahari</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Sumber energi yang terbentuk selama jutaan tahun dan tidak dapat diperbarui dalam waktu manusia</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Sumber energi yang selalu tersedia di alam</span></label></div>
+    <div class="soal"><div class="q">2. Minyak bumi terbentuk dari…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. Letusan gunung berapi di dasar laut</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. Sisa-sisa organisme laut purba (plankton, alga) yang tertimbun selama jutaan tahun</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. Reaksi kimia antara air laut dan batuan</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. Proses fotosintesis tumbuhan modern</span></label></div>
+    <div class="soal"><div class="q">3. Jenis batubara dengan kadar karbon tertinggi dan nilai kalor terbesar adalah…</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. Antrasit</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. Lignit</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. Bituminous</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. Gambut</span></label></div>
+    <div class="soal"><div class="q">4. Bahan bakar utama yang digunakan dalam reaksi fisi nuklir di PLTN adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. Plutonium-239</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>b. Thorium-232</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. Uranium-235</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. Deuterium</span></label></div>
+    <div class="soal"><div class="q">5. Dampak utama pembakaran energi fosil terhadap lingkungan global adalah…</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. Meningkatkan kadar oksigen di atmosfer</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. Melepaskan CO₂ yang menyebabkan efek rumah kaca dan pemanasan global</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. Mendinginkan suhu bumi secara global</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. Membuat lapisan ozon semakin tebal</span></label></div>
+    <div class="soal"><div class="q">6. Hujan asam terutama disebabkan oleh emisi…</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. CO₂ dan CH₄</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. O₂ dan N₂</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. CFC dan HFC</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. SO₂ dan NOₓ</span></label></div>
+    <div class="soal"><div class="q">7. Tantangan terbesar energi nuklir dibanding energi fosil adalah…</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. Emisi CO₂ yang sangat tinggi</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. Biaya bahan bakar yang sangat mahal</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. Limbah radioaktif yang berbahaya selama ribuan tahun</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. Ketersediaan uranium yang sangat terbatas</span></label></div>
+    <div class="soal"><div class="q">8. Organisasi negara-negara pengekspor minyak yang sering mempengaruhi harga minyak dunia adalah…</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. PBB (Perserikatan Bangsa-Bangsa)</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. OPEC (Organization of the Petroleum Exporting Countries)</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. WHO (World Health Organization)</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. ASEAN</span></label></div>
+    <div class="soal"><div class="q">9. Konsep "Peak Oil" yang dipopulerkan M. King Hubbert merujuk pada…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Titik tertinggi harga minyak dunia</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Titik di mana cadangan minyak dunia ditemukan semua</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Titik di mana produksi minyak dunia mencapai puncak dan kemudian menurun secara permanen</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Titik di mana minyak bumi mulai terbentuk kembali</span></label></div>
+    <div class="soal"><div class="q">10. Ayat Al-Qur'an yang menyatakan "Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia" adalah…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. QS. Al-Baqarah: 205</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. QS. Ar-Rūm: 41</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. QS. Al-Anbiyā': 30</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. QS. Al-A'rāf: 31</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan proses pembentukan minyak bumi, gas alam, dan batubara! Mengapa ketiganya disebut sumber energi "tidak terbarukan"? Berikan penjelasan berdasarkan waktu pembentukannya!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Bandingkan minyak bumi, gas alam, batubara, dan energi nuklir dari segi: proses pembentukan/produksi, pemanfaatan utama, keunggulan, dan dampak lingkungan! Buat dalam bentuk tabel perbandingan!</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Cadangan minyak bumi dunia diperkirakan 1,7 triliun barel dengan konsumsi 100 juta barel/hari. (a) Hitung R/P ratio (berapa tahun cadangan akan habis)! (b) Jelaskan konsep "Peak Oil" dan implikasinya terhadap peradaban manusia!</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Jelaskan tiga dampak lingkungan utama dari penggunaan energi fosil: (a) pemanasan global, (b) hujan asam, (c) polusi udara! Sertakan mekanisme terjadinya dan contoh nyata dampaknya!</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan penggunaan energi fosil yang merusak lingkungan dengan QS. Ar-Rūm: 41 ("Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia") dan Hadits "Lā dharara wa lā dhirār" (tidak boleh membahayakan diri sendiri dan orang lain)! Jelaskan, sebagai pelajar Muslim, 4 tindakan nyata yang dapat Anda lakukan untuk mengurangi ketergantungan pada energi fosil!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 6">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+/* =========================================================
+   UJI FORMATIF PERTEMUAN 6 — LOGIKA LENGKAP
+   KUNCI JAWABAN PG (nomor 1–10): huruf a=1, b=2, c=3, d=4
+   ========================================================= */
+const KUNCI = [3,2,1,3,2,4,3,2,3,2];
+const TEKS_PG = [
+  "Sumber energi yang terbentuk selama jutaan tahun dan tidak dapat diperbarui dalam waktu manusia",
+  "Sisa-sisa organisme laut purba (plankton, alga) yang tertimbun selama jutaan tahun",
+  "Antrasit",
+  "Uranium-235",
+  "Melepaskan CO₂ yang menyebabkan efek rumah kaca dan pemanasan global",
+  "SO₂ dan NOₓ",
+  "Limbah radioaktif yang berbahaya selama ribuan tahun",
+  "OPEC (Organization of the Petroleum Exporting Countries)",
+  "Titik di mana produksi minyak dunia mencapai puncak dan kemudian menurun secara permanen",
+  "QS. Ar-Rūm: 41"
+];
+const TEKS_OPS = {
+  q1:["Sumber energi yang dapat diperbarui dalam waktu singkat","Sumber energi yang berasal dari matahari","Sumber energi yang terbentuk selama jutaan tahun dan tidak dapat diperbarui dalam waktu manusia","Sumber energi yang selalu tersedia di alam"],
+  q2:["Letusan gunung berapi di dasar laut","Sisa-sisa organisme laut purba (plankton, alga) yang tertimbun selama jutaan tahun","Reaksi kimia antara air laut dan batuan","Proses fotosintesis tumbuhan modern"],
+  q3:["Antrasit","Lignit","Bituminous","Gambut"],
+  q4:["Plutonium-239","Thorium-232","Uranium-235","Deuterium"],
+  q5:["Meningkatkan kadar oksigen di atmosfer","Melepaskan CO₂ yang menyebabkan efek rumah kaca dan pemanasan global","Mendinginkan suhu bumi secara global","Membuat lapisan ozon semakin tebal"],
+  q6:["CO₂ dan CH₄","O₂ dan N₂","CFC dan HFC","SO₂ dan NOₓ"],
+  q7:["Emisi CO₂ yang sangat tinggi","Biaya bahan bakar yang sangat mahal","Limbah radioaktif yang berbahaya selama ribuan tahun","Ketersediaan uranium yang sangat terbatas"],
+  q8:["PBB (Perserikatan Bangsa-Bangsa)","OPEC (Organization of the Petroleum Exporting Countries)","WHO (World Health Organization)","ASEAN"],
+  q9:["Titik tertinggi harga minyak dunia","Titik di mana cadangan minyak dunia ditemukan semua","Titik di mana produksi minyak dunia mencapai puncak dan kemudian menurun secara permanen","Titik di mana minyak bumi mulai terbentuk kembali"],
+  q10:["QS. Al-Baqarah: 205","QS. Ar-Rūm: 41","QS. Al-Anbiyā': 30","QS. Al-A'rāf: 31"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT (AJAX, tanpa pindah halaman) ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 6 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF LENGKAP (jendela cetak → Save as PDF) ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P6 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 6<br><small style='font-size:.9rem'>Sumber Energi Tidak Terbarukan: Minyak Bumi, Gas Bumi, Batubara, Nuklir</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Landing Page Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA (.txt) ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 6\nSumber Energi Tidak Terbarukan: Minyak Bumi, Gas Bumi, Batubara, Nuklir\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P6_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>

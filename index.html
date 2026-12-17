@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUKU FISIKA KELAS X SEMESTER 2 — Nia Kurniati | SMA IT ABI CENTER</title>
+<meta name="description" content="Buku Fisika Kelas X Semester 2: Energi Alternatif dan Pemanasan Global karya Nia Kurniati, SMA IT ABI CENTER. 2 Bab, 16 Pertemuan lengkap.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#ffffff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text);background:var(--bg);line-height:1.7}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  section{padding:70px 0}
+  h2.sec-title{font-size:2rem;color:var(--navy);text-align:center;margin-bottom:8px}
+  p.sec-sub{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 40px}
+
+  /* ===== NAVBAR ===== */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.95);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;max-width:1120px;margin:0 auto;flex-wrap:wrap;gap:10px}
+  nav .brand{font-weight:700;letter-spacing:.5px}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:22px;flex-wrap:wrap}
+  nav ul a{font-size:.92rem;opacity:.85;transition:.2s}
+  nav ul a:hover{opacity:1;color:var(--cyan)}
+
+  /* ===== HERO ===== */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#1a4a7a 100%);color:#fff;padding:80px 0 90px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+  .hero h1{font-size:2.6rem;line-height:1.2;margin-bottom:14px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero .tagline{color:#cfe3f5;margin-bottom:10px}
+  .hero .author-line{font-weight:600;color:var(--cyan);margin-bottom:26px}
+  .btn{display:inline-block;padding:13px 26px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer}
+  .btn-primary{background:var(--cyan);color:#04222b}
+  .btn-primary:hover{background:var(--gold);transform:translateY(-2px)}
+  .btn-outline{border:2px solid rgba(255,255,255,.6);color:#fff;margin-left:12px}
+  .btn-outline:hover{border-color:var(--cyan);color:var(--cyan)}
+  .cover-box{justify-self:center}
+  .cover-box img{width:300px;max-width:90%;border-radius:10px;box-shadow:0 25px 60px rgba(0,0,0,.45);transform:rotate(2deg);transition:.3s}
+  .cover-box img:hover{transform:rotate(0deg) scale(1.03)}
+  .cover-note{font-size:.75rem;color:#9fb3d1;text-align:center;margin-top:12px}
+
+  /* ===== ABOUT ===== */
+  .about-text{background:var(--card);border-left:5px solid var(--cyan);padding:26px 30px;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:40px}
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .feature{background:var(--card);padding:26px 20px;border-radius:var(--radius);box-shadow:var(--shadow);text-align:center;transition:.25s}
+  .feature:hover{transform:translateY(-6px)}
+  .feature .ico{font-size:2rem;margin-bottom:10px}
+  .feature h3{font-size:1.02rem;color:var(--navy);margin-bottom:8px}
+  .feature p{font-size:.88rem;color:var(--muted)}
+
+  /* ===== TABLE ===== */
+  table{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden}
+  th,td{padding:14px 18px;text-align:left;border-bottom:1px solid #e6eef6}
+  td:first-child{font-weight:600;color:var(--navy);width:32%}
+
+  /* ===== AUTHOR ===== */
+  .author-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center;background:var(--card);padding:40px;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .author-grid img{width:100%;max-width:280px;border-radius:50%;border:6px solid var(--cyan);box-shadow:var(--shadow);display:block;margin:0 auto}
+  .author-grid h3{color:var(--navy);font-size:1.5rem}
+  .author-grid .role{color:var(--cyan-dark);font-weight:600;margin-bottom:14px}
+  .author-meta{margin-top:14px;font-size:.92rem;color:var(--muted)}
+  .author-meta a{color:var(--cyan-dark);font-weight:600}
+
+  /* ===== TOC ===== */
+  .chapter-block{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px;margin-bottom:30px}
+  .chapter-block h3{color:#fff;background:linear-gradient(90deg,var(--navy),var(--navy2));display:inline-block;padding:8px 20px;border-radius:50px;margin-bottom:22px;font-size:1rem}
+  .toc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .toc-item{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid #e6eef6;border-radius:10px;transition:.2s;background:#fbfdff}
+  .toc-item:hover{border-color:var(--cyan);box-shadow:var(--shadow);transform:translateX(4px)}
+  .toc-item .num{flex:none;background:var(--cyan);color:#04222b;font-weight:700;font-size:.8rem;padding:5px 10px;border-radius:8px}
+  .toc-item.exam .num{background:var(--gold)}
+  .toc-item .t{font-size:.92rem;font-weight:500;color:var(--navy)}
+
+  /* ===== HIGHLIGHT ===== */
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .hl{background:var(--card);padding:26px;border-radius:var(--radius);box-shadow:var(--shadow);border-top:4px solid var(--cyan)}
+  .hl .ico{font-size:1.8rem;margin-bottom:10px}
+  .hl h4{color:var(--navy);margin-bottom:8px}
+  .hl p{font-size:.9rem;color:var(--muted)}
+
+  /* ===== TESTI ===== */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .testi{background:var(--card);padding:28px;border-radius:var(--radius);box-shadow:var(--shadow);position:relative}
+  .testi::before{content:"“";font-size:3.4rem;color:var(--cyan);position:absolute;top:6px;left:18px;opacity:.35}
+  .testi p{font-size:.92rem;color:var(--text);margin-bottom:16px;padding-top:10px}
+  .testi .who{font-weight:700;color:var(--navy)}
+  .testi .role{font-size:.82rem;color:var(--muted)}
+
+  /* ===== CTA ===== */
+  .cta{background:linear-gradient(135deg,var(--navy),var(--cyan-dark));color:#fff;text-align:center;border-radius:var(--radius);padding:60px 30px;margin:0 22px}
+  .cta h2{font-size:2rem;margin-bottom:12px}
+  .cta p{color:#dff5f5;max-width:640px;margin:0 auto 28px}
+  .cta .btn-primary{background:var(--gold);color:#3a2a00}
+  .cta .btn-resp{border:2px solid #fff;color:#fff;margin-left:12px}
+  .cta .btn-resp:hover{background:#fff;color:var(--navy)}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--navy);color:#cfe3f5;text-align:center;padding:40px 22px;margin-top:70px;font-size:.9rem}
+  footer .quote{font-style:italic;color:var(--gold);margin-top:14px}
+  footer a{color:var(--cyan)}
+
+  @media(max-width:900px){
+    .hero-grid,.author-grid{grid-template-columns:1fr}
+    .features{grid-template-columns:repeat(2,1fr)}
+    .toc-grid,.hl-grid,.testi-grid{grid-template-columns:1fr}
+    .hero h1{font-size:2rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="#about">Tentang Buku</a></li>
+      <li><a href="#author">Penulis</a></li>
+      <li><a href="#toc">Daftar Isi</a></li>
+      <li><a href="#testi">Testimoni</a></li>
+      <li><a href="respon-pembaca.html" target="_blank" rel="noopener">💬 Respon Pembaca</a></li>
+      <li><a href="#cta">Pesan Sekarang</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>BUKU FISIKA KELAS X <em>SEMESTER 2</em></h1>
+      <p class="tagline">Energi Alternatif dan Pemanasan Global — 2 Bab, 16 Pertemuan, Disusun Sistematis untuk Pembelajaran yang Bermakna.</p>
+      <p class="author-line">Oleh: <strong>NIA KURNIATI</strong> — SMA IT ABI CENTER</p>
+      <a class="btn btn-primary" href="#cta">📘 Pesan Buku Sekarang</a>
+      <a class="btn btn-outline" href="#toc">Baca Daftar Isi</a>
+    </div>
+    <div class="cover-box">
+      <!-- ============================================================
+           CARA MENGGANTI COVER BUKU:
+           Cukup timpa (replace) file "cover-buku.png" di folder yang
+           sama dengan file HTML ini. Tidak perlu mengubah kode.
+           ============================================================ -->
+      <img src="cover-buku.png" alt="Cover Buku Fisika Kelas X Semester 2" onerror="imgFallback(this,'cover-buku.png')">
+      <p class="cover-note">🖼️ Ganti file <b>cover-buku.png</b> untuk mengubah cover</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= TENTANG BUKU ================= -->
+<section id="about">
+  <div class="wrap">
+    <h2 class="sec-title">Tentang Buku</h2>
+    <p class="sec-sub">Mengapa Buku Ini Penting?</p>
+    <div class="about-text">
+      <p>Buku ini hadir sebagai panduan pembelajaran Fisika Kelas X Semester 2 dengan tema besar <b>Energi Alternatif dan Pemanasan Global</b> — dua isu sains paling relevan bagi generasi hari ini. Disusun mengikuti struktur 2 bab dan 16 pertemuan, buku ini memandu siswa memahami konsep energi secara utuh: dari Energi Potensial, Kinetik, dan Mekanik, hingga transformasi energi dalam kehidupan sehari-hari, sumber energi terbarukan dan tak terbarukan, sampai isu pemanasan global, penyebab, dampak, solusi, serta kesepakatan dunia internasional tentang perubahan iklim.</p>
+      <br>
+      <p>Ditulis oleh <b>Nia Kurniati</b>, guru Fisika di <b>SMA IT ABI CENTER</b>, buku ini memadukan ketuntasan konsep fisika dengan literasi lingkungan dan nilai-nilai keislaman — bahwa menjaga alam (<i>khalifah fil ardh</i>) adalah bagian dari iman. Setiap pertemuan dilengkapi tujuan pembelajaran, uraian materi, contoh soal, aktivitas, serta asesmen berkala (UH, UTS, dan UAS) yang siap digunakan di kelas.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><div class="ico">📐</div><h3>Konsep Terukur & Sistematis</h3><p>Rumus, satuan, dan contoh soal Energi Potensial, Kinetik, dan Mekanik disajikan bertahap dan mudah diikuti.</p></div>
+      <div class="feature"><div class="ico">🌍</div><h3>Kontekstual & Literasi Sains</h3><p>Materi dikaitkan dengan isu nyata: transisi energi, krisis iklim, dan kesepakatan internasional.</p></div>
+      <div class="feature"><div class="ico">🧪</div><h3>Aktivitas & Analisis</h3><p>Panduan observasi, penyajian hasil analisis pemanasan global, dan proyek sederhana di kelas.</p></div>
+      <div class="feature"><div class="ico">📝</div><h3>Asesmen Lengkap</h3><p>Ulangan Harian (UH), UTS (Pertemuan 8), dan UAS (Pertemuan 16) beserta rangkuman & latihan soal.</p></div>
+    </div>
+
+    <br><br>
+    <h2 class="sec-title" style="font-size:1.4rem">Detail Buku</h2>
+    <br>
+    <table>
+      <tr><th>Judul</th><td>BUKU FISIKA KELAS X SEMESTER 2: Energi Alternatif dan Pemanasan Global</td></tr>
+      <tr><th>Penulis</th><td>Nia Kurniati</td></tr>
+      <tr><th>Homebase</th><td>SMA IT ABI CENTER</td></tr>
+      <tr><th>Email</th><td><a href="mailto:nianiakur12@gmail.com">nianiakur12@gmail.com</a></td></tr>
+      <tr><th>Penerbit</th><td>SMA IT ABI CENTER</td></tr>
+      <tr><th>Tahun Terbit</th><td>2026</td></tr>
+      <tr><th>Sasaran</th><td>Fisika Kelas X (Fase E) — Semester 2</td></tr>
+      <tr><th>Format</th><td>Cetak & Digital (E-Book)</td></tr>
+      <tr><th>Jumlah Bab</th><td>2 Bab — 16 Pertemuan</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ================= PENULIS ================= -->
+<section id="author" style="background:#eaf3f9">
+  <div class="wrap">
+    <h2 class="sec-title">Tentang Penulis</h2>
+    <p class="sec-sub">Guru, Fasilitator, dan Pegiat Literasi Sains</p>
+    <div class="author-grid">
+      <!-- ============================================================
+           CARA MENGGANTI FOTO PENULIS:
+           Cukup timpa (replace) file "photo-penulis.jpg" di folder
+           yang sama dengan file HTML ini. Tidak perlu mengubah kode.
+           ============================================================ -->
+      <div>
+        <img src="photo-penulis.jpg" alt="Foto Nia Kurniati" onerror="imgFallback(this,'photo-penulis.jpg')">
+        <p class="cover-note">📷 Ganti file <b>photo-penulis.jpg</b> untuk mengubah foto</p>
+      </div>
+      <div>
+        <h3>NIA KURNIATI</h3>
+        <p class="role">Guru Fisika — SMA IT ABI CENTER</p>
+        <p>Berusaha menjadikan fisika sebagai ilmu yang dekat dengan kehidupan, buku ini merangkum pengalaman mengajar Fisika Kelas X Semester 2 dengan tema Energi Alternatif dan Pemanasan Global. Materi disusun per pertemuan agar mudah diikuti baik oleh guru sebagai panduan mengajar maupun siswa sebagai bahan belajar mandiri, dengan penekanan pada pemahaman konsep, literasi lingkungan, dan penguatan karakter.</p>
+        <div class="author-meta">
+          📧 <a href="mailto:nianiakur12@gmail.com">nianiakur12@gmail.com</a><br>
+          🏛️ Institusi: SMA IT ABI CENTER
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAFTAR ISI ================= -->
+<section id="toc">
+  <div class="wrap">
+    <h2 class="sec-title">Daftar Isi</h2>
+    <p class="sec-sub">2 Bab • 16 Pertemuan — klik untuk membuka materi tiap pertemuan (tab baru)</p>
+
+    <div class="chapter-block">
+      <h3>📘 BAB 1 — ENERGI DAN SUMBER ENERGI (Pertemuan 1–8)</h3>
+      <div class="toc-grid">
+        <a class="toc-item" href="1.html" target="_blank" rel="noopener"><span class="num">Pertemuan 1</span><span class="t">Energi: Energi Potensial, Energi Kinetik, dan Energi Mekanik</span></a>
+        <a class="toc-item" href="2.html" target="_blank" rel="noopener"><span class="num">Pertemuan 2</span><span class="t">Perubahan (Transformasi) Energi dalam Kehidupan Sehari-hari</span></a>
+        <a class="toc-item" href="3.html" target="_blank" rel="noopener"><span class="num">Pertemuan 3</span><span class="t">Sumber Energi dan Perkembangan Penggunaannya</span></a>
+        <a class="toc-item" href="4.html" target="_blank" rel="noopener"><span class="num">Pertemuan 4</span><span class="t">Sumber Energi Terbarukan (Alternatif): Energi Surya dan Energi Angin</span></a>
+        <a class="toc-item" href="5.html" target="_blank" rel="noopener"><span class="num">Pertemuan 5</span><span class="t">Sumber Energi Terbarukan (Alternatif): Energi Air dan Energi Geotermal</span></a>
+        <a class="toc-item" href="6.html" target="_blank" rel="noopener"><span class="num">Pertemuan 6</span><span class="t">Sumber Energi Tidak Terbarukan (Minyak Bumi, Gas Bumi, Batubara, Nuklir): Keterbatasan dan Dampaknya</span></a>
+        <a class="toc-item exam" href="7.html" target="_blank" rel="noopener"><span class="num">Pertemuan 7</span><span class="t">Ulangan Harian (UH) — Bab Energi dan Sumber Energi</span></a>
+        <a class="toc-item exam" href="8.html" target="_blank" rel="noopener"><span class="num">Pertemuan 8</span><span class="t">Ujian Tengah Semester (UTS)</span></a>
+      </div>
+    </div>
+
+    <div class="chapter-block">
+      <h3>🌡️ BAB 2 — PEMANASAN GLOBAL DAN PERUBAHAN IKLIM (Pertemuan 9–16)</h3>
+      <div class="toc-grid">
+        <a class="toc-item" href="9.html" target="_blank" rel="noopener"><span class="num">Pertemuan 9</span><span class="t">Gejala Pemanasan Global dan Perubahan Iklim</span></a>
+        <a class="toc-item" href="10.html" target="_blank" rel="noopener"><span class="num">Pertemuan 10</span><span class="t">Penyebab Pemanasan Global (Bagian 1)</span></a>
+        <a class="toc-item" href="11.html" target="_blank" rel="noopener"><span class="num">Pertemuan 11</span><span class="t">Penyebab Pemanasan Global (Bagian 2)</span></a>
+        <a class="toc-item" href="12.html" target="_blank" rel="noopener"><span class="num">Pertemuan 12</span><span class="t">Dampak Pemanasan Global</span></a>
+        <a class="toc-item" href="13.html" target="_blank" rel="noopener"><span class="num">Pertemuan 13</span><span class="t">Solusi Mengatasi Pemanasan Global</span></a>
+        <a class="toc-item" href="14.html" target="_blank" rel="noopener"><span class="num">Pertemuan 14</span><span class="t">Hasil Kesepakatan Dunia Internasional tentang Perubahan Iklim</span></a>
+        <a class="toc-item" href="15.html" target="_blank" rel="noopener"><span class="num">Pertemuan 15</span><span class="t">Penyajian Hasil Analisis Pemanasan Global; Rangkuman, Latihan Soal, dan UH Bab Pemanasan Global</span></a>
+        <a class="toc-item exam" href="16.html" target="_blank" rel="noopener"><span class="num">Pertemuan 16</span><span class="t">Ujian Akhir Semester (UAS)</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOROTAN MATERI ================= -->
+<section style="background:#eaf3f9">
+  <div class="wrap">
+    <h2 class="sec-title">Sorotan Materi</h2>
+    <p class="sec-sub">Sekilas kekayaan isi buku yang menjadikannya berbeda</p>
+    <div class="hl-grid">
+      <div class="hl"><div class="ico">🎡</div><h4>Hukum Kekekalan Energi</h4><p>Memahami bagaimana energi tidak dapat diciptakan atau dimusnahkan — hanya berubah bentuk, dari roller coaster hingga pembangkit listrik.</p></div>
+      <div class="hl"><div class="ico">☀️</div><h4>Transisi Energi Bersih</h4><p>Perbandingan energi surya, angin, air, dan geotermal dengan potensi penerapannya di Indonesia.</p></div>
+      <div class="hl"><div class="ico">🌋</div><h4>Jejak Karbon & Solusinya</h4><p>Dari efek rumah kaca, Protokol Kyoto, hingga Perjanjian Paris — dan apa yang bisa kita lakukan hari ini.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONI ================= -->
+<section id="testi">
+  <div class="wrap">
+    <h2 class="sec-title">Apa Kata Mereka?</h2>
+    <p class="sec-sub">Testimoni pembaca buku</p>
+    <div class="testi-grid">
+      <div class="testi"><p>Penjelasan rumus Energi Potensial dan Kinetik sangat runtuh dan mudah dipahami. Anak saya akhirnya tidak lagi takut dengan materi fisika semester 2!</p><div class="who">Orang Tua Siswa</div><div class="role">Wali Murid</div></div>
+      <div class="testi"><p>Struktur 16 pertemuan sangat membantu saya menyiapkan RPP dan asesmen. Bagian analisis pemanasan global membuat kelas jadi hidup karena siswa terlibat aktif.</p><div class="who">Rekan Guru</div><div class="role">Guru IPA</div></div>
+      <div class="testi"><p>Saya jadi paham kenapa kita perlu beralih ke energi alternatif. Latihan soal dan rangkumannya lengkap, sangat berguna untuk persiapan UTS dan UAS.</p><div class="who">Siswa Kelas X</div><div class="role">Peserta Didik</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section id="cta" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>📘 Dapatkan Buku Ini Sekarang!</h2>
+      <p>Pesan buku <b>“BUKU FISIKA KELAS X SEMESTER 2: Energi Alternatif dan Pemanasan Global”</b> dan kuasai materi energi & perubahan iklim langsung dari penyusunnya.</p>
+      <a class="btn btn-primary" href="mailto:nianiakur12@gmail.com?subject=Pemesanan%20Buku%20Fisika%20Kelas%20X%20Semester%202">🛒 Pesan via Email</a>
+      <a class="btn btn-resp" href="respon-pembaca.html" target="_blank" rel="noopener">💬 Kirim Respon Pembaca</a>
+      <p style="margin-top:22px;font-size:.85rem">Tersedia dalam versi cetak dan digital.</p>
+    </div>
+  </div>
+</section>
+
+<!--
+  ================================================================
+  CATATAN: KODE FORM UNTUK FILE "respon-pembaca.html"
+  (File tidak dibuat sekarang. Salin cuplikan form di bawah ke
+  dalam respon-pembaca.html agar respon terkirim sebagai email
+  baru yang terformat rapi ke nianiakur12@gmail.com via FormSubmit)
+
+  <form action="https://formsubmit.co/nianiakur12@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Respon Pembaca Baru – Buku Fisika Kelas X Semester 2">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="Nama Lengkap" placeholder="Nama Lengkap" required>
+    <input type="email" name="Email" placeholder="Alamat Email" required>
+    <select name="Kategori Respon">
+      <option>Pujian / Apresiasi</option>
+      <option>Saran & Masukan</option>
+      <option>Pertanyaan Materi</option>
+      <option>Pemesanan Buku</option>
+    </select>
+    <textarea name="Isi Respon" rows="5" placeholder="Tulis respon Anda..." required></textarea>
+    <button type="submit">Kirim Respon</button>
+  </form>
+  ================================================================
+-->
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2026 <b>Nia Kurniati</b> — SMA IT ABI CENTER</p>
+  <p>📧 <a href="mailto:nianiakur12@gmail.com">nianiakur12@gmail.com</a> | <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a></p>
+  <p class="quote">“Fisika adalah bahasa alam; mempelajarinya adalah cara kita merawat ciptaan-Nya.”</p>
+</footer>
+
+<!-- ================= SCRIPT: FALLBACK GAMBAR ================= -->
+<script>
+  // Jika file "cover-buku.png" atau "photo-penulis.jpg" belum ada,
+  // tampilkan placeholder agar layout tetap rapi.
+  function imgFallback(el, label){
+    el.onerror = null;
+    var w = label.indexOf('cover') > -1 ? 320 : 280;
+    var h = label.indexOf('cover') > -1 ? 440 : 280;
+    el.src = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">' +
+      '<rect width="100%" height="100%" fill="#0f2447"/>' +
+      '<rect x="8" y="8" width="'+(w-16)+'" height="'+(h-16)+'" fill="none" stroke="#17b8b8" stroke-width="2" stroke-dasharray="6 4"/>' +
+      '<text x="50%" y="47%" fill="#17b8b8" font-family="sans-serif" font-size="17" text-anchor="middle">'+label+'</text>' +
+      '<text x="50%" y="55%" fill="#9fb3d1" font-family="sans-serif" font-size="12" text-anchor="middle">Letakkan file di folder yang sama</text></svg>'
+    );
+  }
+</script>
+
+</body>
+</html>

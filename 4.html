@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4 — Sumber Energi Terbarukan: Energi Surya dan Energi Angin | Buku Fisika Kelas X Semester 2</title>
+<meta name="description" content="Materi Pertemuan 4: Sumber Energi Terbarukan (Alternatif): Energi Surya dan Energi Angin — Buku Fisika Kelas X Semester 2, Nia Kurniati, SMA IT ABI CENTER.">
+<style>
+  :root{
+    --navy:#0f2447; --navy2:#16315e; --cyan:#17b8b8; --cyan-dark:#0e8f8f;
+    --gold:#f5b942; --text:#1e2a3a; --muted:#5b6b7f; --bg:#f4f8fc; --card:#fff;
+    --radius:14px; --shadow:0 10px 30px rgba(15,36,71,.12);
+    --green:#1a9e5c; --red:#d64545;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75}
+  a{color:var(--cyan-dark);text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  h2{color:var(--navy);font-size:1.55rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--cyan);display:inline-block}
+  h3{color:var(--navy2);font-size:1.2rem;margin:30px 0 10px}
+  h4{color:var(--navy);margin:20px 0 8px}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 26px}
+  li{margin-bottom:6px}
+  strong{color:var(--navy)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,36,71,.96);backdrop-filter:blur(8px);color:#fff}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:13px 20px;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:700}
+  nav .brand span{color:var(--cyan)}
+  nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap}
+  nav ul a{font-size:.9rem;color:#cfe3f5}
+  nav ul a:hover{color:var(--cyan)}
+
+  /* HERO BAB */
+  .hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1a4a7a);color:#fff;padding:56px 0 46px;text-align:center}
+  .hero .badge{display:inline-block;background:var(--gold);color:#3a2a00;font-weight:700;padding:6px 18px;border-radius:50px;margin-bottom:16px;font-size:.9rem}
+  .hero h1{font-size:2.1rem;margin-bottom:10px}
+  .hero .sub{color:#cfe3f5;max-width:680px;margin:0 auto 24px}
+  .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 24px;border-radius:50px;font-weight:600;transition:.25s;cursor:pointer;border:none;font-size:.95rem}
+  .btn-p{background:var(--cyan);color:#04222b}
+  .btn-p:hover{background:var(--gold)}
+  .btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+
+  main{padding:40px 0 20px}
+
+  /* BOXES */
+  .box{border-radius:var(--radius);padding:22px 26px;margin:26px 0;box-shadow:var(--shadow)}
+  .box h5{font-size:1.05rem;margin-bottom:10px}
+  .box-kunci{background:#e6f7f7;border-left:6px solid var(--cyan)}
+  .box-kunci h5{color:var(--cyan-dark)}
+  .box-studi{background:#fff8e6;border-left:6px solid var(--gold)}
+  .box-studi h5{color:#9a6d00}
+  .box-refleksi{background:#eef3fb;border-left:6px solid var(--navy2)}
+  .box-refleksi h5{color:var(--navy)}
+  .box-tips{background:#eafaf1;border-left:6px solid var(--green)}
+  .box-tips h5{color:var(--green)}
+  .box-waspada{background:#fdeeee;border-left:6px solid var(--red)}
+  .box-waspada h5{color:var(--red)}
+  .box-dalil{background:#f3ecff;border-left:6px solid #7a4fd0}
+  .box-dalil h5{color:#5b2fb0}
+  .dalil-ar{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Amiri','Scheherazade New','Times New Roman',serif;color:var(--navy);margin:10px 0;line-height:2}
+  .dalil-id{font-style:italic;color:var(--muted)}
+
+  /* VIDEO */
+  .video{background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px;text-align:center;margin:26px 0}
+  .video .ph{background:#0a1a33;border:2px dashed var(--cyan);border-radius:10px;padding:40px 20px;margin:16px 0}
+  .video .ph .play{font-size:2.2rem}
+  .video a{color:var(--gold);font-weight:600}
+
+  /* TABLES */
+  .tbl{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden;margin:18px 0;font-size:.93rem}
+  .tbl th{background:var(--navy);color:#fff;padding:12px 14px;text-align:left}
+  .tbl td{padding:11px 14px;border-bottom:1px solid #e6eef6;vertical-align:top}
+  .tbl tr:nth-child(even) td{background:#f7fafd}
+  .tbl-wrap{overflow-x:auto}
+
+  /* RUMUS */
+  .rumus{background:#0f2447;color:#eaf6ff;border-radius:10px;padding:16px 22px;margin:14px 0;font-size:1.15rem;text-align:center;font-family:'Cambria Math','Times New Roman',serif}
+  .rumus small{display:block;color:#9fb3d1;font-family:'Segoe UI',sans-serif;font-size:.8rem;margin-top:6px}
+
+  /* CONTOH SOAL */
+  .contoh{background:var(--card);border:1px solid #dfe9f3;border-radius:var(--radius);padding:20px 24px;margin:16px 0;box-shadow:var(--shadow)}
+  .contoh .judul{font-weight:700;color:var(--cyan-dark);margin-bottom:8px}
+  .penyelesaian{background:#f0f7f7;border-radius:8px;padding:14px 18px;margin-top:10px}
+
+  /* FOOTER NAV */
+  .foot-nav{text-align:center;padding:34px 0;border-top:2px solid #dfe9f3;margin-top:40px;font-size:.95rem}
+
+  /* ===== UJI FORMATIF ===== */
+  .ujian{background:#0f2447;border-radius:var(--radius);color:#fff;padding:34px 28px;margin-top:60px}
+  .ujian h2{color:#fff;border:none;display:block;text-align:center;font-size:1.5rem}
+  .ujian .info{text-align:center;color:#cfe3f5;margin-bottom:22px}
+  .card-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:26px;margin:20px 0}
+  .card-form h4{margin-top:0}
+  label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #cfdbe8;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfdff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan)}
+  textarea{min-height:90px;resize:vertical}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .soal{background:#fbfdff;border:1px solid #e2ebf4;border-radius:10px;padding:16px 18px;margin:14px 0}
+  .soal .q{font-weight:600;color:var(--navy);margin-bottom:10px}
+  .opt{display:flex;gap:9px;align-items:flex-start;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .opt:hover{background:#e6f7f7}
+  .opt input{width:auto;margin-top:4px}
+  .warn{display:none;background:#fdeeee;color:var(--red);border:1px solid var(--red);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:.9rem}
+  .warn.show{display:block}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+  .btn-g{background:var(--gold);color:#3a2a00}
+  .btn-b{background:var(--cyan);color:#04222b}
+  .btn-w{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+  .btn-r{background:var(--red);color:#fff}
+  .hasil{display:none;background:#0a1a33;border:2px solid var(--cyan);border-radius:var(--radius);padding:26px;margin-top:24px;text-align:center}
+  .hasil.show{display:block}
+  .hasil .skor-besar{font-size:3.2rem;font-weight:800;color:var(--gold)}
+  .hasil .rincian{color:#cfe3f5;margin:8px 0 18px}
+  .review{text-align:left}
+  .review .r-ok{color:#7fe3a8}
+  .review .r-no{color:#ff9b9b}
+  .review div{padding:5px 0;border-bottom:1px dashed #27406b;font-size:.9rem}
+  .pill{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.8rem;font-weight:700;margin-left:6px}
+  .pill.ok{background:var(--green);color:#fff}
+  .pill.no{background:var(--red);color:#fff}
+  .pill.wait{background:var(--gold);color:#3a2a00}
+
+  @media(max-width:760px){
+    .hero h1{font-size:1.5rem}
+    .grid2{grid-template-columns:1fr}
+    .ujian{padding:22px 14px}
+    .card-form{padding:18px 14px}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <div class="brand">⚛️ FISIKA KELAS X <span>SEMESTER 2</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============ HERO BAB ============ -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">📘 BAB 1 • Pertemuan 4</span>
+    <h1>Sumber Energi Terbarukan (Alternatif): Energi Surya dan Energi Angin</h1>
+    <p class="sub">Memahami prinsip kerja panel surya (fotovoltaik) dan turbin angin, potensi kedua energi terbarukan ini di Indonesia, serta aplikasi dan tantangannya dalam transisi energi global.</p>
+    <div class="actions">
+      <a class="btn btn-o" href="3.html">← Pertemuan Sebelumnya</a>
+      <a class="btn btn-p" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-o" href="5.html">Pertemuan Selanjutnya →</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ============ PENDAHULUAN ============ -->
+<h2 id="sub1">Pendahuluan</h2>
+<p>Pada Pertemuan 3, Anda telah mempelajari bahwa dunia sedang mengalami transisi energi dari bahan bakar fosil ke sumber energi terbarukan. Dua sumber energi terbarukan yang paling menjanjikan dan paling cepat berkembang di dunia adalah <strong>energi surya (matahari)</strong> dan <strong>energi angin</strong>. Keduanya tersedia melimpah, tidak menghasilkan emisi karbon saat beroperasi, dan harganya terus menurun berkat kemajuan teknologi.</p>
+<p><strong>Energi surya</strong> adalah energi yang berasal dari radiasi matahari. Setiap jam, matahari memancarkan energi ke bumi yang cukup untuk memenuhi kebutuhan energi seluruh dunia selama satu tahun! Energi ini dapat diubah menjadi listrik menggunakan <strong>panel surya (sel fotovoltaik)</strong> atau menjadi panas menggunakan <strong>kolektor termal</strong>.</p>
+<p><strong>Energi angin</strong> adalah energi kinetik yang dimiliki oleh udara yang bergerak. Angin terjadi karena perbedaan tekanan udara yang disebabkan oleh pemanasan tidak merata permukaan bumi oleh matahari. Energi angin dapat diubah menjadi listrik menggunakan <strong>turbin angin</strong>.</p>
+<p>Pada pertemuan keempat ini, Anda akan mempelajari:</p>
+<ol>
+  <li>Prinsip kerja panel surya (efek fotovoltaik) dan faktor-faktor yang mempengaruhi efisiensinya.</li>
+  <li>Prinsip kerja turbin angin dan hukum fisika yang mendasarinya (hukum Betz).</li>
+  <li>Potensi energi surya dan angin di Indonesia — mengapa Indonesia sangat cocok untuk kedua energi ini.</li>
+  <li>Aplikasi nyata energi surya dan angin dalam kehidupan sehari-hari dan industri.</li>
+  <li>Tantangan dan solusi dalam pemanfaatan energi surya dan angin.</li>
+</ol>
+<p>Pemahaman pada pertemuan ini akan membantu Anda menjawab pertanyaan: <em>"Mengapa panel surya dan turbin angin menjadi simbol transisi energi global?"</em> — jawabannya terletak pada kelimpahan sumber daya, teknologi yang semakin matang, dan komitmen dunia untuk mengurangi emisi karbon.</p>
+
+<div class="video">
+  <h4 style="color:#fff">🎬 Video: Cara Kerja Panel Surya dan Turbin Angin</h4>
+  <p style="color:#cfe3f5">Simak video ini untuk memahami bagaimana sinar matahari diubah menjadi listrik oleh panel surya, dan bagaimana angin menggerakkan turbin untuk menghasilkan energi.</p>
+  <div class="ph"><div class="play">▶️</div>Video pembelajaran akan ditampilkan di sini<br><small>(Tempelkan iframe YouTube Anda di bagian ini)</small></div>
+  <p style="font-size:.85rem;color:#9fb3d1">Sumber: Youtube / Kanal Pendidikan<br>
+  🔍 <a href="https://www.youtube.com/results?search_query=cara+kerja+panel+surya+turbin+angin+fisika" target="_blank" rel="noopener">Cari video pendukung di YouTube</a></p>
+</div>
+
+<!-- ============ KONSEP KUNCI ============ -->
+<div class="box box-kunci">
+  <h5>🔑 Konsep Kunci</h5>
+  <ul>
+    <li><strong>Energi Surya:</strong> energi yang berasal dari radiasi matahari; dapat diubah menjadi listrik (fotovoltaik) atau panas (termal).</li>
+    <li><strong>Efek Fotovoltaik:</strong> fenomena di mana material semikonduktor (seperti silikon) menghasilkan arus listrik ketika terkena cahaya.</li>
+    <li><strong>Panel Surya (Sel Surya):</strong> alat yang mengubah energi cahaya matahari menjadi energi listrik menggunakan efek fotovoltaik.</li>
+    <li><strong>Energi Angin:</strong> energi kinetik yang dimiliki udara yang bergerak; dapat diubah menjadi listrik menggunakan turbin angin.</li>
+    <li><strong>Turbin Angin:</strong> alat yang mengubah energi kinetik angin menjadi energi mekanik (putaran rotor), lalu menjadi listrik melalui generator.</li>
+    <li><strong>Hukum Betz:</strong> batas teoretis maksimum efisiensi turbin angin adalah 59,3% — tidak semua energi kinetik angin dapat diubah menjadi energi mekanik.</li>
+    <li><strong>Intensitas Radiasi Matahari:</strong> daya matahari per satuan luas yang mencapai permukaan bumi (W/m²); rata-rata di Indonesia ~4-5 kWh/m²/hari.</li>
+  </ul>
+</div>
+
+<!-- ============ STUDI KASUS ============ -->
+<div class="box box-studi">
+  <h5>📖 Studi Kasus 1: PLTS Terapung Cirata — Kebanggaan Indonesia</h5>
+  <p>Pada tahun 2023, Indonesia meresmikan <strong>PLTS (Pembangkit Listrik Tenaga Surya) Terapung Cirata</strong> di Waduk Cirata, Jawa Barat. Dengan kapasitas <strong>192 MWp</strong>, ini adalah PLTS terapung terbesar di Asia Tenggara! Panel surya dipasang di atas permukaan air waduk, menghemat lahan dan mengurangi penguapan air.</p>
+  <p><strong>Keunggulan PLTS Terapung:</strong></p>
+  <ul>
+    <li><strong>Tidak占用 lahan:</strong> panel dipasang di atas air, tidak perlu membebaskan lahan.</li>
+    <li><strong>Efisiensi lebih tinggi:</strong> air mendinginkan panel, meningkatkan efisiensi ~10-15% dibanding panel di darat.</li>
+    <li><strong>Mengurangi penguapan:</strong> panel menutupi permukaan air, mengurangi kehilangan air waduk.</li>
+    <li><strong>Ramah lingkungan:</strong> tidak menghasilkan emisi CO₂ saat beroperasi.</li>
+  </ul>
+  <p><strong>Dampak:</strong> PLTS Cirata dapat memenuhi kebutuhan listrik ~50.000 rumah tangga dan mengurangi emisi CO₂ sekitar 214.000 ton per tahun — setara dengan menanam 3,6 juta pohon!</p>
+  <p><strong>Pelajaran:</strong> Indonesia memiliki potensi energi surya yang sangat besar (khatulistiwa, radiasi tinggi sepanjang tahun). PLTS Terapung Cirata adalah bukti bahwa energi terbarukan bukan hanya konsep teoretis, tetapi sudah menjadi kenyataan yang dapat diandalkan.</p>
+</div>
+
+<!-- ============ DALIL ============ -->
+<div class="box box-dalil">
+  <h5>🕌 Dalil Al-Qur'an &amp; Hadits: Matahari dan Angin sebagai Tanda Kekuasaan Allah</h5>
+  <p>Al-Qur'an berulang kali menyebutkan matahari dan angin sebagai tanda kekuasaan Allah SWT yang patut direnungkan. Keduanya adalah sumber energi yang Allah ciptakan untuk kehidupan manusia:</p>
+  <p class="dalil-ar">وَجَعَلْنَا سِرَاجًا وَهَّاجًا</p>
+  <p class="dalil-id">"Dan Kami jadikan pelita yang sangat terang (matahari)." (QS. An-Naba' [78]: 13)</p>
+  <p class="dalil-ar">وَهُوَ الَّذِي يُرْسِلُ الرِّيَاحَ بُشْرًا بَيْنَ يَدَيْ رَحْمَتِهِ</p>
+  <p class="dalil-id">"Dan Dialah yang mengirimkan angin sebagai pembawa berita gembira sebelum kedatangan rahmat-Nya (hujan)." (QS. Al-Furqān [25]: 48)</p>
+  <p class="dalil-ar">اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَأَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَكُمْ ۖ وَسَخَّرَ لَكُمُ الْفُلْكَ لِتَجْرِيَ فِي الْبَحْرِ بِأَمْرِهِ ۖ وَسَخَّرَ لَكُمُ الْأَنْهَارَ ﴿٣٢﴾ وَسَخَّرَ لَكُمُ الشَّمْسَ وَالْقَمَرَ دَائِبَيْنِ ۖ وَسَخَّرَ لَكُمُ اللَّيْلَ وَالنَّهَارَ</p>
+  <p class="dalil-id">"Allah-lah yang telah menciptakan langit dan bumi dan menurunkan air hujan dari langit, kemudian Dia mengeluarkan dengan air hujan itu berbagai buah-buahan menjadi rezeki untukmu; dan Dia telah menundukkan bahtera bagimu supaya bahtera itu berlayar di lautan dengan kehendak-Nya, dan Dia telah menundukkan (pula) bagimu sungai-sungai. Dan Dia telah menundukkan (pula) bagimu matahari dan bulan yang terus-menerus beredar (dalam orbitnya); dan telah menundukkan bagimu malam dan siang." (QS. Ibrāhīm [14]: 32-33)</p>
+  <p>📜 Rasulullah ﷺ bersabda: <em>"Sesungguhnya matahari dan bulan adalah dua tanda kekuasaan Allah. Keduanya tidak mengalami gerhana karena kematian atau kehidupan seseorang. Apabila kalian melihatnya, maka berdoalah kepada Allah dan shalatlah hingga matahari terlihat kembali."</em> (HR. Bukhari no. 1040 &amp; Muslim no. 901).</p>
+  <p><strong>Refleksi:</strong> matahari dan angin adalah nikmat Allah yang luar biasa. Mengembangkan teknologi untuk memanfaatkan keduanya adalah bentuk syukur dan upaya menjaga amanah sebagai <em>khalifah</em> di bumi. Energi surya dan angin adalah solusi untuk mengurangi ketergantungan pada bahan bakar fosil yang merusak keseimbangan alam (<em>mīzān</em>).</p>
+</div>
+
+<!-- ============ 4.1 ============ -->
+<h2>4.1 Energi Surya: Prinsip Kerja dan Aplikasi</h2>
+<p><strong>Energi surya</strong> adalah energi yang berasal dari radiasi elektromagnetik matahari. Matahari adalah bola raksasa berisi gas hidrogen dan helium yang mengalami reaksi fusi nuklir di intinya, menghasilkan energi luar biasa yang dipancarkan ke segala arah — termasuk ke bumi.</p>
+
+<h3>4.1.1 Prinsip Kerja Panel Surya (Efek Fotovoltaik)</h3>
+<p>Panel surya (sel fotovoltaik) bekerja berdasarkan <strong>efek fotovoltaik</strong>: ketika foton (partikel cahaya) menumbuk material semikonduktor (biasanya silikon), energi foton dilepaskan ke elektron dalam material, menyebabkan elektron terlepas dan mengalir sebagai arus listrik.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Komponen Panel Surya</th><th>Fungsi</th></tr>
+  <tr><td>Sel Surya (Solar Cell)</td><td>Unit terkecil yang mengubah cahaya menjadi listrik (terbuat dari silikon)</td></tr>
+  <tr><td>Modul Surya</td><td>Kumpulan sel surya yang dirangkai (biasanya 60-72 sel per modul)</td></tr>
+  <tr><td>Panel Surya</td><td>Kumpulan modul yang dipasang bersama untuk menghasilkan daya besar</td></tr>
+  <tr><td>Inverter</td><td>Mengubah arus searah (DC) dari panel menjadi arus bolak-balik (AC) untuk rumah/industri</td></tr>
+  <tr><td>Baterai (opsional)</td><td>Menyimpan listrik untuk digunakan saat malam atau mendung</td></tr>
+  <tr><td>Charge Controller</td><td>Mengatur pengisian baterai agar tidak overcharge</td></tr>
+</table></div>
+
+<h3>4.1.2 Faktor yang Mempengaruhi Efisiensi Panel Surya</h3>
+<p>Efisiensi panel surya adalah persentase energi cahaya yang berhasil diubah menjadi listrik. Panel surya komersial saat ini memiliki efisiensi 15-22%. Faktor yang mempengaruhi:</p>
+<ul>
+  <li><strong>Intensitas cahaya:</strong> makin terang sinar matahari, makin besar listrik yang dihasilkan.</li>
+  <li><strong>Sudut datang cahaya:</strong> panel harus menghadap matahari secara tegak lurus untuk hasil optimal.</li>
+  <li><strong>Suhu:</strong> panel surya bekerja lebih efisien pada suhu rendah (panas berlebih justru menurunkan efisiensi).</li>
+  <li><strong>Naungan (shading):</strong> bayangan dari pohon, bangunan, atau awan mengurangi output.</li>
+  <li><strong>Debu dan kotoran:</strong> menutupi permukaan panel, mengurangi cahaya yang masuk.</li>
+  <li><strong>Jenis material:</strong> monokristalin (efisiensi tinggi, mahal), polikristalin (efisiensi sedang, harga menengah), thin-film (efisiensi rendah, murah, fleksibel).</li>
+</ul>
+
+<div class="rumus">P = E × A × η<small>P = daya keluaran panel (W), E = intensitas radiasi matahari (W/m²), A = luas panel (m²), η = efisiensi panel (dalam desimal)</small></div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 1 — Daya Panel Surya</div>
+  <p>Sebuah panel surya seluas 2 m² dengan efisiensi 18% dipasang di daerah dengan intensitas radiasi matahari 800 W/m². Berapa daya listrik yang dihasilkan panel tersebut?</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> A = 2 m²; η = 18% = 0,18; E = 800 W/m²<br>
+    <strong>Jawab:</strong> P = E × A × η = 800 × 2 × 0,18 = <strong>288 W</strong><br>
+    <em>Panel ini dapat menghasilkan 288 watt daya listrik — cukup untuk menyalakan 3-4 lampu LED 60W.</em>
+  </div>
+</div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 2 — Energi yang Dihasilkan dalam Sehari</div>
+  <p>Panel surya pada Contoh Soal 1 menerima sinar matahari efektif selama 5 jam per hari. Berapa energi listrik (dalam kWh) yang dihasilkan panel tersebut dalam satu hari?</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> P = 288 W = 0,288 kW; t = 5 jam<br>
+    <strong>Jawab:</strong> E = P × t = 0,288 × 5 = <strong>1,44 kWh/hari</strong><br>
+    <em>Dalam satu bulan (30 hari): 1,44 × 30 = 43,2 kWh — cukup untuk kebutuhan dasar rumah kecil.</em>
+  </div>
+</div>
+
+<h3>4.1.3 Aplikasi Energi Surya</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Aplikasi</th><th>Deskripsi</th></tr>
+  <tr><td>PLTS Atap (Rooftop Solar)</td><td>Panel surya dipasang di atap rumah/bangunan untuk mengurangi tagihan listrik</td></tr>
+  <tr><td>PLTS Terapung</td><td>Panel surya dipasang di atas permukaan air (waduk, danau, laut)</td></tr>
+  <tr><td>PLTS Skala Utilitas</td><td>Pembangkit listrik tenaga surya besar yang terhubung ke jaringan listrik nasional</td></tr>
+  <tr><td>Solar Water Heater</td><td>Pemanas air tenaga surya untuk rumah tangga dan industri</td></tr>
+  <tr><td>Lampu Penerangan Jalan Umum (PJU) Surya</td><td>Lampu jalan dengan panel surya dan baterai, tidak perlu kabel listrik</td></tr>
+  <tr><td>Solar Pump</td><td>Pompa air tenaga surya untuk irigasi pertanian dan air bersih</td></tr>
+  <tr><td>Solar Charger</td><td>Charger portabel untuk HP, laptop, dan perangkat elektronik</td></tr>
+  <tr><td>Solar Car/Solar Boat</td><td>Kendaraan yang ditenagai panel surya (masih dalam pengembangan)</td></tr>
+</table></div>
+
+<!-- ============ 4.2 ============ -->
+<h2>4.2 Energi Angin: Prinsip Kerja dan Aplikasi</h2>
+<p><strong>Energi angin</strong> adalah energi kinetik yang dimiliki oleh udara yang bergerak. Angin terjadi karena perbedaan tekanan udara di berbagai wilayah, yang disebabkan oleh pemanasan tidak merata permukaan bumi oleh matahari. Daerah yang lebih panas (udara naik, tekanan rendah) akan menarik udara dari daerah yang lebih dingin (tekanan tinggi) — terjadilah angin.</p>
+
+<h3>4.2.1 Prinsip Kerja Turbin Angin</h3>
+<p>Turbin angin bekerja dengan cara: angin menggerakkan bilah (blade) turbin → rotor berputar → poros utama memutar generator → generator menghasilkan listrik. Proses ini mengubah <strong>energi kinetik angin → energi mekanik (putaran) → energi listrik</strong>.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Komponen Turbin Angin</th><th>Fungsi</th></tr>
+  <tr><td>Bilah (Blade)</td><td>Menangkap energi kinetik angin dan mengubahnya menjadi putaran rotor</td></tr>
+  <tr><td>Rotor</td><td>Bagian yang berputar ketika bilah tertiup angin</td></tr>
+  <tr><td>Poros Utama (Main Shaft)</td><td>Menghubungkan rotor dengan gearbox/generator</td></tr>
+  <tr><td>Gearbox (opsional)</td><td>Meningkatkan kecepatan putaran untuk generator</td></tr>
+  <tr><td>Generator</td><td>Mengubah energi mekanik (putaran) menjadi energi listrik</td></tr>
+  <tr><td>Menara (Tower)</td><td>Menopang turbin agar berada di ketinggian dengan angin lebih kencang</td></tr>
+  <tr><td>Nacelle</td><td>Rumah mesin yang berisi gearbox, generator, dan sistem kontrol</td></tr>
+  <tr><td>Anemometer</td><td>Mengukur kecepatan angin untuk optimasi operasi</td></tr>
+</table></div>
+
+<h3>4.2.2 Hukum Betz dan Daya Turbin Angin</h3>
+<p>Pada tahun 1919, fisikawan Jerman <strong>Albert Betz</strong> membuktikan bahwa <strong>tidak mungkin</strong> turbin angin mengubah 100% energi kinetik angin menjadi energi mekanik. Batas teoretis maksimumnya adalah <strong>59,3%</strong> — dikenal sebagai <strong>Batas Betz (Betz Limit)</strong>.</p>
+<p>Alasannya: jika turbin mengambil 100% energi angin, udara akan berhenti total di belakang turbin, menghalangi angin baru untuk masuk. Harus ada sisa energi kinetik agar udara terus mengalir.</p>
+
+<div class="rumus">P = ½ × ρ × A × v³ × C<sub>p</sub><small>P = daya turbin (W), ρ = densitas udara (~1,225 kg/m³ di permukaan laut), A = luas sapuan bilah (m²), v = kecepatan angin (m/s), C<sub>p</sub> = koefisien daya (maks 0,593 menurut Betz)</small></div>
+
+<p><strong>Catatan penting:</strong> daya turbin angin sebanding dengan <strong>pangkat tiga kecepatan angin (v³)</strong>. Artinya, jika kecepatan angin 2× lipat, daya yang dihasilkan menjadi <strong>8× lipat</strong>! Inilah mengapa turbin angin dipasang di tempat dengan angin kencang dan di menara tinggi.</p>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 3 — Daya Turbin Angin</div>
+  <p>Sebuah turbin angin memiliki bilah dengan panjang 20 m (jari-jari sapuan = 20 m). Kecepatan angin di lokasi tersebut 8 m/s. Jika koefisien daya turbin 0,4 dan densitas udara 1,225 kg/m³, berapa daya yang dihasilkan turbin?</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> r = 20 m → A = π × r² = 3,14 × 20² = 1.256 m²; v = 8 m/s; C<sub>p</sub> = 0,4; ρ = 1,225 kg/m³<br>
+    <strong>Jawab:</strong> P = ½ × ρ × A × v³ × C<sub>p</sub><br>
+    P = ½ × 1,225 × 1.256 × 8³ × 0,4<br>
+    P = 0,5 × 1,225 × 1.256 × 512 × 0,4<br>
+    P ≈ <strong>157.600 W ≈ 158 kW</strong><br>
+    <em>Turbin ini dapat menghasilkan ~158 kW — cukup untuk ~50-60 rumah tangga.</em>
+  </div>
+</div>
+
+<div class="contoh">
+  <div class="judul">✏️ Contoh Soal 4 — Pengaruh Kecepatan Angin</div>
+  <p>Pada Contoh Soal 3, jika kecepatan angin meningkat dari 8 m/s menjadi 12 m/s (1,5× lipat), berapa daya baru yang dihasilkan? Bandingkan dengan daya awal!</p>
+  <div class="penyelesaian">
+    <strong>Diketahui:</strong> v baru = 12 m/s = 1,5 × v lama<br>
+    Karena P ∝ v³, maka P baru = (1,5)³ × P lama = 3,375 × 158 kW ≈ <strong>533 kW</strong><br>
+    <em>Peningkatan kecepatan angin 50% menghasilkan daya 3,375× lipat! Inilah mengapa lokasi berangin kencang sangat ideal untuk turbin angin.</em>
+  </div>
+</div>
+
+<h3>4.2.3 Jenis Turbin Angin</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Turbin</th><th>Ciri Khas</th><th>Keunggulan</th><th>Kekurangan</th></tr>
+  <tr><td>Horizontal Axis Wind Turbine (HAWT)</td><td>Poros rotor horizontal (sejajar tanah), seperti kincir angin tradisional</td><td>Efisiensi tinggi, teknologi matang, paling umum digunakan</td><td>Perlu menara tinggi, sensitif terhadap arah angin</td></tr>
+  <tr><td>Vertical Axis Wind Turbine (VAWT)</td><td>Poros rotor vertikal (tegak lurus tanah), seperti pengaduk telur</td><td>Tidak peduli arah angin, lebih rendah, cocok untuk perkotaan</td><td>Efisiensi lebih rendah, teknologi kurang matang</td></tr>
+</table></div>
+
+<h3>4.2.4 Aplikasi Energi Angin</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Aplikasi</th><th>Deskripsi</th></tr>
+  <tr><td>PLTB (Pembangkit Listrik Tenaga Bayu) Skala Utilitas</td><td>Kumpulan turbin angin besar (wind farm) yang terhubung ke jaringan listrik nasional</td></tr>
+  <tr><td>Turbin Angin Offshore</td><td>Turbin angin yang dipasang di laut — angin lebih kencang dan stabil, tidak占用 lahan</td></tr>
+  <tr><td>Turbin Angin Skala Kecil (Rumah Tangga)</td><td>Turbin kecil untuk rumah/peternakan di daerah berangin</td></tr>
+  <tr><td>Pompa Angin</td><td>Turbin angin mekanik untuk memompa air (irigasi, air minum ternak)</td></tr>
+  <tr><td>Hybrid System</td><td>Kombinasi panel surya + turbin angin + baterai untuk pasokan listrik 24 jam</td></tr>
+</table></div>
+
+<!-- ============ 4.3 ============ -->
+<h2>4.3 Potensi Energi Surya dan Angin di Indonesia</h2>
+<p>Indonesia adalah negara khatulistiwa dengan potensi energi terbarukan yang sangat besar, termasuk energi surya dan angin.</p>
+
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Jenis Energi</th><th>Potensi Indonesia</th><th>Pemanfaatan Saat Ini</th><th>Lokasi Potensial</th></tr>
+  <tr><td>Energi Surya</td><td>~207,8 GW (radiasi 4-5 kWh/m²/hari, 12 jam sinar matahari/hari)</td><td>&lt; 0,5 GW (sangat kecil)</td><td>Seluruh Indonesia (terutama NTT, NTB, Sulawesi, Papua)</td></tr>
+  <tr><td>Energi Angin</td><td>~154 GW (kecepatan angin rata-rata 3-6 m/s, beberapa lokasi &gt; 7 m/s)</td><td>&lt; 0,2 GW</td><td>Sulawesi Selatan (Sidrap, Jeneponto), NTT, Jawa Timur, Sumatera Barat</td></tr>
+</table></div>
+
+<h3>4.3.1 Contoh PLTS dan PLTB di Indonesia</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Nama Pembangkit</th><th>Jenis</th><th>Lokasi</th><th>Kapasitas</th><th>Tahun Beroperasi</th></tr>
+  <tr><td>PLTS Terapung Cirata</td><td>PLTS Terapung</td><td>Jawa Barat</td><td>192 MWp</td><td>2023</td></tr>
+  <tr><td>PLTS Likupang</td><td>PLTS Atap + Ground-mounted</td><td>Sulawesi Utara</td><td>10 MWp</td><td>2022</td></tr>
+  <tr><td>PLTB Sidrap</td><td>PLTB</td><td>Sulawesi Selatan</td><td>75 MW</td><td>2018</td></tr>
+  <tr><td>PLTB Jeneponto</td><td>PLTB</td><td>Sulawesi Selatan</td><td>72 MW</td><td>2020</td></tr>
+  <tr><td>PLTB Tolo</td><td>PLTB</td><td>Sulawesi Selatan</td><td>75 MW</td><td>2021</td></tr>
+</table></div>
+
+<!-- ============ 4.4 ============ -->
+<h2>4.4 Tantangan dan Solusi Energi Surya & Angin</h2>
+
+<h3>4.4.1 Tantangan</h3>
+<div class="tbl-wrap"><table class="tbl">
+  <tr><th>Tantangan</th><th>Energi Surya</th><th>Energi Angin</th></tr>
+  <tr><td>Intermittency (tidak terus-menerus)</td><td>Tidak menghasilkan listrik saat malam/mendung</td><td>Tidak menghasilkan listrik saat angin tenang</td></tr>
+  <tr><td>Biaya investasi awal</td><td>Panel surya + inverter + baterai masih mahal</td><td>Turbin angin + menara + instalasi mahal</td></tr>
+  <tr><td>Lahan</td><td>PLTS skala besar butuh lahan luas</td><td>PLTB butuh area luas (tapi lahan di bawahnya bisa untuk pertanian)</td></tr>
+  <tr><td>Efisiensi</td><td>15-22% (masih bisa ditingkatkan)</td><td>35-50% (terbatas Hukum Betz)</td></tr>
+  <tr><td>Dampak lingkungan</td><td>Produksi panel surya menghasilkan limbah kimia</td><td>Turbin angin dapat membahayakan burung/kelelawar, kebisingan</td></tr>
+  <tr><td>Infrastruktur</td><td>Perlu inverter, baterai, sistem monitoring</td><td>Perlu jaringan transmisi dari lokasi terpencil</td></tr>
+</table></div>
+
+<h3>4.4.2 Solusi</h3>
+<ul>
+  <li><strong>Baterai penyimpanan (Energy Storage):</strong> menyimpan listrik saat produksi berlebih untuk digunakan saat produksi rendah.</li>
+  <li><strong>Hybrid system:</strong> kombinasi panel surya + turbin angin + diesel/baterai untuk pasokan 24 jam.</li>
+  <li><strong>Smart grid:</strong> jaringan listrik pintar yang mengatur distribusi energi dari berbagai sumber.</li>
+  <li><strong>Penelitian material:</strong> panel surya perovskite (efisiensi &gt; 25%), turbin angin floating offshore.</li>
+  <li><strong>Kebijakan pemerintah:</strong> subsidi, feed-in tariff, tax incentive untuk investasi energi terbarukan.</li>
+  <li><strong>Edukasi masyarakat:</strong> meningkatkan kesadaran tentang manfaat energi terbarukan.</li>
+</ul>
+
+<div class="box box-waspada">
+  <h5>⚠️ Miskonsepsi yang Sering Terjadi</h5>
+  <ul>
+    <li><strong>"Panel surya tidak bisa dipakai di Indonesia karena sering hujan."</strong> Salah — panel surya tetap menghasilkan listrik dari cahaya (bukan panas), dan Indonesia memiliki radiasi matahari tinggi sepanjang tahun. Saat mendung, output berkurang tapi tidak nol.</li>
+    <li><strong>"Turbin angin hanya cocok di negara empat musim."</strong> Salah — Indonesia memiliki banyak lokasi berangin kencang (Sulawesi, NTT, pesisir) yang sangat cocok untuk PLTB.</li>
+    <li><strong>"Panel surya mahal dan tidak worth it."</strong> Tidak lagi — harga panel surya turun &gt; 90% sejak 2010. Dalam 5-7 tahun, penghematan tagihan listrik sudah menutupi biaya investasi.</li>
+    <li><strong>"Energi surya dan angin tidak bisa diandalkan untuk pasokan listrik besar."</strong> Salah — dengan sistem baterai dan hybrid, energi terbarukan dapat menjadi sumber listrik utama (contoh: PLTS Terapung Cirata 192 MWp).</li>
+  </ul>
+</div>
+
+<div class="box box-tips">
+  <h5>💡 Tips Memanfaatkan Energi Surya di Rumah</h5>
+  <ul>
+    <li>Pasang <strong>PLTS atap (rooftop solar)</strong> dengan sistem <em>net metering</em> — kelebihan listrik bisa dijual ke PLN.</li>
+    <li>Gunakan <strong>solar water heater</strong> untuk air panas — hemat listrik/gas.</li>
+    <li>Pasang <strong>lampu taman tenaga surya</strong> — tidak perlu kabel, otomatis menyala malam hari.</li>
+    <li>Gunakan <strong>solar charger portabel</strong> untuk camping atau darurat.</li>
+    <li>Pilih panel surya dengan <strong>garansi 25 tahun</strong> dan efisiensi &gt; 18%.</li>
+    <li>Bersihkan panel surya secara berkala (2-3 bulan sekali) dari debu dan kotoran.</li>
+  </ul>
+</div>
+
+<h3>🧪 Aktivitas: Percobaan Sederhana "Mini Panel Surya"</h3>
+<div class="box box-refleksi">
+  <h5>Aktivitas Kelompok</h5>
+  <p><strong>Alat:</strong> 1 mini panel surya (5V, bisa dibeli online ~Rp 20.000), 1 motor DC kecil, 1 baling-baling plastik, kabel, voltmeter/multimeter, lampu LED kecil.</p>
+  <p><strong>Langkah:</strong> (1) Hubungkan panel surya ke motor DC + baling-baling; (2) letakkan panel di bawah sinar matahari langsung; (3) amati putaran baling-baling; (4) ukur tegangan (V) dan arus (A) dengan multimeter; (5) hitung daya: P = V × I; (6) tutup panel sebagian dengan kertas — amati perubahan putaran dan daya; (7) miringkan panel — amati pengaruh sudut terhadap daya.</p>
+  <p><strong>Analisis:</strong> Bagaimana intensitas cahaya dan sudut panel mempengaruhi daya yang dihasilkan? Hubungkan dengan rumus P = E × A × η!</p>
+  <p><strong>Tabel data:</strong> isilah — Kondisi (terang matahari / mendung / tertutup sebagian) | Tegangan (V) | Arus (A) | Daya (W) | Kecepatan putar baling-baling (cepat/sedang/lambat).</p>
+</div>
+
+<!-- ============ KESIMPULAN ============ -->
+<h2>Kesimpulan</h2>
+<ol>
+  <li><strong>Energi surya</strong> adalah energi dari radiasi matahari yang dapat diubah menjadi listrik menggunakan panel surya (efek fotovoltaik) atau menjadi panas menggunakan kolektor termal.</li>
+  <li>Panel surya bekerja berdasarkan <strong>efek fotovoltaik</strong>: foton cahaya melepaskan elektron dalam material semikonduktor (silikon), menghasilkan arus listrik.</li>
+  <li>Efisiensi panel surya dipengaruhi oleh intensitas cahaya, sudut datang, suhu, naungan, debu, dan jenis material. Rumus daya: P = E × A × η.</li>
+  <li><strong>Energi angin</strong> adalah energi kinetik udara bergerak yang dapat diubah menjadi listrik menggunakan turbin angin.</li>
+  <li>Turbin angin mengubah energi kinetik angin → energi mekanik (putaran rotor) → energi listrik (generator). Daya turbin: P = ½ × ρ × A × v³ × C<sub>p</sub>.</li>
+  <li><strong>Hukum Betz</strong> menyatakan batas maksimum efisiensi turbin angin adalah 59,3% — tidak semua energi kinetik angin dapat diubah menjadi energi mekanik.</li>
+  <li>Daya turbin angin sebanding dengan <strong>pangkat tiga kecepatan angin (v³)</strong> — peningkatan kecil kecepatan angin menghasilkan peningkatan besar daya.</li>
+  <li>Indonesia memiliki potensi energi surya ~207,8 GW dan energi angin ~154 GW, tetapi pemanfaatannya masih sangat kecil (&lt; 1%).</li>
+  <li>Tantangan utama energi surya dan angin adalah <strong>intermittency</strong> (tidak terus-menerus), biaya investasi awal, dan kebutuhan lahan. Solusinya: baterai penyimpanan, hybrid system, smart grid, dan kebijakan pemerintah.</li>
+  <li>Secara spiritual, matahari dan angin adalah tanda kekuasaan Allah (QS. An-Naba': 13, QS. Al-Furqān: 25: 48, QS. Ibrāhīm: 14: 32-33) — memanfaatkannya secara bijak adalah bentuk syukur dan menjaga <em>mīzān</em> alam.</li>
+</ol>
+
+<!-- ============ PUSTAKA ============ -->
+<h2>📚 Daftar Pustaka</h2>
+<ul>
+  <li>Badan Pusat Statistik. (2024). <em>Statistik Energi Indonesia 2024</em>. Jakarta: BPS.</li>
+  <li>Giancoli, D. C. (2014). <em>Physics: Principles with Applications</em> (7th ed.). Pearson Education.</li>
+  <li>International Renewable Energy Agency (IRENA). (2024). <em>Renewable Power Generation Costs in 2023</em>. Abu Dhabi: IRENA.</li>
+  <li>Kanginan, M. (2021). <em>Fisika untuk SMA/MA Kelas X</em>. Jakarta: Erlangga.</li>
+  <li>Kementerian ESDM. (2024). <em>Rencana Umum Energi Nasional (RUEN) dan Statistik Energi Terbarukan</em>. Jakarta: Kementerian ESDM RI.</li>
+  <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2022). <em>Buku Panduan Guru &amp; Siswa: Ilmu Pengetahuan Alam (Fisika) Fase E</em>. Jakarta: Kemdikbudristek.</li>
+  <li>Serway, R. A., &amp; Jewett, J. W. (2018). <em>Physics for Scientists and Engineers</em> (10th ed.). Cengage Learning.</li>
+  <li>Tim MGMP Fisika. (2023). <em>Modul Ajar Fisika Fase E Kurikulum Merdeka</em>. Jakarta: Pusat Kurikulum dan Pembelajaran.</li>
+  <li>Twidell, J., &amp; Weir, T. (2015). <em>Renewable Energy Resources</em> (3rd ed.). Routledge.</li>
+</ul>
+
+<div class="foot-nav">
+  <a href="3.html">← Pertemuan 3: Sumber Energi dan Perkembangan Penggunaannya</a> | <a href="#top">↑ Ke Atas</a> | <a href="5.html">Pertemuan 5: Energi Air & Geotermal →</a>
+</div>
+
+<!-- ============ UJI FORMATIF ============ -->
+<div class="ujian">
+  <h2>📋 Uji Formatif — Pertemuan 4</h2>
+  <p class="info">
+    ⚛️ Sumber Energi Terbarukan (Alternatif): Energi Surya dan Energi Angin<br>
+    📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal — dinilai guru)<br>
+    ⚠️ Lengkapi semua data dan jawaban sebelum mengirim!
+  </p>
+
+  <div class="card-form">
+    <h4>👤 Data Peserta Didik</h4>
+    <div class="grid2">
+      <div><label>Nama Lengkap *</label><input type="text" id="dNama" placeholder="cth: Ahmad Fauzan"></div>
+      <div><label>NIS / NISN *</label><input type="text" id="dNIS" placeholder="Nomor induk siswa"></div>
+      <div><label>Kelas *</label>
+        <select id="dKelas">
+          <option value="">— Pilih Kelas —</option>
+          <option>X-1</option><option>X-2</option><option>X-3</option>
+          <option>X-4</option><option>X-5</option><option>X-6</option>
+        </select>
+      </div>
+      <div><label>No. Absen *</label><input type="number" id="dAbsen" min="1" placeholder="cth: 12"></div>
+      <div><label>Semester</label><input type="text" value="2 (Genap) — Fase E" readonly></div>
+      <div><label>Tanggal Ujian *</label><input type="date" id="dTanggal"></div>
+    </div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:10px">🏫 Sekolah: SMA IT ABI CENTER &nbsp;•&nbsp; 📖 Buku: Fisika Kelas X Semester 2 &nbsp;•&nbsp; 👩‍🏫 Guru: Nia Kurniati</p>
+  </div>
+
+  <div class="warn" id="warnBox"></div>
+
+  <div class="card-form">
+    <h4>🅰️ Bagian A — Pilihan Ganda</h4>
+    <div class="soal"><div class="q">1. Prinsip kerja panel surya dalam mengubah cahaya menjadi listrik disebut…</div>
+      <label class="opt"><input type="radio" name="q1" value="1"><span>a. Efek termoelektrik</span></label>
+      <label class="opt"><input type="radio" name="q1" value="2"><span>b. Efek fotovoltaik</span></label>
+      <label class="opt"><input type="radio" name="q1" value="3"><span>c. Efek elektromagnetik</span></label>
+      <label class="opt"><input type="radio" name="q1" value="4"><span>d. Efek piezoelektrik</span></label></div>
+    <div class="soal"><div class="q">2. Material semikonduktor yang paling umum digunakan dalam sel surya adalah…</div>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>a. Tembaga</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>b. Besi</span></label>
+      <label class="opt"><input type="radio" name="q2" value="3"><span>c. Silikon</span></label>
+      <label class="opt"><input type="radio" name="q2" value="4"><span>d. Aluminium</span></label></div>
+    <div class="soal"><div class="q">3. Sebuah panel surya seluas 2 m² dengan efisiensi 20% menerima radiasi matahari 1000 W/m². Daya yang dihasilkan adalah…</div>
+      <label class="opt"><input type="radio" name="q3" value="1"><span>a. 200 W</span></label>
+      <label class="opt"><input type="radio" name="q3" value="2"><span>b. 400 W</span></label>
+      <label class="opt"><input type="radio" name="q3" value="3"><span>c. 500 W</span></label>
+      <label class="opt"><input type="radio" name="q3" value="4"><span>d. 1000 W</span></label></div>
+    <div class="soal"><div class="q">4. Menurut Hukum Betz, efisiensi maksimum turbin angin adalah…</div>
+      <label class="opt"><input type="radio" name="q4" value="1"><span>a. 25,9%</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2"><span>b. 59,3%</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3"><span>c. 75,0%</span></label>
+      <label class="opt"><input type="radio" name="q4" value="4"><span>d. 100%</span></label></div>
+    <div class="soal"><div class="q">5. Jika kecepatan angin meningkat 2 kali lipat, daya yang dihasilkan turbin angin menjadi…</div>
+      <label class="opt"><input type="radio" name="q5" value="1"><span>a. 2 kali lipat</span></label>
+      <label class="opt"><input type="radio" name="q5" value="2"><span>b. 4 kali lipat</span></label>
+      <label class="opt"><input type="radio" name="q5" value="3"><span>c. 6 kali lipat</span></label>
+      <label class="opt"><input type="radio" name="q5" value="4"><span>d. 8 kali lipat</span></label></div>
+    <div class="soal"><div class="q">6. PLTS Terapung Cirata di Jawa Barat memiliki kapasitas…</div>
+      <label class="opt"><input type="radio" name="q6" value="1"><span>a. 50 MWp</span></label>
+      <label class="opt"><input type="radio" name="q6" value="2"><span>b. 100 MWp</span></label>
+      <label class="opt"><input type="radio" name="q6" value="3"><span>c. 192 MWp</span></label>
+      <label class="opt"><input type="radio" name="q6" value="4"><span>d. 500 MWp</span></label></div>
+    <div class="soal"><div class="q">7. Keunggulan PLTS Terapung dibanding PLTS di darat adalah…</div>
+      <label class="opt"><input type="radio" name="q7" value="1"><span>a. Lebih murah biaya pembangunannya</span></label>
+      <label class="opt"><input type="radio" name="q7" value="2"><span>b. Tidak占用 lahan dan efisiensi lebih tinggi karena pendinginan air</span></label>
+      <label class="opt"><input type="radio" name="q7" value="3"><span>c. Tidak perlu inverter</span></label>
+      <label class="opt"><input type="radio" name="q7" value="4"><span>d. Bisa bekerja tanpa sinar matahari</span></label></div>
+    <div class="soal"><div class="q">8. Jenis turbin angin yang paling umum digunakan dalam PLTB skala besar adalah…</div>
+      <label class="opt"><input type="radio" name="q8" value="1"><span>a. Vertical Axis Wind Turbine (VAWT)</span></label>
+      <label class="opt"><input type="radio" name="q8" value="2"><span>b. Horizontal Axis Wind Turbine (HAWT)</span></label>
+      <label class="opt"><input type="radio" name="q8" value="3"><span>c. Savonius Turbine</span></label>
+      <label class="opt"><input type="radio" name="q8" value="4"><span>d. Darrieus Turbine</span></label></div>
+    <div class="soal"><div class="q">9. Tantangan utama energi surya dan angin adalah…</div>
+      <label class="opt"><input type="radio" name="q9" value="1"><span>a. Menghasilkan emisi CO₂ tinggi</span></label>
+      <label class="opt"><input type="radio" name="q9" value="2"><span>b. Intermittency (tidak terus-menerus tergantung cuaca)</span></label>
+      <label class="opt"><input type="radio" name="q9" value="3"><span>c. Sumber daya akan habis dalam 50 tahun</span></label>
+      <label class="opt"><input type="radio" name="q9" value="4"><span>d. Hanya bisa digunakan di negara maju</span></label></div>
+    <div class="soal"><div class="q">10. Ayat Al-Qur'an yang menyebutkan matahari sebagai "pelita yang sangat terang" adalah…</div>
+      <label class="opt"><input type="radio" name="q10" value="1"><span>a. QS. Al-Baqarah: 255</span></label>
+      <label class="opt"><input type="radio" name="q10" value="2"><span>b. QS. An-Naba': 13</span></label>
+      <label class="opt"><input type="radio" name="q10" value="3"><span>c. QS. Al-Ikhlas: 1</span></label>
+      <label class="opt"><input type="radio" name="q10" value="4"><span>d. QS. Al-Fatihah: 1</span></label></div>
+  </div>
+
+  <div class="card-form">
+    <h4>🅱️ Bagian B — Essay <span class="pill wait">dinilai guru</span></h4>
+    <p style="font-size:.88rem;color:var(--muted)">Jawab dengan uraian lengkap. Jawaban Anda akan terkirim ke email guru untuk dinilai (skor maks. 100).</p>
+    <div class="soal"><div class="q">1. Jelaskan prinsip kerja panel surya (efek fotovoltaik) dengan bahasa Anda sendiri! Sebutkan komponen-komponen utama sistem panel surya dan fungsinya masing-masing!</div>
+      <textarea id="e1" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">2. Sebuah panel surya seluas 1,5 m² dengan efisiensi 17% dipasang di daerah dengan intensitas radiasi 900 W/m². Panel menerima sinar matahari efektif 6 jam/hari. Hitung: (a) daya panel (W), (b) energi yang dihasilkan per hari (kWh), (c) energi per bulan (30 hari)!</div>
+      <textarea id="e2" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">3. Jelaskan prinsip kerja turbin angin dan Hukum Betz! Mengapa turbin angin tidak dapat mengubah 100% energi kinetik angin menjadi energi listrik? Berikan analogi sederhana untuk menjelaskan konsep ini!</div>
+      <textarea id="e3" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">4. Bandingkan energi surya dan energi angin dari segi: prinsip kerja, potensi di Indonesia, keunggulan, kekurangan, dan aplikasi nyata! Mengapa kombinasi keduanya (hybrid system) sering menjadi solusi terbaik?</div>
+      <textarea id="e4" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+    <div class="soal"><div class="q">5. Kaitkan pemanfaatan energi surya dan angin dengan QS. An-Naba': 13 (matahari sebagai pelita) dan QS. Ibrāhīm: 14: 32-33 (matahari dan bulan ditundukkan untuk manusia)! Jelaskan, sebagai pelajar Muslim, 4 tindakan nyata yang dapat Anda lakukan untuk mendukung penggunaan energi terbarukan di rumah dan sekolah!</div>
+      <textarea id="e5" placeholder="Tulis jawaban Anda di sini..."></textarea></div>
+  </div>
+
+  <div class="hasil" id="hasilPanel">
+    <h4 style="color:var(--gold)">📊 Hasil Uji Formatif</h4>
+    <div class="skor-besar" id="skorBesar">0</div>
+    <div class="rincian" id="skorRincian">Bagian A (PG): 0/100 | Bagian B (Essay): dinilai guru</div>
+    <div class="review" id="reviewPG"></div>
+    <p style="font-size:.85rem;color:#9fb3d1;margin-top:14px">✉️ Jawaban &amp; skor telah terkirim ke email guru (nianiakur12@gmail.com).</p>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn btn-g" onclick="kirimJawaban()">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button>
+    <button class="btn btn-b" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+    <button class="btn btn-b" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+    <button class="btn btn-w" onclick="kirimEmail()">📧 KIRIM ULANG KE EMAIL GURU</button>
+    <button class="btn btn-r" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+  </div>
+</div>
+
+</main>
+
+<footer style="background:var(--navy);color:#cfe3f5;text-align:center;padding:28px 20px;margin-top:50px;font-size:.88rem">
+  © 2026 Nia Kurniati — SMA IT ABI CENTER | 📧 <a href="mailto:nianiakur12@gmail.com" style="color:var(--cyan)">nianiakur12@gmail.com</a><br>
+  <a href="index.html" style="color:var(--gold)">← Kembali ke Landing Page Buku</a>
+</footer>
+
+<!-- ============ FORM TERSEMBUNYI UNTUK FORMSUBMIT ============ -->
+<form id="fsForm" action="https://formsubmit.co/ajax/nianiakur12@gmail.com" method="POST" style="display:none">
+  <input type="hidden" name="_subject" id="fsSubject">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="01_BUKU" value="Fisika Kelas X Semester 2 - Pertemuan 4">
+  <input type="hidden" name="02_GURU" value="Nia Kurniati - SMA IT ABI CENTER">
+  <input type="hidden" name="10_Nama" id="fsNama">
+  <input type="hidden" name="11_NIS" id="fsNIS">
+  <input type="hidden" name="12_Kelas" id="fsKelas">
+  <input type="hidden" name="13_Absen" id="fsAbsen">
+  <input type="hidden" name="14_Semester" value="2 (Genap) - Fase E">
+  <input type="hidden" name="15_Tanggal" id="fsTanggal">
+  <input type="hidden" name="20_Pengayaan_Jawaban_PG" id="fsPG">
+  <input type="hidden" name="21_SKOR_PG" id="fsSkor">
+  <input type="hidden" name="30_Essay_1" id="fsE1">
+  <input type="hidden" name="31_Essay_2" id="fsE2">
+  <input type="hidden" name="32_Essay_3" id="fsE3">
+  <input type="hidden" name="33_Essay_4" id="fsE4">
+  <input type="hidden" name="34_Essay_5" id="fsE5">
+</form>
+
+<script>
+/* =========================================================
+   UJI FORMATIF PERTEMUAN 4 — LOGIKA LENGKAP
+   KUNCI JAWABAN PG (nomor 1–10): huruf a=1, b=2, c=3, d=4
+   ========================================================= */
+const KUNCI = [2,3,2,2,4,3,2,2,2,2];
+const TEKS_PG = [
+  "Efek fotovoltaik",
+  "Silikon",
+  "400 W",
+  "59,3%",
+  "8 kali lipat",
+  "192 MWp",
+  "Tidak占用 lahan dan efisiensi lebih tinggi karena pendinginan air",
+  "Horizontal Axis Wind Turbine (HAWT)",
+  "Intermittency (tidak terus-menerus tergantung cuaca)",
+  "QS. An-Naba': 13"
+];
+const TEKS_OPS = {
+  q1:["Efek termoelektrik","Efek fotovoltaik","Efek elektromagnetik","Efek piezoelektrik"],
+  q2:["Tembaga","Besi","Silikon","Aluminium"],
+  q3:["200 W","400 W","500 W","1000 W"],
+  q4:["25,9%","59,3%","75,0%","100%"],
+  q5:["2 kali lipat","4 kali lipat","6 kali lipat","8 kali lipat"],
+  q6:["50 MWp","100 MWp","192 MWp","500 MWp"],
+  q7:["Lebih murah biaya pembangunannya","Tidak占用 lahan dan efisiensi lebih tinggi karena pendinginan air","Tidak perlu inverter","Bisa bekerja tanpa sinar matahari"],
+  q8:["Vertical Axis Wind Turbine (VAWT)","Horizontal Axis Wind Turbine (HAWT)","Savonius Turbine","Darrieus Turbine"],
+  q9:["Menghasilkan emisi CO₂ tinggi","Intermittency (tidak terus-menerus tergantung cuaca)","Sumber daya akan habis dalam 50 tahun","Hanya bisa digunakan di negara maju"],
+  q10:["QS. Al-Baqarah: 255","QS. An-Naba': 13","QS. Al-Ikhlas: 1","QS. Al-Fatihah: 1"]
+};
+const HURUF = ["a","b","c","d"];
+let skorTerakhir = null, dataTerakhir = null;
+
+function getVal(id){ return document.getElementById(id).value.trim(); }
+function getRadio(n){ const el=document.querySelector('input[name="'+n+'"]:checked'); return el?parseInt(el.value):0; }
+
+function validasi(){
+  const w=document.getElementById('warnBox'); let errs=[];
+  if(!getVal('dNama')) errs.push("Nama Lengkap wajib diisi.");
+  if(!getVal('dNIS')) errs.push("NIS/NISN wajib diisi.");
+  if(!getVal('dKelas')) errs.push("Kelas wajib dipilih.");
+  if(!getVal('dAbsen')) errs.push("No. Absen wajib diisi.");
+  if(!getVal('dTanggal')) errs.push("Tanggal Ujian wajib diisi.");
+  for(let i=1;i<=10;i++){ if(!getRadio('q'+i)) errs.push("Soal PG No. "+i+" belum dijawab."); }
+  for(let i=1;i<=5;i++){ if(getVal('e'+i).length<10) errs.push("Essay No. "+i+" belum dijawab (minimal 10 karakter)."); }
+  if(errs.length){ w.innerHTML="⚠️ <b>Mohon lengkapi terlebih dahulu:</b><br>"+errs.join("<br>"); w.classList.add('show'); w.scrollIntoView({behavior:'smooth',block:'center'}); return false; }
+  w.classList.remove('show'); return true;
+}
+
+function hitung(){
+  let benar=0, review="";
+  for(let i=1;i<=10;i++){
+    const j=getRadio('q'+i); if(j===KUNCI[i-1]) benar++;
+    review += "<div>Soal "+i+": "+(j===KUNCI[i-1]?'<span class="r-ok">✔ Benar</span>':'<span class="r-no">✘ Salah</span>')+
+      " — Jawabanmu: <b>"+(HURUF[j-1]||"-")+"</b> | Kunci: <b>"+HURUF[KUNCI[i-1]-1]+"</b> ("+TEKS_PG[KUNCI[i-1]-1]+")</div>";
+  }
+  skorTerakhir = benar*10;
+  dataTerakhir = {
+    nama:getVal('dNama'), nis:getVal('dNIS'), kelas:getVal('dKelas'),
+    absen:getVal('dAbsen'), tanggal:getVal('dTanggal'),
+    pg:[...Array(10)].map((_,i)=>getRadio('q'+(i+1))),
+    essay:[...Array(5)].map((_,i)=>getVal('e'+(i+1))),
+    benar:benar, skor:skorTerakhir, review:review
+  };
+  return dataTerakhir;
+}
+
+function kirimJawaban(){
+  if(!validasi()) return;
+  const d=hitung();
+  document.getElementById('skorBesar').textContent = d.skor;
+  document.getElementById('skorRincian').textContent = "Bagian A (PG): "+d.skor+"/100 ("+d.benar+"/10 benar) | Bagian B (Essay): dinilai guru";
+  document.getElementById('reviewPG').innerHTML = d.review;
+  document.getElementById('hasilPanel').classList.add('show');
+  document.getElementById('hasilPanel').scrollIntoView({behavior:'smooth'});
+  kirimEmail(true);
+}
+
+/* ===== KIRIM VIA FORMSUBMIT (AJAX, tanpa pindah halaman) ===== */
+async function kirimEmail(silent){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const f=document.getElementById('fsForm');
+  document.getElementById('fsSubject').value = "Hasil Uji Formatif Pertemuan 4 — "+d.nama+" (Kelas "+d.kelas+") — Skor PG: "+d.skor;
+  document.getElementById('fsNama').value=d.nama;
+  document.getElementById('fsNIS').value=d.nis;
+  document.getElementById('fsKelas').value=d.kelas;
+  document.getElementById('fsAbsen').value=d.absen;
+  document.getElementById('fsTanggal').value=d.tanggal;
+  document.getElementById('fsPG').value = d.pg.map((v,i)=>(i+1)+". "+(HURUF[v-1]||"-")).join(" | ");
+  document.getElementById('fsSkor').value = d.skor + " / 100 (PG) — Essay menunggu penilaian guru";
+  d.essay.forEach((e,i)=>document.getElementById('fsE'+(i+1)).value=e);
+  const btn = silent?null:event.target;
+  if(btn){ btn.disabled=true; btn.textContent="⏳ Mengirim..."; }
+  try{
+    const res = await fetch(f.action, { method:"POST", body:new FormData(f), headers:{'Accept':'application/json'} });
+    if(res.ok){ alert("✅ Jawaban berhasil dikirim ke email guru (nianiakur12@gmail.com)."); }
+    else throw 0;
+  }catch(err){ alert("⚠️ Gagal mengirim. Pastikan koneksi internet, lalu klik tombol KIRIM ULANG KE EMAIL GURU.\n(Catatan: aktivasi pertama FormSubmit dikirim ke email guru.)"); }
+  if(btn){ btn.disabled=false; btn.textContent="📧 KIRIM ULANG KE EMAIL GURU"; }
+}
+
+/* ===== UNDUH PDF LENGKAP (jendela cetak → Save as PDF) ===== */
+function unduhPDF(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const pgList = d.pg.map((v,i)=>"<p><b>"+(i+1)+".</b> Jawaban: <b>"+(HURUF[v-1]||"-")+"</b> — "+TEKS_OPS['q'+(i+1)][v-1]+" <span style='color:"+(v===KUNCI[i]?"#1a9e5c":"#d64545")+"'>["+(v===KUNCI[i]?"✔ BENAR":"✘ SALAH — kunci: "+HURUF[KUNCI[i]-1])+"]</span></p>").join("");
+  const esList = d.essay.map((e,i)=>"<p><b>"+(i+1)+".</b> "+e.replace(/\n/g,"<br>")+"</p>").join("");
+  const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Hasil Uji Formatif P4 — "+d.nama+"</title><style>body{font-family:Georgia,serif;max-width:800px;margin:30px auto;line-height:1.7;padding:0 20px}h1{color:#0f2447;font-size:1.3rem}h2{color:#16315e;font-size:1.05rem;border-bottom:2px solid #17b8b8}.skor{font-size:1.6rem;font-weight:bold;color:#0e8f8f}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #999;padding:6px 10px;font-size:.9rem}</style></head><body>"
+  +"<h1>📄 HASIL UJI FORMATIF — PERTEMUAN 4<br><small style='font-size:.9rem'>Sumber Energi Terbarukan: Energi Surya dan Energi Angin</small></h1>"
+  +"<table><tr><th>Nama</th><td>"+d.nama+"</td><th>NIS</th><td>"+d.nis+"</td></tr>"
+  +"<tr><th>Kelas</th><td>"+d.kelas+"</td><th>Absen</th><td>"+d.absen+"</td></tr>"
+  +"<tr><th>Semester</th><td>2 (Genap) Fase E</td><th>Tanggal</th><td>"+d.tanggal+"</td></tr>"
+  +"<tr><th>Guru</th><td colspan='3'>Nia Kurniati — SMA IT ABI CENTER</td></tr></table>"
+  +"<h2>Skor Bagian A (PG)</h2><p class='skor'>"+d.skor+" / 100</p><p>("+d.benar+" dari 10 soal dijawab benar)</p>"
+  +"<h2>Bagian A — Rincian Jawaban</h2>"+pgList
+  +"<h2>Bagian B — Jawaban Essay (dinilai guru)</h2>"+esList
+  +"<hr><p style='font-size:.8rem;color:#777'>Dicetak dari Buku Fisika Kelas X Semester 2 — Landing Page Nia Kurniati, SMA IT ABI CENTER. Gunakan menu browser → Print → Save as PDF.</p>"
+  +"<script>window.onload=function(){window.print()}<\/script></body></html>";
+  const w=window.open("","_blank"); w.document.write(html); w.document.close();
+}
+
+/* ===== UNDUH SKOR SAJA (.txt) ===== */
+function unduhSkor(){
+  if(!dataTerakhir){ if(!validasi()) return; hitung(); }
+  const d=dataTerakhir;
+  const txt = "HASIL UJI FORMATIF — PERTEMUAN 4\nSumber Energi Terbarukan: Energi Surya dan Energi Angin\n============================\nNama  : "+d.nama+"\nNIS   : "+d.nis+"\nKelas : "+d.kelas+" (Absen "+d.absen+")\nTanggal: "+d.tanggal+"\nSkor PG : "+d.skor+" / 100 ("+d.benar+"/10 benar)\nEssay   : menunggu penilaian guru\n\nRincian PG:\n"+d.pg.map((v,i)=>"No "+(i+1)+": "+(HURUF[v-1]||"-")+(v===KUNCI[i]?" (BENAR)":" (SALAH, kunci "+HURUF[KUNCI[i]-1]+")")).join("\n");
+  const blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download="Skor_UjiFormatif_P4_"+d.nama.replace(/\s+/g,"_")+".txt"; a.click();
+}
+
+/* ===== MULAI ULANG ===== */
+function mulaiUlang(){
+  if(!confirm("Yakin ingin mengosongkan semua jawaban dan memulai ulang?")) return;
+  document.querySelectorAll('input[type=radio]').forEach(r=>r.checked=false);
+  document.querySelectorAll('textarea').forEach(t=>t.value="");
+  ['dNama','dNIS','dAbsen','dTanggal'].forEach(id=>document.getElementById(id).value="");
+  document.getElementById('dKelas').selectedIndex=0;
+  document.getElementById('hasilPanel').classList.remove('show');
+  document.getElementById('warnBox').classList.remove('show');
+  skorTerakhir=null; dataTerakhir=null;
+  window.scrollTo({top:document.querySelector('.ujian').offsetTop-70,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
